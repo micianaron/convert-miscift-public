@@ -1,80 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- miscift trust block -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Miscift",
-  "url": "https://miscift.com",
-  "email": "miocianaron@gmail.com",
-  "foundingDate": "2026",
-  "logo": "https://miscift.com/assets/favicon-dark.png",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ],
-  "founder": {
-    "@type": "Person",
-    "name": "Mic Ian Aron",
-    "email": "miocianaron@gmail.com"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Miscift",
-  "url": "https://miscift.com"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Mic Ian Aron",
-  "email": "miocianaron@gmail.com",
-  "jobTitle": "Founder",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ]
-}
-</script>
-<!-- end miscift trust block -->
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About Us - Secure Client-Side File Conversion | Miscift</title>
+
 <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
 <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+
+<link rel="stylesheet" href="css/style.css?v=10">
+
+<link rel="apple-touch-icon" href="assets/favicon-dark.png">
+<title>About Us - Secure Client-Side File Conversion | Miscift</title>
 <meta name="description" content="Learn about Miscift, the revolutionary file converter that runs entirely in your browser using WebAssembly for ultimate privacy.">
-<link rel="canonical" href="https://miscift.com/about">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://convert.miscift.com/about">
 <meta property="og:title" content="About Us - Secure Client-Side File Conversion | Miscift">
 <meta property="og:description" content="Learn about Miscift, the revolutionary file converter that runs entirely in your browser using WebAssembly for ultimate privacy.">
+<meta property="og:url" content="https://convert.miscift.com/about">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://miscift.com/about">
-<meta property="og:site_name" content="Miscift">
+<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="About Us - Secure Client-Side File Conversion | Miscift">
-<meta name="twitter:description" content="Learn about Miscift, the revolutionary file converter that runs entirely in your browser using WebAssembly for ultimate privacy.">
-<link rel="stylesheet" href="css/style.css?v=4">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Miscift",
-  "url": "https://miscift.com/about",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "All",
-  "description": "Learn about Miscift, the revolutionary file converter that runs entirely in your browser using WebAssembly for ultimate privacy."
-}
-</script>
-<meta property="og:image" content="https://miscift.com/assets/favicon-dark.png">
-<meta name="twitter:image" content="https://miscift.com/assets/favicon-dark.png">
-<link rel="apple-touch-icon" href="assets/favicon-dark.png">
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "About Us - Secure Client-Side File Conversion | Miscift", "url": "https://convert.miscift.com/about", "description": "Learn about Miscift, the revolutionary file converter that runs entirely in your browser using WebAssembly for ultimate privacy."}</script>
 </head>
 <body>
 <div class="hero" style="padding: 60px 20px; text-align: center;">
@@ -111,7 +57,7 @@ Miscift is a revolutionary client-side file conversion platform designed to proc
 <!-- OPEN-SOURCE TEAM SECTION -->
 <div class="content-section" style="background: var(--color-surface); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm); margin-top: 40px;">
 <h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Our Open-Source Team</h2>
-<p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">Miscift is a community-driven open-source organization. While spearheaded by our active core engineering team, the foundational WebAssembly engines, codecs, and security frameworks were built with the collective expertise of independent developers worldwide. <br><br><em>*Note: For security and privacy, many of our contributors operate under verified pseudonyms.</em></p>
+<p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">Miscift is a community-driven open-source organization. While spearheaded by our active core engineering team, the foundational WebAssembly engines, codecs, and security frameworks were built with the collective expertise of independent developers worldwide. <br><br><em>*Note: For security and privacy, many of our contributors operate under verified pseudonyms.And the rest from the 40+"contributers" who gave , suport in both funding and working on the project may not be mentioned as they prefer anonomy .</em></p>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
 
@@ -217,7 +163,8 @@ Miscift is a revolutionary client-side file conversion platform designed to proc
 </div>
 </main>
 <footer></footer>
-<script src="js/navigation.js?v=4"></script>
+<script src="js/catalog.js"></script>
+    <script src="js/navigation.js?v=11"></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"fbbdbba896d8433f8e4f8868a8deb4b1","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

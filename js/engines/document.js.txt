@@ -1,0 +1,127 @@
+import {zipSync,unzipSync,strToU8,strFromU8} from '../../vendor/office.mjs'
+import {parse,toMarkdown} from '../../vendor/readers.mjs'
+import {readDoc,writeDoc,writeMobi,readRtf} from './legacy.js'
+function htmlText(raw){
+  // Parse inertly, without loading embedded resources.
+  function walk(node){
+    if(['head','script','style','template','iframe','noscript'].includes(node.tagName))return ''
+    if(node.nodeName==='#text')return node.value
+    return (node.childNodes||[]).map(walk).join('')+(/^(p|div|br|hr|li|h[1-6]|tr|section)$/.test(node.tagName)?'\n':'')
+  }
+  return walk(parse(raw))
+}
+function xml(raw){
+  const doc=new DOMParser().parseFromString(raw,'application/xml')
+  if(doc.querySelector('parsererror'))throw Error('Malformed document XML.')
+  return doc
+}
+async function extract(data,o,status){
+  if(o.source==='pdf'){
+    const lib=await import('../../vendor/pdf.min.mjs')
+    lib.GlobalWorkerOptions.workerSrc=new URL('../../vendor/pdf.worker.min.mjs',import.meta.url).href
+    const task=lib.getDocument({data,password:o.password,isEvalSupported:false})
+    try{
+      const doc=await task.promise, pages=[]
+      for(let i=1;i<=doc.numPages;i++){
+        status('Reading page '+i+' of '+doc.numPages)
+        const page=await doc.getPage(i)
+        pages.push((await page.getTextContent()).items.map(x=>x.str+(x.hasEOL?'\n':'')).join(''))
+        page.cleanup()
+      }
+      return pages.join('\n')
+    }finally{await task.destroy()}
+  }
+  if(o.source==='doc')return readDoc(data)
+  if(o.source==='mobi')return await toMarkdown(data)
+  if(o.source==='rtf')return readRtf(new TextDecoder('windows-1252').decode(data))
+  if(o.source==='html')return htmlText(strFromU8(data))
+  if(o.source==='txt')return new TextDecoder(data[0]===255&&data[1]===254?'utf-16le':'utf-8',{fatal:true}).decode(data)
+  let total=0
+  const files=unzipSync(data,{filter:f=>{
+    if(!/\.(xml|opf|x?html?)$/i.test(f.name))return false
+    if((total+=f.originalSize)>64000000)throw Error('Document text exceeds 64 MB.')
+    return true
+  }})
+  function get(name){
+    if(!files[name])throw Error('Missing document entry '+name)
+    return xml(strFromU8(files[name]))
+  }
+  if(o.source==='epub'){
+    const path=get('META-INF/container.xml').querySelector('rootfile').getAttribute('full-path')
+    const manifest=get(path)
+    const ids=new Map([...manifest.querySelectorAll('item')].map(x=>[x.id,x.getAttribute('href')]))
+    return [...manifest.querySelectorAll('itemref')].map(item=>{
+      const href=ids.get(item.getAttribute('idref'))
+      const key=decodeURIComponent(new URL(href,'https://book.invalid/'+path).pathname.slice(1))
+      if(!files[key])throw Error('Missing book chapter.')
+      return htmlText(strFromU8(files[key]))
+    }).join('\n')
+  }
+  const doc=get(o.source==='docx'?'word/document.xml':'content.xml')
+  return [...doc.getElementsByTagName('*')].filter(x=>['p','h'].includes(x.localName)).map(p=>p.textContent).join('\n')
+}
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+function pack(entries){
+  return zipSync(Object.fromEntries(Object.entries(entries).map(([k,v])=>[k,k==='mimetype'?[strToU8(v),{level:0}]:strToU8(v)])))
+}
+async function encode(text,o){
+  const t=o.target,lines=text.split('\n')
+  const [w,h]=o.a===2?[612,792]:o.a===0?[420,595]:[595,842],m=[24,0,60][o.b]
+  if(t==='txt')return text
+  if(t==='doc')return writeDoc(text)
+  if(t==='pdf'){
+    const {jsPDF}=await import('../../vendor/pdf.mjs')
+    const pdf=new jsPDF({unit:'pt',format:[w,h],compress:true})
+    const buf=new Uint8Array(await (await fetch(new URL('../../vendor/DejaVuSans.ttf',import.meta.url))).arrayBuffer())
+    let font=''
+    for(let i=0;i<buf.length;i+=8192)font+=String.fromCharCode(...buf.subarray(i,i+8192))
+    pdf.addFileToVFS('DejaVuSans.ttf',btoa(font))
+    pdf.addFont('DejaVuSans.ttf','DejaVu','normal')
+    pdf.setFont('DejaVu');pdf.setFontSize(11)
+    let y=m+12
+    for(const line of pdf.splitTextToSize(text,w-2*m)){
+      if(y>h-m-3){pdf.addPage();y=m+12}
+      pdf.text(line,m,y);y+=15
+    }
+    return pdf.output('arraybuffer')
+  }
+  if(t==='rtf'){
+    const content=text.replace(/[\\{}]|[^ -~]/g,c=>c==='\n'?'\\par\n':c.charCodeAt(0)<128?'\\'+c:'\\u'+((c.charCodeAt(0)<<16)>>16)+'?')
+    return '{\\rtf1\\ansi\\uc1\\paperw'+w*20+'\\paperh'+h*20+['l','t','r','b'].map(x=>'\\marg'+x+m*20).join('')+' '+content+'}'
+  }
+  const paragraphs=fn=>lines.map(x=>fn(esc(x))).join('')
+  const html='<html xmlns="http://www.w3.org/1999/xhtml"><head><meta charset="utf-8"/><title>Converted document</title></head><body>'+paragraphs(x=>'<p>'+x+'</p>')+'</body></html>'
+  if(t==='html')return html
+  if(t==='mobi')return writeMobi(html)
+  if(t==='epub')return pack({
+    mimetype:'application/epub+zip',
+    'META-INF/container.xml':'<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="book.opf" media-type="application/oebps-package+xml"/></rootfiles></container>',
+    'book.opf':`<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">urn:uuid:${crypto.randomUUID()}</dc:identifier><dc:title>Converted document</dc:title><dc:language>en</dc:language><meta property="dcterms:modified">${new Date().toISOString().slice(0,19)}Z</meta></metadata><manifest><item id="ch" href="chapter.xhtml" media-type="application/xhtml+xml"/><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/></manifest><spine><itemref idref="ch"/></spine></package>`,
+    'chapter.xhtml':html,
+    'nav.xhtml':'<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops"><head><title>Contents</title></head><body><nav epub:type="toc"><ol><li><a href="chapter.xhtml">Document</a></li></ol></nav></body></html>'
+  })
+  if(t==='docx'){
+    const ns='http://schemas.openxmlformats.org/'
+    return pack({
+      '[Content_Types].xml':`<Types xmlns="${ns}package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`,
+      '_rels/.rels':`<Relationships xmlns="${ns}package/2006/relationships"><Relationship Id="rId1" Type="${ns}officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`,
+      'word/document.xml':`<w:document xmlns:w="${ns}wordprocessingml/2006/main"><w:body>${paragraphs(x=>'<w:p><w:r><w:t xml:space="preserve">'+x+'</w:t></w:r></w:p>')}<w:sectPr><w:pgSz w:w="${w*20}" w:h="${h*20}"/><w:pgMar w:top="${m*20}" w:bottom="${m*20}" w:right="${m*20}" w:left="${m*20}" w:header="0" w:footer="0" w:gutter="0"/></w:sectPr></w:body></w:document>`
+    })
+  }
+  if(t==='odt'){
+    const type='application/vnd.oasis.opendocument.text',ns='urn:oasis:names:tc:opendocument:xmlns:'
+    return pack({mimetype:type,
+      'META-INF/manifest.xml':`<manifest:manifest xmlns:manifest="${ns}manifest:1.0" manifest:version="1.2"><manifest:file-entry manifest:full-path="/" manifest:media-type="${type}"/><manifest:file-entry manifest:full-path="content.xml" manifest:media-type="text/xml"/><manifest:file-entry manifest:full-path="styles.xml" manifest:media-type="text/xml"/></manifest:manifest>`,
+      'styles.xml':`<office:document-styles xmlns:office="${ns}office:1.0" xmlns:style="${ns}style:1.0" xmlns:fo="${ns}xsl-fo-compatible:1.0" office:version="1.2"><office:automatic-styles><style:page-layout style:name="pm"><style:page-layout-properties fo:page-width="${w}pt" fo:page-height="${h}pt" fo:margin="${m}pt"/></style:page-layout></office:automatic-styles><office:master-styles><style:master-page style:name="Standard" style:page-layout-name="pm"/></office:master-styles></office:document-styles>`,
+      'content.xml':`<office:document-content xmlns:office="${ns}office:1.0" xmlns:text="${ns}text:1.0" office:version="1.2"><office:body><office:text>${paragraphs(x=>'<text:p>'+x+'</text:p>')}</office:text></office:body></office:document-content>`
+    })
+  }
+  throw Error('Unsupported output.')
+}
+export async function convert(file,o,status){
+  status('Reading document text…')
+  const text=(await extract(new Uint8Array(await file.arrayBuffer()),o,status)).replace(/\r\n?/g,'\n').replace(/[\x00-\x08\x0b-\x1f]/g,'').trim()
+  if(!text)throw Error('No readable text found. Scanned pages require OCR.')
+  status('Writing '+o.target.toUpperCase()+'…')
+  return {blob:new Blob([await encode(text,o)]),note:'Text conversion. '}
+}

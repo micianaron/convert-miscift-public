@@ -1,155 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- miscift trust block -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Miscift",
-  "url": "https://miscift.com",
-  "email": "miocianaron@gmail.com",
-  "foundingDate": "2026",
-  "logo": "https://miscift.com/assets/favicon-dark.png",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ],
-  "founder": {
-    "@type": "Person",
-    "name": "Mic Ian Aron",
-    "email": "miocianaron@gmail.com"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Miscift",
-  "url": "https://miscift.com"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Mic Ian Aron",
-  "email": "miocianaron@gmail.com",
-  "jobTitle": "Founder",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ]
-}
-</script>
-<!-- end miscift trust block -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unit Converter Tools (Online & Free) | Miscift</title>
+    
     <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
     <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
 
-    
-    <meta name="description" content="Browse all Unit Converter tools. Securely convert and compress unit converter files entirely in your browser. 100% free and private.">
-    <link rel="canonical" href="https://miscift.com/UnitConverterHub">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-    
-    <meta property="og:title" content="Unit Converter Tools (Online & Free) | Miscift">
-    <meta property="og:description" content="Browse all Unit Converter tools. Securely convert and compress unit converter files entirely in your browser. 100% free and private.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://miscift.com/UnitConverterHub">
-    <meta property="og:site_name" content="Miscift">
-    
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Unit Converter Tools (Online & Free) | Miscift">
-    <meta name="twitter:description" content="Browse all Unit Converter tools. Securely convert and compress unit converter files entirely in your browser. 100% free and private.">
-    
-    <link rel="stylesheet" href="css/style.css?v=4">
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Miscift Unit Converter Tools",
-      "url": "https://miscift.com/UnitConverterHub",
-      "description": "Browse all Unit Converter tools. Securely convert and compress unit converter files entirely in your browser. 100% free and private."
-    }
-    </script>
-    <meta property="og:image" content="https://miscift.com/assets/favicon-dark.png">
-    <meta name="twitter:image" content="https://miscift.com/assets/favicon-dark.png">
+    <link rel="stylesheet" href="css/style.css?v=10">
+
     <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-</head>
-<body>
-    <main>
-        <div class="page-header">
-            <h1>Miscift Unit Converter Hub</h1>
-        </div>
-        <div class="content-box">
-            <ul class="tool-list">
-                <li><a href="pages/unit/celsius-to-fahrenheit.html"><i class="fa-solid fa-scale-balanced"></i> Celsius To Fahrenheit</a></li>
-                <li><a href="pages/unit/celsius-to-kelvin.html"><i class="fa-solid fa-scale-balanced"></i> Celsius To Kelvin</a></li>
-                <li><a href="pages/unit/centimeter-to-millimeter.html"><i class="fa-solid fa-scale-balanced"></i> Centimeter To Millimeter</a></li>
-                <li><a href="pages/unit/centimeter-to-yard.html"><i class="fa-solid fa-scale-balanced"></i> Centimeter To Yard</a></li>
-                <li><a href="pages/unit/cup-to-pint.html"><i class="fa-solid fa-scale-balanced"></i> Cup To Pint</a></li>
-                <li><a href="pages/unit/fahrenheit-to-kelvin.html"><i class="fa-solid fa-scale-balanced"></i> Fahrenheit To Kelvin</a></li>
-                <li><a href="pages/unit/foot-to-centimeter.html"><i class="fa-solid fa-scale-balanced"></i> Foot To Centimeter</a></li>
-                <li><a href="pages/unit/foot-to-inch.html"><i class="fa-solid fa-scale-balanced"></i> Foot To Inch</a></li>
-                <li><a href="pages/unit/foot-to-kilometer.html"><i class="fa-solid fa-scale-balanced"></i> Foot To Kilometer</a></li>
-                <li><a href="pages/unit/foot-to-mile.html"><i class="fa-solid fa-scale-balanced"></i> Foot To Mile</a></li>
-                <li><a href="pages/unit/foot-to-millimeter.html"><i class="fa-solid fa-scale-balanced"></i> Foot To Millimeter</a></li>
-                <li><a href="pages/unit/foot-to-yard.html"><i class="fa-solid fa-scale-balanced"></i> Foot To Yard</a></li>
-                <li><a href="pages/unit/gallon-to-cup.html"><i class="fa-solid fa-scale-balanced"></i> Gallon To Cup</a></li>
-                <li><a href="pages/unit/gallon-to-milliliter.html"><i class="fa-solid fa-scale-balanced"></i> Gallon To Milliliter</a></li>
-                <li><a href="pages/unit/gallon-to-pint.html"><i class="fa-solid fa-scale-balanced"></i> Gallon To Pint</a></li>
-                <li><a href="pages/unit/gram-to-kilogram.html"><i class="fa-solid fa-scale-balanced"></i> Gram To Kilogram</a></li>
-                <li><a href="pages/unit/gram-to-ounce.html"><i class="fa-solid fa-scale-balanced"></i> Gram To Ounce</a></li>
-                <li><a href="pages/unit/gram-to-pound.html"><i class="fa-solid fa-scale-balanced"></i> Gram To Pound</a></li>
-                <li><a href="pages/unit/hour-to-day.html"><i class="fa-solid fa-scale-balanced"></i> Hour To Day</a></li>
-                <li><a href="pages/unit/inch-to-centimeter.html"><i class="fa-solid fa-scale-balanced"></i> Inch To Centimeter</a></li>
-                <li><a href="pages/unit/inch-to-kilometer.html"><i class="fa-solid fa-scale-balanced"></i> Inch To Kilometer</a></li>
-                <li><a href="pages/unit/inch-to-mile.html"><i class="fa-solid fa-scale-balanced"></i> Inch To Mile</a></li>
-                <li><a href="pages/unit/inch-to-millimeter.html"><i class="fa-solid fa-scale-balanced"></i> Inch To Millimeter</a></li>
-                <li><a href="pages/unit/inch-to-yard.html"><i class="fa-solid fa-scale-balanced"></i> Inch To Yard</a></li>
-                <li><a href="pages/unit/kilogram-to-ounce.html"><i class="fa-solid fa-scale-balanced"></i> Kilogram To Ounce</a></li>
-                <li><a href="pages/unit/kilogram-to-pound.html"><i class="fa-solid fa-scale-balanced"></i> Kilogram To Pound</a></li>
-                <li><a href="pages/unit/kilometer-to-centimeter.html"><i class="fa-solid fa-scale-balanced"></i> Kilometer To Centimeter</a></li>
-                <li><a href="pages/unit/kilometer-to-millimeter.html"><i class="fa-solid fa-scale-balanced"></i> Kilometer To Millimeter</a></li>
-                <li><a href="pages/unit/kilometer-to-yard.html"><i class="fa-solid fa-scale-balanced"></i> Kilometer To Yard</a></li>
-                <li><a href="pages/unit/liter-to-cup.html"><i class="fa-solid fa-scale-balanced"></i> Liter To Cup</a></li>
-                <li><a href="pages/unit/liter-to-gallon.html"><i class="fa-solid fa-scale-balanced"></i> Liter To Gallon</a></li>
-                <li><a href="pages/unit/liter-to-milliliter.html"><i class="fa-solid fa-scale-balanced"></i> Liter To Milliliter</a></li>
-                <li><a href="pages/unit/liter-to-pint.html"><i class="fa-solid fa-scale-balanced"></i> Liter To Pint</a></li>
-                <li><a href="pages/unit/meter-to-centimeter.html"><i class="fa-solid fa-scale-balanced"></i> Meter To Centimeter</a></li>
-                <li><a href="pages/unit/meter-to-foot.html"><i class="fa-solid fa-scale-balanced"></i> Meter To Foot</a></li>
-                <li><a href="pages/unit/meter-to-inch.html"><i class="fa-solid fa-scale-balanced"></i> Meter To Inch</a></li>
-                <li><a href="pages/unit/meter-to-kilometer.html"><i class="fa-solid fa-scale-balanced"></i> Meter To Kilometer</a></li>
-                <li><a href="pages/unit/meter-to-mile.html"><i class="fa-solid fa-scale-balanced"></i> Meter To Mile</a></li>
-                <li><a href="pages/unit/meter-to-millimeter.html"><i class="fa-solid fa-scale-balanced"></i> Meter To Millimeter</a></li>
-                <li><a href="pages/unit/meter-to-yard.html"><i class="fa-solid fa-scale-balanced"></i> Meter To Yard</a></li>
-                <li><a href="pages/unit/mile-to-centimeter.html"><i class="fa-solid fa-scale-balanced"></i> Mile To Centimeter</a></li>
-                <li><a href="pages/unit/mile-to-kilometer.html"><i class="fa-solid fa-scale-balanced"></i> Mile To Kilometer</a></li>
-                <li><a href="pages/unit/mile-to-millimeter.html"><i class="fa-solid fa-scale-balanced"></i> Mile To Millimeter</a></li>
-                <li><a href="pages/unit/mile-to-yard.html"><i class="fa-solid fa-scale-balanced"></i> Mile To Yard</a></li>
-                <li><a href="pages/unit/milliliter-to-cup.html"><i class="fa-solid fa-scale-balanced"></i> Milliliter To Cup</a></li>
-                <li><a href="pages/unit/milliliter-to-pint.html"><i class="fa-solid fa-scale-balanced"></i> Milliliter To Pint</a></li>
-                <li><a href="pages/unit/millimeter-to-yard.html"><i class="fa-solid fa-scale-balanced"></i> Millimeter To Yard</a></li>
-                <li><a href="pages/unit/minute-to-day.html"><i class="fa-solid fa-scale-balanced"></i> Minute To Day</a></li>
-                <li><a href="pages/unit/minute-to-hour.html"><i class="fa-solid fa-scale-balanced"></i> Minute To Hour</a></li>
-                <li><a href="pages/unit/pound-to-ounce.html"><i class="fa-solid fa-scale-balanced"></i> Pound To Ounce</a></li>
-                <li><a href="pages/unit/second-to-day.html"><i class="fa-solid fa-scale-balanced"></i> Second To Day</a></li>
-                <li><a href="pages/unit/second-to-hour.html"><i class="fa-solid fa-scale-balanced"></i> Second To Hour</a></li>
-                <li><a href="pages/unit/second-to-minute.html"><i class="fa-solid fa-scale-balanced"></i> Second To Minute</a></li>
-            </ul>
-        </div>
-    </main>
-    <footer>
-        &copy; 2026 Miscift. All rights reserved.
-    </footer>
-    <script src="js/navigation.js?v=4"></script>
-</body>
-</html>
-
-
-
-
+<title>Unit converters | Miscift</title>
+<meta name="description" content="Convert length, time, mass, temperature and US volume. Enter a value for an instant result, a worked example and the calculation used.">
+<link rel="canonical" href="https://convert.miscift.com/UnitConverterHub">
+<meta property="og:title" content="Unit converters | Miscift">
+<meta property="og:description" content="Convert length, time, mass, temperature and US volume. Enter a value for an instant result, a worked example and the calculation used.">
+<meta property="og:url" content="https://convert.miscift.com/UnitConverterHub">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="vendor/css/tools.css">
+<link rel="stylesheet" href="css/hubs.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Unit converters | Miscift","url":"https://convert.miscift.com/UnitConverterHub","description":"Convert length, time, mass, temperature and US volume. Enter a value for an instant result, a worked example and the calculation used.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Unit converters","position":2,"item":"https://convert.miscift.com/UnitConverterHub"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+</head><body><main class="hub"><nav class="trail" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Unit converters</span></nav><h1>Unit converters</h1><p class="lead" data-hub-intro>Convert length, time, mass, temperature and US volume. Enter a value for an instant result, a worked example and the calculation used.</p><div class="measures"><label><span>From</span><select id="measure-from"><option value="celsius">Celsius</option><option value="centimeter">Centimeter</option><option value="cup">Cup</option><option value="fahrenheit">Fahrenheit</option><option value="foot">Foot</option><option value="gallon">Gallon</option><option value="gram">Gram</option><option value="hour">Hour</option><option value="inch">Inch</option><option value="kilogram">Kilogram</option><option value="kilometer">Kilometer</option><option value="liter">Liter</option><option value="meter" selected>Meter</option><option value="mile">Mile</option><option value="milliliter">Milliliter</option><option value="millimeter">Millimeter</option><option value="minute">Minute</option><option value="pound">Pound</option><option value="second">Second</option></select></label><label><span>To</span><select id="measure-to"><option value="fahrenheit" data-from="celsius" data-factor="1.8" data-offset="32" data-rule="Multiply by 1.8 and add 32. For example, 10 celsius = 50 fahrenheit. Results show up to 12 significant digits.">Fahrenheit</option><option value="kelvin" data-from="celsius" data-factor="1" data-offset="273.15" data-rule="Multiply by 1 and add 273.15. For example, 10 celsius = 283.15 kelvin. Results show up to 12 significant digits.">Kelvin</option><option value="millimeter" data-from="centimeter" data-factor="10.0" data-offset="0" data-rule="Multiply by 10. For example, 10 centimeter = 100 millimeter. Results show up to 12 significant digits.">Millimeter</option><option value="yard" data-from="centimeter" data-factor="0.010936132983377079" data-offset="0" data-rule="Multiply by 0.0109361329834. For example, 10 centimeter = 0.1093613298 yard. Results show up to 12 significant digits.">Yard</option><option value="pint" data-from="cup" data-factor="0.5" data-offset="0" data-rule="Multiply by 0.5. For example, 10 cup = 5 pint. Volume conversions use US customary measures.">Pint</option><option value="kelvin" data-from="fahrenheit" data-factor="0.5555555555555556" data-offset="255.3722222222222" data-rule="Multiply by 0.555555555556 and add 255.372222222. For example, 10 fahrenheit = 260.9277778 kelvin. Results show up to 12 significant digits.">Kelvin</option><option value="centimeter" data-from="foot" data-factor="30.48" data-offset="0" data-rule="Multiply by 30.48. For example, 10 foot = 304.8 centimeter. Results show up to 12 significant digits.">Centimeter</option><option value="inch" data-from="foot" data-factor="12.000000000000002" data-offset="0" data-rule="Multiply by 12. For example, 10 foot = 120 inch. Results show up to 12 significant digits.">Inch</option><option value="kilometer" data-from="foot" data-factor="0.00030480000000000004" data-offset="0" data-rule="Multiply by 0.0003048. For example, 10 foot = 0.003048 kilometer. Results show up to 12 significant digits.">Kilometer</option><option value="mile" data-from="foot" data-factor="0.0001893939393939394" data-offset="0" data-rule="Multiply by 0.000189393939394. For example, 10 foot = 0.001893939394 mile. Results show up to 12 significant digits.">Mile</option><option value="millimeter" data-from="foot" data-factor="304.8" data-offset="0" data-rule="Multiply by 304.8. For example, 10 foot = 3048 millimeter. Results show up to 12 significant digits.">Millimeter</option><option value="yard" data-from="foot" data-factor="0.33333333333333337" data-offset="0" data-rule="Multiply by 0.333333333333. For example, 10 foot = 3.333333333 yard. Results show up to 12 significant digits.">Yard</option><option value="cup" data-from="gallon" data-factor="16.0" data-offset="0" data-rule="Multiply by 16. For example, 10 gallon = 160 cup. Volume conversions use US customary measures.">Cup</option><option value="milliliter" data-from="gallon" data-factor="3785.411784" data-offset="0" data-rule="Multiply by 3785.411784. For example, 10 gallon = 37854.11784 milliliter. Volume conversions use US customary measures.">Milliliter</option><option value="pint" data-from="gallon" data-factor="8.0" data-offset="0" data-rule="Multiply by 8. For example, 10 gallon = 80 pint. Volume conversions use US customary measures.">Pint</option><option value="kilogram" data-from="gram" data-factor="0.001" data-offset="0" data-rule="Multiply by 0.001. For example, 10 gram = 0.01 kilogram. Results show up to 12 significant digits.">Kilogram</option><option value="ounce" data-from="gram" data-factor="0.035273961949580414" data-offset="0" data-rule="Multiply by 0.0352739619496. For example, 10 gram = 0.3527396195 ounce. Results show up to 12 significant digits.">Ounce</option><option value="pound" data-from="gram" data-factor="0.002204622621848776" data-offset="0" data-rule="Multiply by 0.00220462262185. For example, 10 gram = 0.02204622622 pound. Results show up to 12 significant digits.">Pound</option><option value="day" data-from="hour" data-factor="0.041666666666666664" data-offset="0" data-rule="Multiply by 0.0416666666667. For example, 10 hour = 0.4166666667 day. Results show up to 12 significant digits.">Day</option><option value="centimeter" data-from="inch" data-factor="2.54" data-offset="0" data-rule="Multiply by 2.54. For example, 10 inch = 25.4 centimeter. Results show up to 12 significant digits.">Centimeter</option><option value="kilometer" data-from="inch" data-factor="2.5399999999999997e-05" data-offset="0" data-rule="Multiply by 2.54e-05. For example, 10 inch = 0.000254 kilometer. Results show up to 12 significant digits.">Kilometer</option><option value="mile" data-from="inch" data-factor="1.5782828282828283e-05" data-offset="0" data-rule="Multiply by 1.57828282828e-05. For example, 10 inch = 0.0001578282828 mile. Results show up to 12 significant digits.">Mile</option><option value="millimeter" data-from="inch" data-factor="25.4" data-offset="0" data-rule="Multiply by 25.4. For example, 10 inch = 254 millimeter. Results show up to 12 significant digits.">Millimeter</option><option value="yard" data-from="inch" data-factor="0.027777777777777776" data-offset="0" data-rule="Multiply by 0.0277777777778. For example, 10 inch = 0.2777777778 yard. Results show up to 12 significant digits.">Yard</option><option value="ounce" data-from="kilogram" data-factor="35.27396194958041" data-offset="0" data-rule="Multiply by 35.2739619496. For example, 10 kilogram = 352.7396195 ounce. Results show up to 12 significant digits.">Ounce</option><option value="pound" data-from="kilogram" data-factor="2.2046226218487757" data-offset="0" data-rule="Multiply by 2.20462262185. For example, 10 kilogram = 22.04622622 pound. Results show up to 12 significant digits.">Pound</option><option value="centimeter" data-from="kilometer" data-factor="100000.0" data-offset="0" data-rule="Multiply by 100000. For example, 10 kilometer = 1000000 centimeter. Results show up to 12 significant digits.">Centimeter</option><option value="millimeter" data-from="kilometer" data-factor="1000000.0" data-offset="0" data-rule="Multiply by 1000000. For example, 10 kilometer = 10000000 millimeter. Results show up to 12 significant digits.">Millimeter</option><option value="yard" data-from="kilometer" data-factor="1093.6132983377079" data-offset="0" data-rule="Multiply by 1093.61329834. For example, 10 kilometer = 10936.13298 yard. Results show up to 12 significant digits.">Yard</option><option value="cup" data-from="liter" data-factor="4.226752837730375" data-offset="0" data-rule="Multiply by 4.22675283773. For example, 10 liter = 42.26752838 cup. Volume conversions use US customary measures.">Cup</option><option value="gallon" data-from="liter" data-factor="0.26417205235814845" data-offset="0" data-rule="Multiply by 0.264172052358. For example, 10 liter = 2.641720524 gallon. Volume conversions use US customary measures.">Gallon</option><option value="milliliter" data-from="liter" data-factor="1000.0" data-offset="0" data-rule="Multiply by 1000. For example, 10 liter = 10000 milliliter. Volume conversions use US customary measures.">Milliliter</option><option value="pint" data-from="liter" data-factor="2.1133764188651876" data-offset="0" data-rule="Multiply by 2.11337641887. For example, 10 liter = 21.13376419 pint. Volume conversions use US customary measures.">Pint</option><option value="centimeter" data-from="meter" data-factor="100.0" data-offset="0" data-rule="Multiply by 100. For example, 10 meter = 1000 centimeter. Results show up to 12 significant digits.">Centimeter</option><option value="foot" data-from="meter" data-factor="3.280839895013123" data-offset="0" data-rule="Multiply by 3.28083989501. For example, 10 meter = 32.80839895 foot. Results show up to 12 significant digits.">Foot</option><option value="inch" data-from="meter" data-factor="39.37007874015748" data-offset="0" data-rule="Multiply by 39.3700787402. For example, 10 meter = 393.7007874 inch. Results show up to 12 significant digits.">Inch</option><option value="kilometer" data-from="meter" data-factor="0.001" data-offset="0" data-rule="Multiply by 0.001. For example, 10 meter = 0.01 kilometer. Results show up to 12 significant digits.">Kilometer</option><option value="mile" data-from="meter" data-factor="0.0006213711922373339" data-offset="0" data-rule="Multiply by 0.000621371192237. For example, 10 meter = 0.006213711922 mile. Results show up to 12 significant digits.">Mile</option><option value="millimeter" data-from="meter" data-factor="1000.0" data-offset="0" data-rule="Multiply by 1000. For example, 10 meter = 10000 millimeter. Results show up to 12 significant digits.">Millimeter</option><option value="yard" data-from="meter" data-factor="1.0936132983377078" data-offset="0" data-rule="Multiply by 1.09361329834. For example, 10 meter = 10.93613298 yard. Results show up to 12 significant digits.">Yard</option><option value="centimeter" data-from="mile" data-factor="160934.4" data-offset="0" data-rule="Multiply by 160934.4. For example, 10 mile = 1609344 centimeter. Results show up to 12 significant digits.">Centimeter</option><option value="kilometer" data-from="mile" data-factor="1.609344" data-offset="0" data-rule="Multiply by 1.609344. For example, 10 mile = 16.09344 kilometer. Results show up to 12 significant digits.">Kilometer</option><option value="millimeter" data-from="mile" data-factor="1609344.0" data-offset="0" data-rule="Multiply by 1609344. For example, 10 mile = 16093440 millimeter. Results show up to 12 significant digits.">Millimeter</option><option value="yard" data-from="mile" data-factor="1760.0" data-offset="0" data-rule="Multiply by 1760. For example, 10 mile = 17600 yard. Results show up to 12 significant digits.">Yard</option><option value="cup" data-from="milliliter" data-factor="0.004226752837730375" data-offset="0" data-rule="Multiply by 0.00422675283773. For example, 10 milliliter = 0.04226752838 cup. Volume conversions use US customary measures.">Cup</option><option value="pint" data-from="milliliter" data-factor="0.0021133764188651875" data-offset="0" data-rule="Multiply by 0.00211337641887. For example, 10 milliliter = 0.02113376419 pint. Volume conversions use US customary measures.">Pint</option><option value="yard" data-from="millimeter" data-factor="0.0010936132983377078" data-offset="0" data-rule="Multiply by 0.00109361329834. For example, 10 millimeter = 0.01093613298 yard. Results show up to 12 significant digits.">Yard</option><option value="day" data-from="minute" data-factor="0.0006944444444444445" data-offset="0" data-rule="Multiply by 0.000694444444444. For example, 10 minute = 0.006944444444 day. Results show up to 12 significant digits.">Day</option><option value="hour" data-from="minute" data-factor="0.016666666666666666" data-offset="0" data-rule="Multiply by 0.0166666666667. For example, 10 minute = 0.1666666667 hour. Results show up to 12 significant digits.">Hour</option><option value="ounce" data-from="pound" data-factor="16.0" data-offset="0" data-rule="Multiply by 16. For example, 10 pound = 160 ounce. Results show up to 12 significant digits.">Ounce</option><option value="day" data-from="second" data-factor="1.1574074074074073e-05" data-offset="0" data-rule="Multiply by 1.15740740741e-05. For example, 10 second = 0.0001157407407 day. Results show up to 12 significant digits.">Day</option><option value="hour" data-from="second" data-factor="0.0002777777777777778" data-offset="0" data-rule="Multiply by 0.000277777777778. For example, 10 second = 0.002777777778 hour. Results show up to 12 significant digits.">Hour</option><option value="minute" data-from="second" data-factor="0.016666666666666666" data-offset="0" data-rule="Multiply by 0.0166666666667. For example, 10 second = 0.1666666667 minute. Results show up to 12 significant digits.">Minute</option></select></label><label><span>Value</span><input id="measure-value" type="number" step="any" value="1"></label><label><span>Result</span><input id="measure-result" readonly aria-live="polite"></label><p id="measure-example"></p></div><section class="block"><h2>Choose a measurement</h2><p>Choose the starting unit, then select a compatible result. Change the number to recalculate instantly.</p></section><section class="block"><h2>All conversions</h2><ul class="pairs"><li><a href="/pages/unit/celsius-to-fahrenheit">CELSIUS to FAHRENHEIT</a></li><li><a href="/pages/unit/celsius-to-kelvin">CELSIUS to KELVIN</a></li><li><a href="/pages/unit/centimeter-to-millimeter">CENTIMETER to MILLIMETER</a></li><li><a href="/pages/unit/centimeter-to-yard">CENTIMETER to YARD</a></li><li><a href="/pages/unit/cup-to-pint">CUP to PINT</a></li><li><a href="/pages/unit/fahrenheit-to-kelvin">FAHRENHEIT to KELVIN</a></li><li><a href="/pages/unit/foot-to-centimeter">FOOT to CENTIMETER</a></li><li><a href="/pages/unit/foot-to-inch">FOOT to INCH</a></li><li><a href="/pages/unit/foot-to-kilometer">FOOT to KILOMETER</a></li><li><a href="/pages/unit/foot-to-mile">FOOT to MILE</a></li><li><a href="/pages/unit/foot-to-millimeter">FOOT to MILLIMETER</a></li><li><a href="/pages/unit/foot-to-yard">FOOT to YARD</a></li><li><a href="/pages/unit/gallon-to-cup">GALLON to CUP</a></li><li><a href="/pages/unit/gallon-to-milliliter">GALLON to MILLILITER</a></li><li><a href="/pages/unit/gallon-to-pint">GALLON to PINT</a></li><li><a href="/pages/unit/gram-to-kilogram">GRAM to KILOGRAM</a></li><li><a href="/pages/unit/gram-to-ounce">GRAM to OUNCE</a></li><li><a href="/pages/unit/gram-to-pound">GRAM to POUND</a></li><li><a href="/pages/unit/hour-to-day">HOUR to DAY</a></li><li><a href="/pages/unit/inch-to-centimeter">INCH to CENTIMETER</a></li><li><a href="/pages/unit/inch-to-kilometer">INCH to KILOMETER</a></li><li><a href="/pages/unit/inch-to-mile">INCH to MILE</a></li><li><a href="/pages/unit/inch-to-millimeter">INCH to MILLIMETER</a></li><li><a href="/pages/unit/inch-to-yard">INCH to YARD</a></li><li><a href="/pages/unit/kilogram-to-ounce">KILOGRAM to OUNCE</a></li><li><a href="/pages/unit/kilogram-to-pound">KILOGRAM to POUND</a></li><li><a href="/pages/unit/kilometer-to-centimeter">KILOMETER to CENTIMETER</a></li><li><a href="/pages/unit/kilometer-to-millimeter">KILOMETER to MILLIMETER</a></li><li><a href="/pages/unit/kilometer-to-yard">KILOMETER to YARD</a></li><li><a href="/pages/unit/liter-to-cup">LITER to CUP</a></li><li><a href="/pages/unit/liter-to-gallon">LITER to GALLON</a></li><li><a href="/pages/unit/liter-to-milliliter">LITER to MILLILITER</a></li><li><a href="/pages/unit/liter-to-pint">LITER to PINT</a></li><li><a href="/pages/unit/meter-to-centimeter">METER to CENTIMETER</a></li><li><a href="/pages/unit/meter-to-foot">METER to FOOT</a></li><li><a href="/pages/unit/meter-to-inch">METER to INCH</a></li><li><a href="/pages/unit/meter-to-kilometer">METER to KILOMETER</a></li><li><a href="/pages/unit/meter-to-mile">METER to MILE</a></li><li><a href="/pages/unit/meter-to-millimeter">METER to MILLIMETER</a></li><li><a href="/pages/unit/meter-to-yard">METER to YARD</a></li><li><a href="/pages/unit/mile-to-centimeter">MILE to CENTIMETER</a></li><li><a href="/pages/unit/mile-to-kilometer">MILE to KILOMETER</a></li><li><a href="/pages/unit/mile-to-millimeter">MILE to MILLIMETER</a></li><li><a href="/pages/unit/mile-to-yard">MILE to YARD</a></li><li><a href="/pages/unit/milliliter-to-cup">MILLILITER to CUP</a></li><li><a href="/pages/unit/milliliter-to-pint">MILLILITER to PINT</a></li><li><a href="/pages/unit/millimeter-to-yard">MILLIMETER to YARD</a></li><li><a href="/pages/unit/minute-to-day">MINUTE to DAY</a></li><li><a href="/pages/unit/minute-to-hour">MINUTE to HOUR</a></li><li><a href="/pages/unit/pound-to-ounce">POUND to OUNCE</a></li><li><a href="/pages/unit/second-to-day">SECOND to DAY</a></li><li><a href="/pages/unit/second-to-hour">SECOND to HOUR</a></li><li><a href="/pages/unit/second-to-minute">SECOND to MINUTE</a></li></ul></section><section class="block"><h2>Frequently Asked Questions</h2><details><summary>Which volume units are used?</summary><p>Cups, pints and gallons use US customary measures. A US gallon is about 3.785 liters. An imperial gallon is larger.</p></details><details><summary>Why does temperature use an extra step?</summary><p>Temperature scales have different zero points. For example, multiply degrees Celsius by 1.8 and add 32 to get degrees Fahrenheit.</p></details></section><p class="return"><a href="/tools">Browse all tools</a></p></main><footer></footer><script id="page-translations" type="application/json">{"all conversions":["Todas las conversiones","Toutes les conversions","Todas as conversões"],"choose a measurement":["Elige una medida","Choisissez une mesure","Escolha uma medida"],"choose the starting unit, then select a compatible result. change the number to recalculate instantly.":["Elige la unidad inicial y una de destino compatible. Cambia el valor para recalcular.","Choisissez une unité de départ et une sortie compatible. Modifiez le nombre pour recalculer.","Escolha a unidade inicial e uma saída compatível. Altere o número para recalcular."],"from":["Desde","De","De"],"to":["A","Vers","Para"],"value":["Valor","Valeur","Valor"],"which volume units are used?":["¿Qué unidades de volumen se usan?","Quelles unités de volume sont utilisées ?","Quais unidades de volume são usadas?"],"cups, pints and gallons use us customary measures. a us gallon is about 3.785 liters. an imperial gallon is larger.":["Tazas, pintas y galones usan medidas estadounidenses. Un galón estadounidense equivale a unos 3,785 litros. El imperial es mayor.","Les tasses, pintes et gallons sont américains. Un gallon américain vaut environ 3,785 litres. Le gallon impérial est plus grand.","Xícaras, pintas e galões usam medidas dos EUA. Um galão americano equivale a cerca de 3,785 litros. O imperial é maior."],"why does temperature use an extra step?":["¿Por qué la temperatura requiere otro paso?","Pourquoi une étape de plus pour la température ?","Por que a temperatura exige outra etapa?"],"temperature scales have different zero points. for example, multiply degrees celsius by 1.8 and add 32 to get degrees fahrenheit.":["Las escalas tienen distintos ceros. Multiplica los grados Celsius por 1,8 y suma 32 para obtener Fahrenheit.","Les échelles ont des zéros différents. Multipliez les degrés Celsius par 1,8 puis ajoutez 32 pour obtenir des degrés Fahrenheit.","As escalas têm zeros diferentes. Multiplique graus Celsius por 1,8 e some 32 para obter Fahrenheit."]}</script><script defer src="js/catalog.js"></script><script defer src="js/unit-hub.js"></script><script src="js/navigation.js?v=13"></script></body></html>

@@ -1,0 +1,80 @@
+import {CFB,strToU8} from '../../vendor/office.mjs'
+const view=b=>new DataView(b.buffer,b.byteOffset,b.byteLength)
+export function readDoc(data){
+  const root=CFB.read(data,{type:'array'})
+  const stream=n=>new Uint8Array(CFB.find(root,n).content)
+  const doc=stream('WordDocument'),v=view(doc)
+  const flags=v.getUint16(10,true)
+  if(flags&256)throw Error('Encrypted DOC files are unsupported.')
+  const table=stream(flags&512?'1Table':'0Table'),t=view(table)
+  let p=v.getUint32(418,true)
+  while(table[p]===1)p+=3+t.getUint16(p+1,true)
+  if(table[p]!==2)throw Error('Expected a Word 97–2003 text document.')
+  const n=(t.getUint32(p+1,true)-4)/12
+  p+=5
+  const end=v.getUint32(76,true)
+  let text=''
+  for(let i=0;i<n;i++){
+    const start=t.getUint32(p+i*4,true)
+    if(start>=end)break
+    const len=Math.min(end,t.getUint32(p+i*4+4,true))-start
+    const fc=t.getUint32(p+4*(n+1)+8*i+2,true)
+    const compressed=!!(fc&0x40000000), offset=(fc&0x3fffffff)/(compressed?2:1)
+    text+=new TextDecoder(compressed?'windows-1252':'utf-16le').decode(doc.subarray(offset,offset+len*(compressed?1:2)))
+  }
+  return text.replaceAll('\r','\n')
+}
+// Minimal Word 97 FIB and a single Unicode piece in the 0Table stream.
+export function writeDoc(text){
+  text=text.replaceAll('\n','\r')+'\r'
+  const len=1024+2*text.length,doc=new Uint8Array(Math.max(4096,len)),d=view(doc)
+  for(const [p,x] of [[0,0xa5ec],[2,193],[6,1033],[10,0x1004],[12,191],[32,14],[62,22],[152,93]])d.setUint16(p,x,true)
+  for(const [p,x] of [[24,1024],[28,len],[64,len],[76,text.length],[418,0],[422,21]])d.setUint32(p,x,true)
+  for(let i=0;i<text.length;i++)d.setUint16(1024+2*i,text.charCodeAt(i),true)
+  const table=new Uint8Array(4096),t=view(table)
+  table[0]=2;t.setUint32(1,16,true);t.setUint32(9,text.length,true);t.setUint32(15,1024,true)
+  const root=CFB.utils.cfb_new()
+  CFB.utils.cfb_add(root,'WordDocument',doc)
+  CFB.utils.cfb_add(root,'0Table',table)
+  return new Uint8Array(CFB.write(root,{type:'array'}))
+}
+// Palm database with uncompressed, UTF-8 MOBI 6 text records.
+export function writeMobi(html){
+  const body=strToU8(html),n=Math.ceil(body.length/4096)
+  if(n>65533)throw Error('Book too large.')
+  const p=78+8*(n+2)+2, data=new Uint8Array(p+256+body.length+4),v=view(data)
+  data.set(strToU8('Miscift'),0);data.set(strToU8('BOOKMOBI'),60)
+  v.setUint16(76,n+2)
+  for(let i=0;i<=n+1;i++){
+    v.setUint32(78+8*i,i?p+256+Math.min(body.length,(i-1)*4096):p)
+    v.setUint32(82+8*i,2*i)
+  }
+  v.setUint16(p,1);v.setUint32(p+4,body.length);v.setUint16(p+8,n);v.setUint16(p+10,4096)
+  data.set(strToU8('MOBI'),p+16)
+  for(const [i,x] of [[20,232],[24,2],[28,65001],[32,1],[36,6],[80,n+1],[84,248],[88,7],[92,9],[104,6],[108,n+1],[168,0xffffffff],[244,0xffffffff]])v.setUint32(p+i,x)
+  for(let i=40;i<80;i+=4)v.setUint32(p+i,0xffffffff)
+  v.setUint16(p+192,1);v.setUint16(p+194,n)
+  data.set(strToU8('Miscift'),p+248);data.set(body,p+256)
+  data.set([233,142,13,10],data.length-4)
+  return data
+}
+export function readRtf(raw){
+  if(!raw.startsWith('{\\rtf'))throw Error('Invalid RTF.')
+  let out='',skip=false,uc=1,ignore=0
+  const stack=[]
+  for(const [token,word,num,hex] of raw.matchAll(/\\([a-z]+)(-?\d+)? ?|\\'([\da-f]{2})|\\.|[{}]|[^\r\n]/gi)){
+    if(token==='{')stack.push([skip,uc])
+    else if(token==='}')[skip,uc]=stack.pop()||[false,1]
+    else if(token==='\\*'||['fonttbl','colortbl','stylesheet','info','pict','object','header','footer','fldinst'].includes(word))skip=true
+    else if(!skip){
+      if(word==='uc')uc=+num
+      else if(word==='u'){out+=String.fromCharCode(+num);ignore=uc}
+      else if(ignore)ignore--
+      else if(word==='par'||word==='line')out+='\n'
+      else if(word==='tab')out+='\t'
+      else if(hex)out+=new TextDecoder('windows-1252').decode(Uint8Array.of(parseInt(hex,16)))
+      else if(!word)out+=token.at(-1)
+    }
+  }
+  return out
+}

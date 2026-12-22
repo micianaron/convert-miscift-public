@@ -1,0 +1,344 @@
+// A same-document results page keeps files in memory and avoids uploading or storing them.
+const downloads = (() => {
+  const page = document.createElement('section')
+  page.className = 'download-page'
+  page.hidden = true
+  page.innerHTML = `
+    <div class="result-symbol" aria-hidden="true"><i></i></div>
+    <h1 tabindex="-1" aria-live="polite"></h1>
+    <p class="result-summary"></p>
+    <div class="result-layout">
+      <aside class="result-support" aria-label="Support Miscift">
+        <svg viewBox="0 0 200 120" width="176" height="106" fill="none" aria-hidden="true">
+          <ellipse cx="103" cy="104" rx="74" ry="8" fill="#f8b875"/>
+          <g stroke="#713610" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M135 42h12c29 0 25 38-15 37" stroke-width="13"/>
+            <path d="M135 42h12c29 0 25 38-15 37" stroke="#fffaf4" stroke-width="6"/>
+            <path d="M46 38h96v15q0 48-48 48T46 53Z" fill="#fffaf4"/>
+            <ellipse cx="94" cy="38" rx="48" ry="10" fill="#ffcc8a"/>
+            <ellipse cx="94" cy="40" rx="37" ry="5" fill="#8a471e" stroke="none"/>
+            <path d="M83 22c-9-9 5-10 0-18m22 18c-8-7 4-9 1-15" stroke="#bb6328"/>
+            <path d="M30 37v14m-7-7h14m128-24v10m-5-5h10m-5 55v12m-6-6h12" stroke="#e57c25"/>
+            <path d="M94 85C58 65 86 50 94 64c8-14 36 1 0 21Z" stroke="none" fill="#f17632"/>
+            <path d="M40 98h108l-9 7H49Z" fill="#fffaf4"/>
+          </g>
+        </svg>
+        <h2>Support Miscift</h2>
+        <p>Did this save you time? Your donation helps keep these tools free and ad-free.</p>
+        <a class="btn donate-action" href="https://donate.stripe.com/28E4gBezV4Ph01W2pBgw001" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-heart" aria-hidden="true"></i> Donate to Miscift</a>
+      </aside>
+      <div class="result-files">
+        <div class="result-list"></div>
+        <div class="result-actions">
+          <button class="back-to-files" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> <span></span></button>
+          <a class="review-action" href="https://www.trustpilot.com/evaluate/miscift.com" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-star" aria-hidden="true"></i> Review on Trustpilot</a>
+        </div>
+        <p class="result-privacy"><i class="fa-solid fa-lock"></i> Files stay on this device. Save your downloads before refreshing or closing this tab.</p>
+      </div>
+    </div>`
+  document.body.prepend(page)
+  const title = page.querySelector('h1')
+  const icon = page.querySelector('.result-symbol i')
+  const summary = page.querySelector('.result-summary')
+  const list = page.querySelector('.result-list')
+  const back = page.querySelector('button')
+  const originalTitle = document.title
+  let current, focus
+  const sizes = ['B','KB','MB','GB']
+  function size(n) {
+    const i = Math.min(3,Math.floor(Math.log10(Math.max(1,n))/3))
+    return Number((n/1000**i).toFixed(2))+' '+sizes[i]
+  }
+  function render(){
+    const jobs = current.jobs
+    const ready = jobs.filter(j=>j.state==='ready').length
+    const failed = jobs.filter(j=>j.state==='error').length
+    const busy = ready+failed < jobs.length
+    page.classList.toggle('has-downloads',!busy && ready>0)
+    page.dataset.state = busy?'working':failed?'error':'ready'
+    icon.className = 'fa-solid '+(busy?'fa-spinner fa-spin':failed?'fa-exclamation':'fa-check')
+    const heading = busy?'Converting…':failed===jobs.length?'Conversion failed':failed?'Conversion finished':'Conversion complete'
+    if(title.textContent!==heading)title.textContent=heading
+    summary.textContent = busy ? (jobs.length===1?'Processing your file in this browser.':(ready+failed)+' of '+jobs.length+' files processed.')
+      : failed ? ready+' ready to download · '+failed+' failed'
+      : ready===1?'Your file is ready to download.':'All '+ready+' files are ready to download.'
+    back.querySelector('span').textContent = busy?'Back to converter':failed?'Back to files':'Convert more files'
+    if(!page.hidden)document.title=heading+' | Miscift'
+  }
+  function show(batch){
+    current=batch
+    if(page.hidden){
+      focus=document.activeElement
+      history.pushState({misciftResults:true},'','#downloads')
+    }
+    list.replaceChildren(...batch.jobs.map(j=>j.row))
+    page.hidden=false
+    document.body.classList.add('show-results')
+    render()
+    window.scrollTo({top:0,behavior:'instant'})
+    title.focus({preventScroll:true})
+  }
+  function hide(){
+    document.body.classList.remove('show-results')
+    page.hidden=true
+    document.title=originalTitle
+    focus?.focus({preventScroll:true})
+  }
+  window.addEventListener('popstate',()=>{
+    if(history.state?.misciftResults && current && page.hidden){
+      page.hidden=false
+      document.body.classList.add('show-results')
+      render()
+    }else hide()
+  })
+  back.onclick=()=>history.state?.misciftResults?history.back():hide()
+  function begin(files,target){
+    const batch={jobs:[]}
+    batch.jobs=files.map(file=>{
+      const row=document.createElement('article')
+      row.className='result-file'
+      row.innerHTML=`<div class="format-tag"></div>
+        <div class="result-info"><strong></strong><div class="result-size"></div>
+        <div role="status"></div><progress aria-label="Conversion progress" max="100"></progress></div>`
+      const badge=row.querySelector('.format-tag')
+      const name=row.querySelector('strong')
+      const detail=row.querySelector('.result-size')
+      const status=row.querySelector('[role=status]')
+      const progress=row.querySelector('progress')
+      name.textContent=file.name
+      badge.textContent=target.toUpperCase()
+      detail.textContent=size(file.size)
+      status.textContent='Queued'
+      const job={row,state:'queued'}
+      job.update=message=>{
+        if(job.state==='ready'||job.state==='error')return
+        job.state='working'
+        status.textContent=message
+        const match=message.match(/(\d+)%/)
+        if(match)progress.value=Number(match[1])
+        else progress.removeAttribute('value')
+      }
+      job.fail=message=>{
+        progress.remove()
+        job.state=row.dataset.state='error'
+        status.textContent=message
+        if(current===batch)render()
+      }
+      job.finish=(link,out)=>{
+        progress.remove()
+        job.state=row.dataset.state='ready'
+        name.textContent=link.download
+        detail.textContent=size(file.size)+' → '+size(out.blob.size)
+        status.textContent=[out.note, out.blob.size>=file.size && file.name.toLowerCase().endsWith('.'+target)?'No size reduction.':''].filter(Boolean).join(' ')
+        link.className='btn btn-primary'
+        link.setAttribute('aria-label','Download '+link.download)
+        link.innerHTML='<i class="fa-solid fa-download"></i> Download'
+        row.append(link)
+        if(current===batch)render()
+      }
+      return job
+    })
+    batch.reopen=()=>show(batch)
+    show(batch)
+    return batch
+  }
+  return {begin}
+})()
+
+// Both file pickers share one import flow. Files never pass through a proxy.
+function installFileSources(pick,input,receive){
+  function icon(name){
+    const glyph=document.createElement('i')
+    glyph.className='fa-solid fa-'+name
+    glyph.setAttribute('aria-hidden','true')
+    return glyph
+  }
+  if(!pick.querySelector('i'))pick.prepend(icon('file-arrow-up'))
+  const actions=pick.parentElement
+  actions.classList.add('file-actions')
+  const toggle=document.createElement('button')
+  toggle.className='source-toggle'
+  toggle.type='button'
+  toggle.setAttribute('aria-label','Choose file source')
+  const menu=document.createElement('div')
+  menu.className=menu.id='source-options'
+  toggle.setAttribute('aria-controls',menu.id)
+  actions.append(toggle,menu)
+  function show(open){
+    toggle.setAttribute('aria-expanded',String(open))
+    menu.hidden=!open
+    if(open){
+      menu.firstElementChild.focus({preventScroll:true})
+      menu.scrollIntoView({block:'nearest',behavior:'instant'})
+    }
+  }
+  show(false)
+  toggle.onclick=()=>show(menu.hidden)
+  document.addEventListener('click',e=>{if(!toggle.contains(e.target))show(false)})
+  actions.addEventListener('focusout',e=>{if(e.relatedTarget&&!actions.contains(e.relatedTarget))show(false)})
+  actions.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&!menu.hidden){show(false);toggle.focus()}
+    if(['ArrowDown','ArrowUp'].includes(e.key)){
+      e.preventDefault()
+      if(menu.hidden)return show(true)
+      const buttons=Array.from(menu.children)
+      buttons[(buttons.indexOf(e.target)+(e.key==='ArrowDown'?1:-1)+buttons.length)%buttons.length].focus()
+    }
+  })
+  function add(label,symbol,fn){
+    const button=document.createElement('button')
+    button.type='button'
+    button.textContent=label
+    button.prepend(icon(symbol))
+    button.onclick=e=>{e.stopPropagation();show(false);toggle.focus({preventScroll:true});fn()}
+    menu.append(button)
+  }
+  const accepts=file=>!input.accept||input.accept.split(',').some(ext=>file.name.toLowerCase().endsWith(ext))
+  const panel=document.createElement('dialog')
+  panel.className='import-panel'
+  panel.setAttribute('aria-labelledby','import-heading')
+  panel.innerHTML='<form><h2 id="import-heading"></h2><p id="import-tip"></p><input type="url" placeholder="https://…" autocomplete="off" spellcheck="false"><textarea spellcheck="false"></textarea><p role="status"></p><div class="import-actions"><button type="button">Cancel</button><button class="btn-primary" type="submit"></button></div></form>'
+  document.body.append(panel)
+  const [form,heading,tip,url,text,status,cancel,submit]=['form','h2','#import-tip','input','textarea','[role=status]','[type=button]','[type=submit]'].map(s=>panel.querySelector(s))
+  for(const field of [url,text]){
+    field.setAttribute('aria-labelledby','import-heading')
+    field.setAttribute('aria-describedby','import-tip')
+  }
+  let controller
+  function close(){
+    controller?.abort()
+    controller=null
+    form.reset()
+    panel.close()
+  }
+  cancel.onclick=close
+  panel.oncancel=e=>{e.preventDefault();close()}
+  const paste='Paste from clipboard',link='From URL'
+  const canText=!input.accept||input.accept.split(',').includes('.txt')
+  function open(title,error=''){
+    const remote=title===link
+    heading.textContent=title
+    status.textContent=error
+    tip.textContent=remote?'Use a direct HTTPS file link. Your browser contacts the source site. Links requiring sign-in or blocking browser access will not work.':
+      title===paste?(canText?'Paste a file, image or plain text here. Text becomes a TXT file.':'Paste a file matching this converter. Copied images are usually PNG.'):''
+    url.hidden=!remote
+    url.required=remote
+    text.hidden=title!==paste
+    submit.hidden=title!==paste&&!remote
+    submit.disabled=url.disabled=false
+    submit.textContent=remote?'Import file':'Use clipboard'
+    cancel.textContent=submit.hidden?'Close':'Cancel'
+    panel.showModal()
+    ;(remote?url:title===paste?text:cancel).focus()
+  }
+  function deliver(files){
+    if(!files.length||!files.every(accepts)){
+      status.textContent='Choose a file matching this converter.'
+      return
+    }
+    close()
+    receive(files)
+  }
+  add('From device','device',()=>input.click())
+  const folder=document.createElement('input')
+  if('webkitdirectory' in folder){
+    folder.type='file'
+    folder.webkitdirectory=true
+    folder.hidden=true
+    actions.append(folder)
+    add('From folder','folder-open',()=>folder.click())
+    folder.onchange=()=>{
+      const files=Array.from(folder.files).filter(accepts)
+      folder.value=''
+      if(files.length)receive(files)
+      else open('From folder','No matching files in this folder.')
+    }
+  }
+  add(link,'link',()=>open(link))
+  add(paste,'paste',()=>open(paste))
+  const plain=value=>new File([value],'clipboard.txt',{type:'text/plain'})
+  text.onpaste=e=>{
+    const files=Array.from(e.clipboardData?.files||[])
+    if(files.length){e.preventDefault();deliver(files)}
+    else if(!canText){e.preventDefault();status.textContent='Choose a file matching this converter.'}
+  }
+  text.oninput=()=>{submit.textContent=text.value?'Import text':'Use clipboard'}
+  document.addEventListener('paste',e=>{
+    if(panel.open||pick.disabled||document.body.matches('.show-results,.search-open')||e.target.isContentEditable||e.target.closest('input,textarea,select'))return
+    const files=Array.from(e.clipboardData?.files||[])
+    if(files.length){
+      e.preventDefault()
+      show(false)
+      if(files.every(accepts))receive(files)
+      else open(paste,'Choose a file matching this converter.')
+    }
+  })
+  form.onsubmit=async e=>{
+    e.preventDefault()
+    if(submit.disabled)return
+    status.textContent=''
+    if(url.hidden){
+      if(text.value&&canText)return deliver([plain(text.value)])
+      const token=controller=new AbortController()
+      try{
+        const files=[]
+        for(const item of await navigator.clipboard.read()){
+          const type=item.types.find(x=>x.startsWith('image/'))||(canText&&item.types.includes('text/plain')?'text/plain':null)
+          if(!type)continue
+          const blob=await item.getType(type)
+          files.push(new File([blob],'clipboard.'+(type==='text/plain'?'txt':type.split('/')[1]),{type}))
+        }
+        if(!token.signal.aborted)deliver(files)
+      }catch{
+        if(!token.signal.aborted){status.textContent='Clipboard unavailable. Paste directly into the box.';text.focus()}
+      }
+      return
+    }
+    let address
+    try{
+      address=new URL(url.value)
+      if(address.protocol!=='https:'||address.username||address.password)throw Error()
+    }catch{status.textContent='Enter a direct HTTPS file link.';return}
+    const task=controller=new AbortController()
+    let message='Cannot read this link. Download the file and choose it from your device.'
+    const timer=setTimeout(()=>task.abort(),120000)
+    submit.disabled=url.disabled=true
+    status.textContent='Importing file…'
+    try{
+      const res=await fetch(address,{signal:task.signal,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'})
+      if(!res.ok||!res.body)throw Error()
+      const type=(res.headers.get('content-type')||'').split(';')[0].trim().toLowerCase()
+      let name=decodeURIComponent(new URL(res.url||address).pathname.split('/').pop()).replace(/[/\\\x00-\x1f]/g,'_')
+      const ext={'image/jpeg':'jpg','image/png':'png','image/webp':'webp','image/gif':'gif','image/svg+xml':'svg','application/pdf':'pdf','text/plain':'txt','application/zip':'zip','video/mp4':'mp4','audio/mpeg':'mp3'}[type]
+      if(!/\.\w+$/.test(name)&&ext)name=(name||'file')+'.'+ext
+      if(type==='text/html'&&!/\.html?$/i.test(name))throw Error()
+      if(!accepts({name})||!name.includes('.')){
+        message='Choose a file matching this converter.'
+        throw Error()
+      }
+      const max=1e9
+      message='Choose a file up to 1 GB.'
+      if(Number(res.headers.get('content-length'))>max)throw Error()
+      const reader=res.body.getReader(),chunks=[]
+      let size=0
+      while(true){
+        message='Cannot read this link. Download the file and choose it from your device.'
+        const {done,value}=await reader.read()
+        if(done)break
+        size+=value.byteLength
+        if(size>max){message='Choose a file up to 1 GB.';throw Error()}
+        chunks.push(value)
+      }
+      if(!size){message='This file is empty.';throw Error()}
+      if(controller===task)deliver([new File(chunks,name,{type})])
+    }catch{
+      if(controller===task){
+        task.abort()
+        status.textContent=message
+        submit.disabled=url.disabled=false
+        url.focus()
+      }
+    }finally{clearTimeout(timer)}
+  }
+  return toggle
+}

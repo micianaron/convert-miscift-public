@@ -1,0 +1,65 @@
+const asset=name=>new URL('../../vendor/'+name,import.meta.url).href
+let loading
+async function load(){
+  if(!window.FFmpegWASM)await new Promise((resolve,reject)=>{
+    const s=document.createElement('script')
+    s.src=asset('ffmpeg.js');s.onload=resolve;s.onerror=()=>reject(Error('Cannot load FFmpeg.'))
+    document.head.append(s)
+  })
+  const parts=await Promise.all(['core-00','core-01'].map(async name=>{
+    const r=await fetch(asset(name))
+    if(!r.ok)throw Error('Cannot load media engine.')
+    return r.arrayBuffer()
+  }))
+  return URL.createObjectURL(new Blob(parts,{type:'application/wasm'}))
+}
+function seconds(t){
+  if(!/^([0-9]+:){0,2}[0-9]+(\.\d+)?$/.test(t))throw Error('Use seconds or HH:MM:SS.')
+  return t.split(':').reduce((n,s)=>60*n+Number(s),0)
+}
+export async function convert(file,o,status){
+  status('Loading local FFmpeg…')
+  loading ||= load().catch(e=>{loading=null;throw e})
+  const wasmURL=await loading
+  let timer
+  const ff=new window.FFmpegWASM.FFmpeg()
+  const t=o.target, input='in.'+o.source, output='out.'+t
+  const audio={mp3:'libmp3lame',aac:'aac',m4a:'aac',wma:'wmav2',ogg:'libvorbis',wav:'pcm_s16le',flac:'flac'}
+  const video={webm:'libvpx',wmv:'wmv2',flv:'flv',avi:'mpeg4'}
+  const args=['-i',input]
+  let detail=''
+  ff.on('log',({message})=>{if(/failed|error|unknown|invalid/i.test(message))detail=message.slice(0,140)})
+  ff.on('progress',({progress})=>{if(progress>=0&&progress<=1)status('Transcoding '+Math.round(progress*100)+'%')})
+  try{
+    timer=setTimeout(()=>ff.terminate(),600000)
+    await ff.load({coreURL:asset('ffmpeg-core.js'),wasmURL})
+    if(audio[t]){
+      args.push('-vn','-c:a',audio[t])
+      if(!['flac','wav'].includes(t)){
+        const rate=[o.compress?128:192,320,256,128][o.a]
+        args.push('-b:a',rate+'k')
+        if(['ogg','wma'].includes(t))args.push('-ac','2')
+      }else if(t==='flac')args.push('-compression_level','8')
+      if(o.b||['ogg','wma'].includes(t))args.push('-ar',o.b===1?'48000':'44100')
+    }else{
+      const from=o.start?seconds(o.start):0
+      if(from)args.push('-ss',String(from))
+      if(o.end){
+        const duration=seconds(o.end)-from
+        if(duration<=0)throw Error('End time must be after start time.')
+        args.push('-t',String(duration))
+      }
+      const codec=video[t]||'libx264'
+      args.push('-map','0:v:0','-map','0:a:0?','-c:v',codec,'-pix_fmt','yuv420p',
+        '-c:a',({webm:'libvorbis',wmv:'wmav2',avi:'libmp3lame'})[t]||'aac',
+        '-vf',o.b?'scale=-2:'+['',1080,720,480][o.b]:'pad=ceil(iw/2)*2:ceil(ih/2)*2')
+      if(codec.startsWith('libx'))args.push('-preset',['veryfast','ultrafast','medium'][o.a],'-crf',String((o.compress?30:23)+(o.a===2?4:0)))
+      else args.push('-b:v',o.compress?'600k':'1500k')
+    }
+    status('Transcoding…')
+    await ff.writeFile(input,new Uint8Array(await file.arrayBuffer()))
+    if(await ff.exec([...args,output])!==0)throw Error(detail||'Unsupported media or settings.')
+    const type=({mp3:'audio/mpeg',m4a:'audio/mp4',mov:'video/quicktime',mkv:'video/x-matroska',avi:'video/x-msvideo',wmv:'video/x-ms-wmv',wma:'audio/x-ms-wma',flv:'video/x-flv'})[t]||(audio[t]?'audio/':'video/')+t
+    return {blob:new Blob([await ff.readFile(output)],{type})}
+  }finally{clearTimeout(timer);ff.terminate()}
+}

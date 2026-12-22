@@ -1,0 +1,374 @@
+# Miscift
+
+> Miscift is a free website for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.
+
+## How Miscift works
+
+### Getting started
+
+Choose a file on the homepage or drop several files into the converter. Miscift uses the file extension to list available outputs. Choose a format for each file, then select Convert. If no choices appear, the site has no matching conversion for that file type. Renaming a file does not change its format.
+
+### Formats and file sources
+
+Browse the directory by category or file format. A format page lists the supported directions and selects the target when possible. Choose a folder, paste from the clipboard or enter a direct HTTPS link using the arrow beside Choose Files. The browser contacts the source site for URL imports. Some sites block these requests.
+
+### Finding tools and settings
+
+Open the magnifying glass in the header to search by format or tool name. For advanced settings, open a dedicated tool first. Set options such as image dimensions, audio sample rate or video trim times before adding files. The dedicated tool starts processing when you select the files.
+
+### Where files go
+
+Conversion runs on your device. The browser downloads the site and any conversion libraries it needs, including the media engine on first use. The converter does not send your selected files to a conversion server. Network access may still be needed to load resources. External links such as Stripe and Trustpilot open separate websites.
+
+### Saving results
+
+The results screen shows the output name and size. Use Download for each successful file. Save your results before refreshing or closing the tab. Downloads are temporary browser objects and cannot be recovered from a shared results URL. Convert more files returns you to the converter.
+
+### Size and performance
+
+Each file must be nonempty and no larger than 1 GB. Your browser can run out of memory before that limit. Image output is limited to 24 megapixels and 16,384 pixels per side. For large jobs, try one file at a time. Compression can produce a larger file, so compare the sizes before replacing your original.
+
+### What conversions preserve
+
+Document tools extract text. They do not reproduce the original layout, embedded images or scanned text. Image tools process a single frame or page. SVG output contains a raster image. Archive conversion creates a new container without retaining password protection. Check the downloaded file before deleting your original.
+
+### Using the calculators
+
+Choose a unit pair and enter a number. The result and formula update immediately without a file. Volume tools use US customary measures. For example, 10 degrees Celsius equals 50 degrees Fahrenheit.
+
+### Cost and support
+
+The tools are free to use. Donations are optional and do not unlock downloads. To report a problem, include the tool name, browser, file type and error message. Avoid including sensitive file contents.
+
+## Site links
+
+- [Home](https://convert.miscift.com/)
+- [All tools](https://convert.miscift.com/tools)
+- [Documentation](https://convert.miscift.com/docs)
+- [About Miscift](https://convert.miscift.com/about)
+- [Help and support](https://convert.miscift.com/support)
+- [Contact](https://convert.miscift.com/contact)
+- [Privacy policy](https://convert.miscift.com/privacy)
+- [Terms of service](https://convert.miscift.com/terms)
+- [License](https://convert.miscift.com/license)
+- [Donation terms](https://convert.miscift.com/donation-terms)
+
+## Tool reference
+
+### Image conversion
+
+- [BMP to SVG](https://convert.miscift.com/pages/image/bmp-to-svg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Large bitmaps need enough memory for both the source and output pixels. The SVG embeds a raster image. It does not trace editable vector paths.
+- [BMP to TIFF](https://convert.miscift.com/pages/image/bmp-to-tiff) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Large bitmaps need enough memory for both the source and output pixels. The resulting single-page TIFF stores uncompressed RGBA pixels.
+- [GIF to BMP](https://convert.miscift.com/pages/image/gif-to-bmp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Only the first frame is used. Animation is lost. The download is an uncompressed 32-bit bitmap with a white background.
+- [GIF to SVG](https://convert.miscift.com/pages/image/gif-to-svg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Only the first frame is used. Animation is lost. The SVG embeds a raster image. It does not trace editable vector paths.
+- [GIF to TIFF](https://convert.miscift.com/pages/image/gif-to-tiff) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Only the first frame is used. Animation is lost. The resulting single-page TIFF stores uncompressed RGBA pixels.
+- [JPEG to BMP](https://convert.miscift.com/pages/image/jpeg-to-bmp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. JPEG and JPG describe the same image format. The download is an uncompressed 32-bit bitmap with a white background.
+- [JPEG to GIF](https://convert.miscift.com/pages/image/jpeg-to-gif) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. JPEG and JPG describe the same image format. Choose high, medium or smallest for a palette of up to 256, 128 or 64 colors.
+- [JPEG to SVG](https://convert.miscift.com/pages/image/jpeg-to-svg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. JPEG and JPG describe the same image format. The SVG embeds a raster image. It does not trace editable vector paths.
+- [JPEG to TIFF](https://convert.miscift.com/pages/image/jpeg-to-tiff) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. JPEG and JPG describe the same image format. The resulting single-page TIFF stores uncompressed RGBA pixels.
+- [JPEG to WEBP](https://convert.miscift.com/pages/image/jpeg-to-webp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. JPEG and JPG describe the same image format. Compare a medium-quality copy with the original at full zoom.
+- [JPG to BMP](https://convert.miscift.com/pages/image/jpg-to-bmp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Re-encoding a JPEG cannot recover lost detail. The download is an uncompressed 32-bit bitmap with a white background.
+- [JPG to GIF](https://convert.miscift.com/pages/image/jpg-to-gif) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Re-encoding a JPEG cannot recover lost detail. Choose high, medium or smallest for a palette of up to 256, 128 or 64 colors.
+- [JPG to JPEG](https://convert.miscift.com/pages/image/jpg-to-jpeg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Re-encoding a JPEG cannot recover lost detail. Transparency is flattened onto white. Lower quality usually reduces file size.
+- [JPG to SVG](https://convert.miscift.com/pages/image/jpg-to-svg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Re-encoding a JPEG cannot recover lost detail. The SVG embeds a raster image. It does not trace editable vector paths.
+- [JPG to TIFF](https://convert.miscift.com/pages/image/jpg-to-tiff) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Re-encoding a JPEG cannot recover lost detail. The resulting single-page TIFF stores uncompressed RGBA pixels.
+- [JPG to WEBP](https://convert.miscift.com/pages/image/jpg-to-webp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Re-encoding a JPEG cannot recover lost detail. Compare a medium-quality copy with the original at full zoom.
+- [PNG to BMP](https://convert.miscift.com/pages/image/png-to-bmp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Check transparent edges in the result if your original has an alpha channel. The download is an uncompressed 32-bit bitmap with a white background.
+- [PNG to GIF](https://convert.miscift.com/pages/image/png-to-gif) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Check transparent edges in the result if your original has an alpha channel. Choose high, medium or smallest for a palette of up to 256, 128 or 64 colors.
+- [PNG to JPEG](https://convert.miscift.com/pages/image/png-to-jpeg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Check transparent edges in the result if your original has an alpha channel. Transparency is flattened onto white. Lower quality usually reduces file size.
+- [PNG to JPG](https://convert.miscift.com/pages/image/png-to-jpg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Check transparent edges in the result if your original has an alpha channel. The white background replaces transparent pixels. Use high quality for fine edges.
+- [PNG to SVG](https://convert.miscift.com/pages/image/png-to-svg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Check transparent edges in the result if your original has an alpha channel. The SVG embeds a raster image. It does not trace editable vector paths.
+- [PNG to TIFF](https://convert.miscift.com/pages/image/png-to-tiff) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Check transparent edges in the result if your original has an alpha channel. The resulting single-page TIFF stores uncompressed RGBA pixels.
+- [PNG to WEBP](https://convert.miscift.com/pages/image/png-to-webp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Check transparent edges in the result if your original has an alpha channel. Compare a medium-quality copy with the original at full zoom.
+- [TIFF to SVG](https://convert.miscift.com/pages/image/tiff-to-svg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Only the first image in a multipage TIFF is read. The SVG embeds a raster image. It does not trace editable vector paths.
+- [WEBP to BMP](https://convert.miscift.com/pages/image/webp-to-bmp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Animated WebP files are reduced to one frame. The download is an uncompressed 32-bit bitmap with a white background.
+- [WEBP to GIF](https://convert.miscift.com/pages/image/webp-to-gif) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Animated WebP files are reduced to one frame. Choose high, medium or smallest for a palette of up to 256, 128 or 64 colors.
+- [WEBP to SVG](https://convert.miscift.com/pages/image/webp-to-svg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Animated WebP files are reduced to one frame. The SVG embeds a raster image. It does not trace editable vector paths.
+- [WEBP to TIFF](https://convert.miscift.com/pages/image/webp-to-tiff) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Animated WebP files are reduced to one frame. The resulting single-page TIFF stores uncompressed RGBA pixels.
+
+### Image compression
+
+- [Compress BMP](https://convert.miscift.com/pages/image-compress/compress-bmp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed. Large bitmaps need enough memory for both the source and output pixels. The download is an uncompressed 32-bit bitmap with a white background.
+- [Compress GIF](https://convert.miscift.com/pages/image-compress/compress-gif) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed. Only the first frame is used. Animation is lost. Choose high, medium or smallest for a palette of up to 256, 128 or 64 colors.
+- [Compress JPEG](https://convert.miscift.com/pages/image-compress/compress-jpeg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed. JPEG and JPG describe the same image format. Transparency is flattened onto white. Lower quality usually reduces file size.
+- [Compress JPG](https://convert.miscift.com/pages/image-compress/compress-jpg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed. Re-encoding a JPEG cannot recover lost detail. The white background replaces transparent pixels. Use high quality for fine edges.
+- [Compress PNG](https://convert.miscift.com/pages/image-compress/compress-png) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed. Check transparent edges in the result if your original has an alpha channel. High quality keeps all colors. Medium and Smallest reduce the palette to save space.
+- [Compress SVG](https://convert.miscift.com/pages/image-compress/compress-svg) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The browser rasterizes the source before resizing. The SVG embeds a raster image. It does not trace editable vector paths.
+- [Compress TIFF](https://convert.miscift.com/pages/image-compress/compress-tiff) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed. Only the first image in a multipage TIFF is read. The resulting single-page TIFF stores uncompressed RGBA pixels.
+- [Compress WEBP](https://convert.miscift.com/pages/image-compress/compress-webp) — Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed. Animated WebP files are reduced to one frame. Compare a medium-quality copy with the original at full zoom.
+
+### Video conversion
+
+- [AVI to FLV](https://convert.miscift.com/pages/video/avi-to-flv) — The output uses FLV video and AAC audio for legacy workflows. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [AVI to MKV](https://convert.miscift.com/pages/video/avi-to-mkv) — The Matroska file contains the first video and optional first audio track. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [AVI to MOV](https://convert.miscift.com/pages/video/avi-to-mov) — MOV wraps H.264 video and AAC audio for editing. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [AVI to WEBM](https://convert.miscift.com/pages/video/avi-to-webm) — The output uses VP8 video with Vorbis audio for browser playback. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [AVI to WMV](https://convert.miscift.com/pages/video/avi-to-wmv) — The output uses Windows Media Video 2 and Windows Media Audio. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [FLV to MKV](https://convert.miscift.com/pages/video/flv-to-mkv) — The Matroska file contains the first video and optional first audio track. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [FLV to WEBM](https://convert.miscift.com/pages/video/flv-to-webm) — The output uses VP8 video with Vorbis audio for browser playback. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MKV to WEBM](https://convert.miscift.com/pages/video/mkv-to-webm) — The output uses VP8 video with Vorbis audio for browser playback. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MOV to FLV](https://convert.miscift.com/pages/video/mov-to-flv) — The output uses FLV video and AAC audio for legacy workflows. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MOV to MKV](https://convert.miscift.com/pages/video/mov-to-mkv) — The Matroska file contains the first video and optional first audio track. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MOV to WEBM](https://convert.miscift.com/pages/video/mov-to-webm) — The output uses VP8 video with Vorbis audio for browser playback. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MOV to WMV](https://convert.miscift.com/pages/video/mov-to-wmv) — The output uses Windows Media Video 2 and Windows Media Audio. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MP4 to AVI](https://convert.miscift.com/pages/video/mp4-to-avi) — AVI uses MPEG-4 video with MP3 audio for older players. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MP4 to FLV](https://convert.miscift.com/pages/video/mp4-to-flv) — The output uses FLV video and AAC audio for legacy workflows. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MP4 to MKV](https://convert.miscift.com/pages/video/mp4-to-mkv) — The Matroska file contains the first video and optional first audio track. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MP4 to MOV](https://convert.miscift.com/pages/video/mp4-to-mov) — MOV wraps H.264 video and AAC audio for editing. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MP4 to WEBM](https://convert.miscift.com/pages/video/mp4-to-webm) — The output uses VP8 video with Vorbis audio for browser playback. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [MP4 to WMV](https://convert.miscift.com/pages/video/mp4-to-wmv) — The output uses Windows Media Video 2 and Windows Media Audio. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [WMV to FLV](https://convert.miscift.com/pages/video/wmv-to-flv) — The output uses FLV video and AAC audio for legacy workflows. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [WMV to MKV](https://convert.miscift.com/pages/video/wmv-to-mkv) — The Matroska file contains the first video and optional first audio track. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+- [WMV to WEBM](https://convert.miscift.com/pages/video/wmv-to-webm) — The output uses VP8 video with Vorbis audio for browser playback. Set start and end times in seconds or HH:MM:SS before selecting your video. The first use loads the local media engine. Large files depend on available memory.
+
+### Video compression
+
+- [Compress AVI](https://convert.miscift.com/pages/video-compress/compress-avi) — AVI uses MPEG-4 video with MP3 audio for older players. Set start and end times in seconds or HH:MM:SS before selecting your video. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress FLV](https://convert.miscift.com/pages/video-compress/compress-flv) — The output uses FLV video and AAC audio for legacy workflows. Set start and end times in seconds or HH:MM:SS before selecting your video. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress MKV](https://convert.miscift.com/pages/video-compress/compress-mkv) — The Matroska file contains the first video and optional first audio track. Set start and end times in seconds or HH:MM:SS before selecting your video. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress MOV](https://convert.miscift.com/pages/video-compress/compress-mov) — MOV wraps H.264 video and AAC audio for editing. Set start and end times in seconds or HH:MM:SS before selecting your video. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress MP4](https://convert.miscift.com/pages/video-compress/compress-mp4) — Choose the fast H.264 preset for short previews or the smaller file preset to save space. Set start and end times in seconds or HH:MM:SS before selecting your video. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress WEBM](https://convert.miscift.com/pages/video-compress/compress-webm) — The output uses VP8 video with Vorbis audio for browser playback. Set start and end times in seconds or HH:MM:SS before selecting your video. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress WMV](https://convert.miscift.com/pages/video-compress/compress-wmv) — The output uses Windows Media Video 2 and Windows Media Audio. Set start and end times in seconds or HH:MM:SS before selecting your video. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+
+### Audio conversion
+
+- [AAC to FLAC](https://convert.miscift.com/pages/audio/aac-to-flac) — FLAC stores decoded samples losslessly but cannot restore detail lost earlier. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [AAC to M4A](https://convert.miscift.com/pages/audio/aac-to-m4a) — The result wraps AAC audio in an MPEG-4 container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [AAC to OGG](https://convert.miscift.com/pages/audio/aac-to-ogg) — The result uses stereo Vorbis audio in an Ogg container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [AAC to WMA](https://convert.miscift.com/pages/audio/aac-to-wma) — WMA uses stereo Windows Media Audio. Check playback on the target device. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [FLAC to M4A](https://convert.miscift.com/pages/audio/flac-to-m4a) — The result wraps AAC audio in an MPEG-4 container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [FLAC to OGG](https://convert.miscift.com/pages/audio/flac-to-ogg) — The result uses stereo Vorbis audio in an Ogg container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [FLAC to WMA](https://convert.miscift.com/pages/audio/flac-to-wma) — WMA uses stereo Windows Media Audio. Check playback on the target device. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [M4A to WMA](https://convert.miscift.com/pages/audio/m4a-to-wma) — WMA uses stereo Windows Media Audio. Check playback on the target device. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [MP3 to AAC](https://convert.miscift.com/pages/audio/mp3-to-aac) — The output is a raw AAC stream. Use M4A when a player requires a container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [MP3 to FLAC](https://convert.miscift.com/pages/audio/mp3-to-flac) — FLAC stores decoded samples losslessly but cannot restore detail lost earlier. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [MP3 to M4A](https://convert.miscift.com/pages/audio/mp3-to-m4a) — The result wraps AAC audio in an MPEG-4 container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [MP3 to OGG](https://convert.miscift.com/pages/audio/mp3-to-ogg) — The result uses stereo Vorbis audio in an Ogg container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [MP3 to WAV](https://convert.miscift.com/pages/audio/mp3-to-wav) — The result uses 16-bit PCM. Uncompressed WAV can be larger than the input. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [MP3 to WMA](https://convert.miscift.com/pages/audio/mp3-to-wma) — WMA uses stereo Windows Media Audio. Check playback on the target device. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [OGG to M4A](https://convert.miscift.com/pages/audio/ogg-to-m4a) — The result wraps AAC audio in an MPEG-4 container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [OGG to WMA](https://convert.miscift.com/pages/audio/ogg-to-wma) — WMA uses stereo Windows Media Audio. Check playback on the target device. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [WAV to AAC](https://convert.miscift.com/pages/audio/wav-to-aac) — The output is a raw AAC stream. Use M4A when a player requires a container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [WAV to FLAC](https://convert.miscift.com/pages/audio/wav-to-flac) — FLAC stores decoded samples losslessly but cannot restore detail lost earlier. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [WAV to M4A](https://convert.miscift.com/pages/audio/wav-to-m4a) — The result wraps AAC audio in an MPEG-4 container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [WAV to OGG](https://convert.miscift.com/pages/audio/wav-to-ogg) — The result uses stereo Vorbis audio in an Ogg container. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+- [WAV to WMA](https://convert.miscift.com/pages/audio/wav-to-wma) — WMA uses stereo Windows Media Audio. Check playback on the target device. Choose the sample rate before selecting your audio. The first use loads the local media engine. Large files depend on available memory.
+
+### Audio compression
+
+- [Compress AAC](https://convert.miscift.com/pages/audio-compress/compress-aac) — The output is a raw AAC stream. Use M4A when a player requires a container. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress FLAC](https://convert.miscift.com/pages/audio-compress/compress-flac) — FLAC stores decoded samples losslessly but cannot restore detail lost earlier. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress M4A](https://convert.miscift.com/pages/audio-compress/compress-m4a) — The result wraps AAC audio in an MPEG-4 container. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress MP3](https://convert.miscift.com/pages/audio-compress/compress-mp3) — MP3 is lossy. Compare the 128 and 320 kbps settings on headphones. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress OGG](https://convert.miscift.com/pages/audio-compress/compress-ogg) — The result uses stereo Vorbis audio in an Ogg container. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress WAV](https://convert.miscift.com/pages/audio-compress/compress-wav) — The result uses 16-bit PCM. Uncompressed WAV can be larger than the input. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+- [Compress WMA](https://convert.miscift.com/pages/audio-compress/compress-wma) — WMA uses stereo Windows Media Audio. Check playback on the target device. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed. The first use loads the local media engine. Large files depend on available memory.
+
+### Documents and ebooks
+
+- [DOC to DOCX](https://convert.miscift.com/pages/document/doc-to-docx) — Use an unencrypted Word 97–2003 document. Open the new Word document to review paragraph breaks before editing. Text conversion only. Images, styling and original layout are not preserved.
+- [DOC to EPUB](https://convert.miscift.com/pages/document/doc-to-epub) — Use an unencrypted Word 97–2003 document. The book contains one reflowable chapter and a table of contents. Text conversion only. Images, styling and original layout are not preserved.
+- [DOC to HTML](https://convert.miscift.com/pages/document/doc-to-html) — Use an unencrypted Word 97–2003 document. Text is escaped and saved as paragraphs in a standalone web page. Text conversion only. Images, styling and original layout are not preserved.
+- [DOC to MOBI](https://convert.miscift.com/pages/document/doc-to-mobi) — Use an unencrypted Word 97–2003 document. The output uses legacy MOBI 6 with uncompressed text records. Text conversion only. Images, styling and original layout are not preserved.
+- [DOC to PDF](https://convert.miscift.com/pages/document/doc-to-pdf) — Use an unencrypted Word 97–2003 document. Long lines wrap and flow onto additional pages. Check glyphs in the output. Text conversion only. Images, styling and original layout are not preserved.
+- [DOC to RTF](https://convert.miscift.com/pages/document/doc-to-rtf) — Use an unencrypted Word 97–2003 document. The result stores Unicode text and paragraph breaks in Rich Text Format. Text conversion only. Images, styling and original layout are not preserved.
+- [DOC to TXT](https://convert.miscift.com/pages/document/doc-to-txt) — Use an unencrypted Word 97–2003 document. The result is plain UTF-8 text, ready for a text editor. Text conversion only. Images, styling and original layout are not preserved.
+- [DOCX to DOC](https://convert.miscift.com/pages/document/docx-to-doc) — The converter reads the main document body, including paragraphs in tables. The download uses a basic Word 97 binary text layout. Check it in your editor. Text conversion only. Images, styling and original layout are not preserved.
+- [DOCX to EPUB](https://convert.miscift.com/pages/document/docx-to-epub) — The converter reads the main document body, including paragraphs in tables. The book contains one reflowable chapter and a table of contents. Text conversion only. Images, styling and original layout are not preserved.
+- [DOCX to HTML](https://convert.miscift.com/pages/document/docx-to-html) — The converter reads the main document body, including paragraphs in tables. Text is escaped and saved as paragraphs in a standalone web page. Text conversion only. Images, styling and original layout are not preserved.
+- [DOCX to MOBI](https://convert.miscift.com/pages/document/docx-to-mobi) — The converter reads the main document body, including paragraphs in tables. The output uses legacy MOBI 6 with uncompressed text records. Text conversion only. Images, styling and original layout are not preserved.
+- [DOCX to PDF](https://convert.miscift.com/pages/document/docx-to-pdf) — The converter reads the main document body, including paragraphs in tables. Long lines wrap and flow onto additional pages. Check glyphs in the output. Text conversion only. Images, styling and original layout are not preserved.
+- [DOCX to RTF](https://convert.miscift.com/pages/document/docx-to-rtf) — The converter reads the main document body, including paragraphs in tables. The result stores Unicode text and paragraph breaks in Rich Text Format. Text conversion only. Images, styling and original layout are not preserved.
+- [DOCX to TXT](https://convert.miscift.com/pages/document/docx-to-txt) — The converter reads the main document body, including paragraphs in tables. The result is plain UTF-8 text, ready for a text editor. Text conversion only. Images, styling and original layout are not preserved.
+- [EPUB to DOC](https://convert.miscift.com/pages/document/epub-to-doc) — Chapters are read in the order specified by the book’s spine. The download uses a basic Word 97 binary text layout. Check it in your editor. Text conversion only. Images, styling and original layout are not preserved.
+- [EPUB to DOCX](https://convert.miscift.com/pages/document/epub-to-docx) — Chapters are read in the order specified by the book’s spine. Open the new Word document to review paragraph breaks before editing. Text conversion only. Images, styling and original layout are not preserved.
+- [EPUB to HTML](https://convert.miscift.com/pages/document/epub-to-html) — Chapters are read in the order specified by the book’s spine. Text is escaped and saved as paragraphs in a standalone web page. Text conversion only. Images, styling and original layout are not preserved.
+- [EPUB to MOBI](https://convert.miscift.com/pages/document/epub-to-mobi) — Chapters are read in the order specified by the book’s spine. The output uses legacy MOBI 6 with uncompressed text records. Text conversion only. Images, styling and original layout are not preserved.
+- [EPUB to PDF](https://convert.miscift.com/pages/document/epub-to-pdf) — Chapters are read in the order specified by the book’s spine. Long lines wrap and flow onto additional pages. Check glyphs in the output. Text conversion only. Images, styling and original layout are not preserved.
+- [EPUB to RTF](https://convert.miscift.com/pages/document/epub-to-rtf) — Chapters are read in the order specified by the book’s spine. The result stores Unicode text and paragraph breaks in Rich Text Format. Text conversion only. Images, styling and original layout are not preserved.
+- [EPUB to TXT](https://convert.miscift.com/pages/document/epub-to-txt) — Chapters are read in the order specified by the book’s spine. The result is plain UTF-8 text, ready for a text editor. Text conversion only. Images, styling and original layout are not preserved.
+- [HTML to DOC](https://convert.miscift.com/pages/document/html-to-doc) — Visible body text is extracted without running scripts or fetching images. The download uses a basic Word 97 binary text layout. Check it in your editor. Text conversion only. Images, styling and original layout are not preserved.
+- [HTML to DOCX](https://convert.miscift.com/pages/document/html-to-docx) — Visible body text is extracted without running scripts or fetching images. Open the new Word document to review paragraph breaks before editing. Text conversion only. Images, styling and original layout are not preserved.
+- [HTML to EPUB](https://convert.miscift.com/pages/document/html-to-epub) — Visible body text is extracted without running scripts or fetching images. The book contains one reflowable chapter and a table of contents. Text conversion only. Images, styling and original layout are not preserved.
+- [HTML to MOBI](https://convert.miscift.com/pages/document/html-to-mobi) — Visible body text is extracted without running scripts or fetching images. The output uses legacy MOBI 6 with uncompressed text records. Text conversion only. Images, styling and original layout are not preserved.
+- [HTML to PDF](https://convert.miscift.com/pages/document/html-to-pdf) — Visible body text is extracted without running scripts or fetching images. Long lines wrap and flow onto additional pages. Check glyphs in the output. Text conversion only. Images, styling and original layout are not preserved.
+- [HTML to RTF](https://convert.miscift.com/pages/document/html-to-rtf) — Visible body text is extracted without running scripts or fetching images. The result stores Unicode text and paragraph breaks in Rich Text Format. Text conversion only. Images, styling and original layout are not preserved.
+- [HTML to TXT](https://convert.miscift.com/pages/document/html-to-txt) — Visible body text is extracted without running scripts or fetching images. The result is plain UTF-8 text, ready for a text editor. Text conversion only. Images, styling and original layout are not preserved.
+- [MOBI to DOC](https://convert.miscift.com/pages/document/mobi-to-doc) — Use a DRM-free book. Some formatting may appear as Markdown. The download uses a basic Word 97 binary text layout. Check it in your editor. Text conversion only. Images, styling and original layout are not preserved.
+- [MOBI to DOCX](https://convert.miscift.com/pages/document/mobi-to-docx) — Use a DRM-free book. Some formatting may appear as Markdown. Open the new Word document to review paragraph breaks before editing. Text conversion only. Images, styling and original layout are not preserved.
+- [MOBI to EPUB](https://convert.miscift.com/pages/document/mobi-to-epub) — Use a DRM-free book. Some formatting may appear as Markdown. The book contains one reflowable chapter and a table of contents. Text conversion only. Images, styling and original layout are not preserved.
+- [MOBI to HTML](https://convert.miscift.com/pages/document/mobi-to-html) — Use a DRM-free book. Some formatting may appear as Markdown. Text is escaped and saved as paragraphs in a standalone web page. Text conversion only. Images, styling and original layout are not preserved.
+- [MOBI to PDF](https://convert.miscift.com/pages/document/mobi-to-pdf) — Use a DRM-free book. Some formatting may appear as Markdown. Long lines wrap and flow onto additional pages. Check glyphs in the output. Text conversion only. Images, styling and original layout are not preserved.
+- [MOBI to RTF](https://convert.miscift.com/pages/document/mobi-to-rtf) — Use a DRM-free book. Some formatting may appear as Markdown. The result stores Unicode text and paragraph breaks in Rich Text Format. Text conversion only. Images, styling and original layout are not preserved.
+- [MOBI to TXT](https://convert.miscift.com/pages/document/mobi-to-txt) — Use a DRM-free book. Some formatting may appear as Markdown. The result is plain UTF-8 text, ready for a text editor. Text conversion only. Images, styling and original layout are not preserved.
+- [PDF to DOC](https://convert.miscift.com/pages/document/pdf-to-doc) — Text-based PDFs work best. Scanned pages require OCR. The download uses a basic Word 97 binary text layout. Check it in your editor. Text conversion only. Images, styling and original layout are not preserved.
+- [PDF to DOCX](https://convert.miscift.com/pages/document/pdf-to-docx) — Text-based PDFs work best. Scanned pages require OCR. Open the new Word document to review paragraph breaks before editing. Text conversion only. Images, styling and original layout are not preserved.
+- [PDF to EPUB](https://convert.miscift.com/pages/document/pdf-to-epub) — Text-based PDFs work best. Scanned pages require OCR. The book contains one reflowable chapter and a table of contents. Text conversion only. Images, styling and original layout are not preserved.
+- [PDF to HTML](https://convert.miscift.com/pages/document/pdf-to-html) — Text-based PDFs work best. Scanned pages require OCR. Text is escaped and saved as paragraphs in a standalone web page. Text conversion only. Images, styling and original layout are not preserved.
+- [PDF to MOBI](https://convert.miscift.com/pages/document/pdf-to-mobi) — Text-based PDFs work best. Scanned pages require OCR. The output uses legacy MOBI 6 with uncompressed text records. Text conversion only. Images, styling and original layout are not preserved.
+- [PDF to RTF](https://convert.miscift.com/pages/document/pdf-to-rtf) — Text-based PDFs work best. Scanned pages require OCR. The result stores Unicode text and paragraph breaks in Rich Text Format. Text conversion only. Images, styling and original layout are not preserved.
+- [PDF to TXT](https://convert.miscift.com/pages/document/pdf-to-txt) — Text-based PDFs work best. Scanned pages require OCR. The result is plain UTF-8 text, ready for a text editor. Text conversion only. Images, styling and original layout are not preserved.
+- [RTF to DOC](https://convert.miscift.com/pages/document/rtf-to-doc) — Text and Unicode escapes are read without embedded objects. The download uses a basic Word 97 binary text layout. Check it in your editor. Text conversion only. Images, styling and original layout are not preserved.
+- [RTF to DOCX](https://convert.miscift.com/pages/document/rtf-to-docx) — Text and Unicode escapes are read without embedded objects. Open the new Word document to review paragraph breaks before editing. Text conversion only. Images, styling and original layout are not preserved.
+- [RTF to EPUB](https://convert.miscift.com/pages/document/rtf-to-epub) — Text and Unicode escapes are read without embedded objects. The book contains one reflowable chapter and a table of contents. Text conversion only. Images, styling and original layout are not preserved.
+- [RTF to HTML](https://convert.miscift.com/pages/document/rtf-to-html) — Text and Unicode escapes are read without embedded objects. Text is escaped and saved as paragraphs in a standalone web page. Text conversion only. Images, styling and original layout are not preserved.
+- [RTF to MOBI](https://convert.miscift.com/pages/document/rtf-to-mobi) — Text and Unicode escapes are read without embedded objects. The output uses legacy MOBI 6 with uncompressed text records. Text conversion only. Images, styling and original layout are not preserved.
+- [RTF to PDF](https://convert.miscift.com/pages/document/rtf-to-pdf) — Text and Unicode escapes are read without embedded objects. Long lines wrap and flow onto additional pages. Check glyphs in the output. Text conversion only. Images, styling and original layout are not preserved.
+- [RTF to TXT](https://convert.miscift.com/pages/document/rtf-to-txt) — Text and Unicode escapes are read without embedded objects. The result is plain UTF-8 text, ready for a text editor. Text conversion only. Images, styling and original layout are not preserved.
+- [TXT to DOC](https://convert.miscift.com/pages/document/txt-to-doc) — Use UTF-8 or UTF-16LE text with a byte order mark. The download uses a basic Word 97 binary text layout. Check it in your editor. Text conversion only. Images, styling and original layout are not preserved.
+- [TXT to DOCX](https://convert.miscift.com/pages/document/txt-to-docx) — Use UTF-8 or UTF-16LE text with a byte order mark. Open the new Word document to review paragraph breaks before editing. Text conversion only. Images, styling and original layout are not preserved.
+- [TXT to EPUB](https://convert.miscift.com/pages/document/txt-to-epub) — Use UTF-8 or UTF-16LE text with a byte order mark. The book contains one reflowable chapter and a table of contents. Text conversion only. Images, styling and original layout are not preserved.
+- [TXT to HTML](https://convert.miscift.com/pages/document/txt-to-html) — Use UTF-8 or UTF-16LE text with a byte order mark. Text is escaped and saved as paragraphs in a standalone web page. Text conversion only. Images, styling and original layout are not preserved.
+- [TXT to MOBI](https://convert.miscift.com/pages/document/txt-to-mobi) — Use UTF-8 or UTF-16LE text with a byte order mark. The output uses legacy MOBI 6 with uncompressed text records. Text conversion only. Images, styling and original layout are not preserved.
+- [TXT to PDF](https://convert.miscift.com/pages/document/txt-to-pdf) — Use UTF-8 or UTF-16LE text with a byte order mark. Long lines wrap and flow onto additional pages. Check glyphs in the output. Text conversion only. Images, styling and original layout are not preserved.
+- [TXT to RTF](https://convert.miscift.com/pages/document/txt-to-rtf) — Use UTF-8 or UTF-16LE text with a byte order mark. The result stores Unicode text and paragraph breaks in Rich Text Format. Text conversion only. Images, styling and original layout are not preserved.
+
+### OpenDocument text
+
+- [DOC to ODT](https://convert.miscift.com/pages/word/doc-to-odt) — Use an unencrypted Word 97–2003 document. Choose your margins before exporting for LibreOffice Writer. Text conversion only. Images, styling and original layout are not preserved.
+- [DOCX to ODT](https://convert.miscift.com/pages/word/docx-to-odt) — The converter reads the main document body, including paragraphs in tables. Choose your margins before exporting for LibreOffice Writer. Text conversion only. Images, styling and original layout are not preserved.
+- [ODT to DOC](https://convert.miscift.com/pages/word/odt-to-doc) — The converter reads paragraphs and headings from content.xml. The download uses a basic Word 97 binary text layout. Check it in your editor. Text conversion only. Images, styling and original layout are not preserved.
+- [ODT to DOCX](https://convert.miscift.com/pages/word/odt-to-docx) — The converter reads paragraphs and headings from content.xml. Open the new Word document to review paragraph breaks before editing. Text conversion only. Images, styling and original layout are not preserved.
+- [ODT to PDF](https://convert.miscift.com/pages/word/odt-to-pdf) — The converter reads paragraphs and headings from content.xml. Long lines wrap and flow onto additional pages. Check glyphs in the output. Text conversion only. Images, styling and original layout are not preserved.
+- [ODT to RTF](https://convert.miscift.com/pages/word/odt-to-rtf) — The converter reads paragraphs and headings from content.xml. The result stores Unicode text and paragraph breaks in Rich Text Format. Text conversion only. Images, styling and original layout are not preserved.
+- [ODT to TXT](https://convert.miscift.com/pages/word/odt-to-txt) — The converter reads paragraphs and headings from content.xml. The result is plain UTF-8 text, ready for a text editor. Text conversion only. Images, styling and original layout are not preserved.
+- [PDF to ODT](https://convert.miscift.com/pages/word/pdf-to-odt) — Text-based PDFs work best. Scanned pages require OCR. Choose your margins before exporting for LibreOffice Writer. Text conversion only. Images, styling and original layout are not preserved.
+- [RTF to ODT](https://convert.miscift.com/pages/word/rtf-to-odt) — Text and Unicode escapes are read without embedded objects. Choose your margins before exporting for LibreOffice Writer. Text conversion only. Images, styling and original layout are not preserved.
+- [TXT to ODT](https://convert.miscift.com/pages/word/txt-to-odt) — Use UTF-8 or UTF-16LE text with a byte order mark. Choose your margins before exporting for LibreOffice Writer. Text conversion only. Images, styling and original layout are not preserved.
+
+### Archives
+
+- [7Z to BZ2](https://convert.miscift.com/pages/zip/7z-to-bz2) — The converter unpacks the 7Z entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Multiple entries are collected in a TAR container before Bzip2 compression.
+- [7Z to GZ](https://convert.miscift.com/pages/zip/7z-to-gz) — The converter unpacks the 7Z entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Folders and files are packed into TAR and then compressed as .tar.gz.
+- [7Z to TAR](https://convert.miscift.com/pages/zip/7z-to-tar) — The converter unpacks the 7Z entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. TAR groups files and preserves folder paths without applying compression.
+- [GZ to BZ2](https://convert.miscift.com/pages/zip/gz-to-bz2) — The converter unpacks the GZ entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. A single Gzip stream is recompressed as Bzip2.
+- [RAR to 7Z](https://convert.miscift.com/pages/zip/rar-to-7z) — The converter unpacks the RAR entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Use Fast for speed or Maximum for a smaller 7z archive.
+- [RAR to BZ2](https://convert.miscift.com/pages/zip/rar-to-bz2) — The converter unpacks the RAR entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Multiple entries are collected in a TAR container before Bzip2 compression.
+- [RAR to GZ](https://convert.miscift.com/pages/zip/rar-to-gz) — The converter unpacks the RAR entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Folders and files are packed into TAR and then compressed as .tar.gz.
+- [RAR to TAR](https://convert.miscift.com/pages/zip/rar-to-tar) — The converter unpacks the RAR entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. TAR groups files and preserves folder paths without applying compression.
+- [TAR to BZ2](https://convert.miscift.com/pages/zip/tar-to-bz2) — The converter unpacks the TAR entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Multiple entries are collected in a TAR container before Bzip2 compression.
+- [TAR to GZ](https://convert.miscift.com/pages/zip/tar-to-gz) — The converter unpacks the TAR entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Folders and files are packed into TAR and then compressed as .tar.gz.
+- [ZIP to 7Z](https://convert.miscift.com/pages/zip/zip-to-7z) — The converter unpacks the ZIP entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Use Fast for speed or Maximum for a smaller 7z archive.
+- [ZIP to BZ2](https://convert.miscift.com/pages/zip/zip-to-bz2) — The converter unpacks the ZIP entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Multiple entries are collected in a TAR container before Bzip2 compression.
+- [ZIP to GZ](https://convert.miscift.com/pages/zip/zip-to-gz) — The converter unpacks the ZIP entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Folders and files are packed into TAR and then compressed as .tar.gz.
+- [ZIP to RAR](https://convert.miscift.com/pages/zip/zip-to-rar) — The converter unpacks the ZIP entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. Files are stored without compression in a RAR 4 container.
+- [ZIP to TAR](https://convert.miscift.com/pages/zip/zip-to-tar) — The converter unpacks the ZIP entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected. TAR groups files and preserves folder paths without applying compression.
+
+### Unit calculators
+
+- [CELSIUS to FAHRENHEIT](https://convert.miscift.com/pages/unit/celsius-to-fahrenheit) — Enter a value in the celsius field. The fahrenheit result updates as you type. Multiply by 1.8 and add 32. For example, 10 celsius = 50 fahrenheit. Results show up to 12 significant digits.
+- [CELSIUS to KELVIN](https://convert.miscift.com/pages/unit/celsius-to-kelvin) — Enter a value in the celsius field. The kelvin result updates as you type. Multiply by 1 and add 273.15. For example, 10 celsius = 283.15 kelvin. Results show up to 12 significant digits.
+- [CENTIMETER to MILLIMETER](https://convert.miscift.com/pages/unit/centimeter-to-millimeter) — Enter a value in the centimeter field. The millimeter result updates as you type. Multiply by 10. For example, 10 centimeter = 100 millimeter. Results show up to 12 significant digits.
+- [CENTIMETER to YARD](https://convert.miscift.com/pages/unit/centimeter-to-yard) — Enter a value in the centimeter field. The yard result updates as you type. Multiply by 0.0109361329834. For example, 10 centimeter = 0.1093613298 yard. Results show up to 12 significant digits.
+- [CUP to PINT](https://convert.miscift.com/pages/unit/cup-to-pint) — Enter a value in the cup field. The pint result updates as you type. Multiply by 0.5. For example, 10 cup = 5 pint. Volume conversions use US customary measures.
+- [FAHRENHEIT to KELVIN](https://convert.miscift.com/pages/unit/fahrenheit-to-kelvin) — Enter a value in the fahrenheit field. The kelvin result updates as you type. Multiply by 0.555555555556 and add 255.372222222. For example, 10 fahrenheit = 260.9277778 kelvin. Results show up to 12 significant digits.
+- [FOOT to CENTIMETER](https://convert.miscift.com/pages/unit/foot-to-centimeter) — Enter a value in the foot field. The centimeter result updates as you type. Multiply by 30.48. For example, 10 foot = 304.8 centimeter. Results show up to 12 significant digits.
+- [FOOT to INCH](https://convert.miscift.com/pages/unit/foot-to-inch) — Enter a value in the foot field. The inch result updates as you type. Multiply by 12. For example, 10 foot = 120 inch. Results show up to 12 significant digits.
+- [FOOT to KILOMETER](https://convert.miscift.com/pages/unit/foot-to-kilometer) — Enter a value in the foot field. The kilometer result updates as you type. Multiply by 0.0003048. For example, 10 foot = 0.003048 kilometer. Results show up to 12 significant digits.
+- [FOOT to MILE](https://convert.miscift.com/pages/unit/foot-to-mile) — Enter a value in the foot field. The mile result updates as you type. Multiply by 0.000189393939394. For example, 10 foot = 0.001893939394 mile. Results show up to 12 significant digits.
+- [FOOT to MILLIMETER](https://convert.miscift.com/pages/unit/foot-to-millimeter) — Enter a value in the foot field. The millimeter result updates as you type. Multiply by 304.8. For example, 10 foot = 3048 millimeter. Results show up to 12 significant digits.
+- [FOOT to YARD](https://convert.miscift.com/pages/unit/foot-to-yard) — Enter a value in the foot field. The yard result updates as you type. Multiply by 0.333333333333. For example, 10 foot = 3.333333333 yard. Results show up to 12 significant digits.
+- [GALLON to CUP](https://convert.miscift.com/pages/unit/gallon-to-cup) — Enter a value in the gallon field. The cup result updates as you type. Multiply by 16. For example, 10 gallon = 160 cup. Volume conversions use US customary measures.
+- [GALLON to MILLILITER](https://convert.miscift.com/pages/unit/gallon-to-milliliter) — Enter a value in the gallon field. The milliliter result updates as you type. Multiply by 3785.411784. For example, 10 gallon = 37854.11784 milliliter. Volume conversions use US customary measures.
+- [GALLON to PINT](https://convert.miscift.com/pages/unit/gallon-to-pint) — Enter a value in the gallon field. The pint result updates as you type. Multiply by 8. For example, 10 gallon = 80 pint. Volume conversions use US customary measures.
+- [GRAM to KILOGRAM](https://convert.miscift.com/pages/unit/gram-to-kilogram) — Enter a value in the gram field. The kilogram result updates as you type. Multiply by 0.001. For example, 10 gram = 0.01 kilogram. Results show up to 12 significant digits.
+- [GRAM to OUNCE](https://convert.miscift.com/pages/unit/gram-to-ounce) — Enter a value in the gram field. The ounce result updates as you type. Multiply by 0.0352739619496. For example, 10 gram = 0.3527396195 ounce. Results show up to 12 significant digits.
+- [GRAM to POUND](https://convert.miscift.com/pages/unit/gram-to-pound) — Enter a value in the gram field. The pound result updates as you type. Multiply by 0.00220462262185. For example, 10 gram = 0.02204622622 pound. Results show up to 12 significant digits.
+- [HOUR to DAY](https://convert.miscift.com/pages/unit/hour-to-day) — Enter a value in the hour field. The day result updates as you type. Multiply by 0.0416666666667. For example, 10 hour = 0.4166666667 day. Results show up to 12 significant digits.
+- [INCH to CENTIMETER](https://convert.miscift.com/pages/unit/inch-to-centimeter) — Enter a value in the inch field. The centimeter result updates as you type. Multiply by 2.54. For example, 10 inch = 25.4 centimeter. Results show up to 12 significant digits.
+- [INCH to KILOMETER](https://convert.miscift.com/pages/unit/inch-to-kilometer) — Enter a value in the inch field. The kilometer result updates as you type. Multiply by 2.54e-05. For example, 10 inch = 0.000254 kilometer. Results show up to 12 significant digits.
+- [INCH to MILE](https://convert.miscift.com/pages/unit/inch-to-mile) — Enter a value in the inch field. The mile result updates as you type. Multiply by 1.57828282828e-05. For example, 10 inch = 0.0001578282828 mile. Results show up to 12 significant digits.
+- [INCH to MILLIMETER](https://convert.miscift.com/pages/unit/inch-to-millimeter) — Enter a value in the inch field. The millimeter result updates as you type. Multiply by 25.4. For example, 10 inch = 254 millimeter. Results show up to 12 significant digits.
+- [INCH to YARD](https://convert.miscift.com/pages/unit/inch-to-yard) — Enter a value in the inch field. The yard result updates as you type. Multiply by 0.0277777777778. For example, 10 inch = 0.2777777778 yard. Results show up to 12 significant digits.
+- [KILOGRAM to OUNCE](https://convert.miscift.com/pages/unit/kilogram-to-ounce) — Enter a value in the kilogram field. The ounce result updates as you type. Multiply by 35.2739619496. For example, 10 kilogram = 352.7396195 ounce. Results show up to 12 significant digits.
+- [KILOGRAM to POUND](https://convert.miscift.com/pages/unit/kilogram-to-pound) — Enter a value in the kilogram field. The pound result updates as you type. Multiply by 2.20462262185. For example, 10 kilogram = 22.04622622 pound. Results show up to 12 significant digits.
+- [KILOMETER to CENTIMETER](https://convert.miscift.com/pages/unit/kilometer-to-centimeter) — Enter a value in the kilometer field. The centimeter result updates as you type. Multiply by 100000. For example, 10 kilometer = 1000000 centimeter. Results show up to 12 significant digits.
+- [KILOMETER to MILLIMETER](https://convert.miscift.com/pages/unit/kilometer-to-millimeter) — Enter a value in the kilometer field. The millimeter result updates as you type. Multiply by 1000000. For example, 10 kilometer = 10000000 millimeter. Results show up to 12 significant digits.
+- [KILOMETER to YARD](https://convert.miscift.com/pages/unit/kilometer-to-yard) — Enter a value in the kilometer field. The yard result updates as you type. Multiply by 1093.61329834. For example, 10 kilometer = 10936.13298 yard. Results show up to 12 significant digits.
+- [LITER to CUP](https://convert.miscift.com/pages/unit/liter-to-cup) — Enter a value in the liter field. The cup result updates as you type. Multiply by 4.22675283773. For example, 10 liter = 42.26752838 cup. Volume conversions use US customary measures.
+- [LITER to GALLON](https://convert.miscift.com/pages/unit/liter-to-gallon) — Enter a value in the liter field. The gallon result updates as you type. Multiply by 0.264172052358. For example, 10 liter = 2.641720524 gallon. Volume conversions use US customary measures.
+- [LITER to MILLILITER](https://convert.miscift.com/pages/unit/liter-to-milliliter) — Enter a value in the liter field. The milliliter result updates as you type. Multiply by 1000. For example, 10 liter = 10000 milliliter. Volume conversions use US customary measures.
+- [LITER to PINT](https://convert.miscift.com/pages/unit/liter-to-pint) — Enter a value in the liter field. The pint result updates as you type. Multiply by 2.11337641887. For example, 10 liter = 21.13376419 pint. Volume conversions use US customary measures.
+- [METER to CENTIMETER](https://convert.miscift.com/pages/unit/meter-to-centimeter) — Enter a value in the meter field. The centimeter result updates as you type. Multiply by 100. For example, 10 meter = 1000 centimeter. Results show up to 12 significant digits.
+- [METER to FOOT](https://convert.miscift.com/pages/unit/meter-to-foot) — Enter a value in the meter field. The foot result updates as you type. Multiply by 3.28083989501. For example, 10 meter = 32.80839895 foot. Results show up to 12 significant digits.
+- [METER to INCH](https://convert.miscift.com/pages/unit/meter-to-inch) — Enter a value in the meter field. The inch result updates as you type. Multiply by 39.3700787402. For example, 10 meter = 393.7007874 inch. Results show up to 12 significant digits.
+- [METER to KILOMETER](https://convert.miscift.com/pages/unit/meter-to-kilometer) — Enter a value in the meter field. The kilometer result updates as you type. Multiply by 0.001. For example, 10 meter = 0.01 kilometer. Results show up to 12 significant digits.
+- [METER to MILE](https://convert.miscift.com/pages/unit/meter-to-mile) — Enter a value in the meter field. The mile result updates as you type. Multiply by 0.000621371192237. For example, 10 meter = 0.006213711922 mile. Results show up to 12 significant digits.
+- [METER to MILLIMETER](https://convert.miscift.com/pages/unit/meter-to-millimeter) — Enter a value in the meter field. The millimeter result updates as you type. Multiply by 1000. For example, 10 meter = 10000 millimeter. Results show up to 12 significant digits.
+- [METER to YARD](https://convert.miscift.com/pages/unit/meter-to-yard) — Enter a value in the meter field. The yard result updates as you type. Multiply by 1.09361329834. For example, 10 meter = 10.93613298 yard. Results show up to 12 significant digits.
+- [MILE to CENTIMETER](https://convert.miscift.com/pages/unit/mile-to-centimeter) — Enter a value in the mile field. The centimeter result updates as you type. Multiply by 160934.4. For example, 10 mile = 1609344 centimeter. Results show up to 12 significant digits.
+- [MILE to KILOMETER](https://convert.miscift.com/pages/unit/mile-to-kilometer) — Enter a value in the mile field. The kilometer result updates as you type. Multiply by 1.609344. For example, 10 mile = 16.09344 kilometer. Results show up to 12 significant digits.
+- [MILE to MILLIMETER](https://convert.miscift.com/pages/unit/mile-to-millimeter) — Enter a value in the mile field. The millimeter result updates as you type. Multiply by 1609344. For example, 10 mile = 16093440 millimeter. Results show up to 12 significant digits.
+- [MILE to YARD](https://convert.miscift.com/pages/unit/mile-to-yard) — Enter a value in the mile field. The yard result updates as you type. Multiply by 1760. For example, 10 mile = 17600 yard. Results show up to 12 significant digits.
+- [MILLILITER to CUP](https://convert.miscift.com/pages/unit/milliliter-to-cup) — Enter a value in the milliliter field. The cup result updates as you type. Multiply by 0.00422675283773. For example, 10 milliliter = 0.04226752838 cup. Volume conversions use US customary measures.
+- [MILLILITER to PINT](https://convert.miscift.com/pages/unit/milliliter-to-pint) — Enter a value in the milliliter field. The pint result updates as you type. Multiply by 0.00211337641887. For example, 10 milliliter = 0.02113376419 pint. Volume conversions use US customary measures.
+- [MILLIMETER to YARD](https://convert.miscift.com/pages/unit/millimeter-to-yard) — Enter a value in the millimeter field. The yard result updates as you type. Multiply by 0.00109361329834. For example, 10 millimeter = 0.01093613298 yard. Results show up to 12 significant digits.
+- [MINUTE to DAY](https://convert.miscift.com/pages/unit/minute-to-day) — Enter a value in the minute field. The day result updates as you type. Multiply by 0.000694444444444. For example, 10 minute = 0.006944444444 day. Results show up to 12 significant digits.
+- [MINUTE to HOUR](https://convert.miscift.com/pages/unit/minute-to-hour) — Enter a value in the minute field. The hour result updates as you type. Multiply by 0.0166666666667. For example, 10 minute = 0.1666666667 hour. Results show up to 12 significant digits.
+- [POUND to OUNCE](https://convert.miscift.com/pages/unit/pound-to-ounce) — Enter a value in the pound field. The ounce result updates as you type. Multiply by 16. For example, 10 pound = 160 ounce. Results show up to 12 significant digits.
+- [SECOND to DAY](https://convert.miscift.com/pages/unit/second-to-day) — Enter a value in the second field. The day result updates as you type. Multiply by 1.15740740741e-05. For example, 10 second = 0.0001157407407 day. Results show up to 12 significant digits.
+- [SECOND to HOUR](https://convert.miscift.com/pages/unit/second-to-hour) — Enter a value in the second field. The hour result updates as you type. Multiply by 0.000277777777778. For example, 10 second = 0.002777777778 hour. Results show up to 12 significant digits.
+- [SECOND to MINUTE](https://convert.miscift.com/pages/unit/second-to-minute) — Enter a value in the second field. The minute result updates as you type. Multiply by 0.0166666666667. For example, 10 second = 0.1666666667 minute. Results show up to 12 significant digits.
+
+
+
+## Format converters
+
+- [PDF Converter](https://convert.miscift.com/pdf-converter)
+- [DOCX Converter](https://convert.miscift.com/docx-converter)
+- [DOC Converter](https://convert.miscift.com/doc-converter)
+- [ODT Converter](https://convert.miscift.com/odt-converter)
+- [RTF Converter](https://convert.miscift.com/rtf-converter)
+- [HTML Converter](https://convert.miscift.com/html-converter)
+- [TXT Converter](https://convert.miscift.com/txt-converter)
+- [EPUB Converter](https://convert.miscift.com/epub-converter)
+- [MOBI Converter](https://convert.miscift.com/mobi-converter)
+- [JPG / JPEG Converter](https://convert.miscift.com/jpg-converter)
+- [PNG Converter](https://convert.miscift.com/png-converter)
+- [GIF Converter](https://convert.miscift.com/gif-converter)
+- [WEBP Converter](https://convert.miscift.com/webp-converter)
+- [SVG Converter](https://convert.miscift.com/svg-converter)
+- [TIFF Converter](https://convert.miscift.com/tiff-converter)
+- [BMP Converter](https://convert.miscift.com/bmp-converter)
+- [MP3 Converter](https://convert.miscift.com/mp3-converter)
+- [AAC Converter](https://convert.miscift.com/aac-converter)
+- [M4A Converter](https://convert.miscift.com/m4a-converter)
+- [WAV Converter](https://convert.miscift.com/wav-converter)
+- [FLAC Converter](https://convert.miscift.com/flac-converter)
+- [OGG Converter](https://convert.miscift.com/ogg-converter)
+- [WMA Converter](https://convert.miscift.com/wma-converter)
+- [MP4 Converter](https://convert.miscift.com/mp4-converter)
+- [AVI Converter](https://convert.miscift.com/avi-converter)
+- [MOV Converter](https://convert.miscift.com/mov-converter)
+- [MKV Converter](https://convert.miscift.com/mkv-converter)
+- [WEBM Converter](https://convert.miscift.com/webm-converter)
+- [WMV Converter](https://convert.miscift.com/wmv-converter)
+- [FLV Converter](https://convert.miscift.com/flv-converter)
+- [ZIP Converter](https://convert.miscift.com/zip-converter)
+- [7Z Converter](https://convert.miscift.com/7z-converter)
+- [RAR Converter](https://convert.miscift.com/rar-converter)
+- [TAR Converter](https://convert.miscift.com/tar-converter)
+- [GZ Converter](https://convert.miscift.com/gz-converter)
+- [BZ2 Converter](https://convert.miscift.com/bz2-converter)
+
+## Countries and languages
+
+[Country and language directory](https://convert.miscift.com/info#countries-languages) lists 249 countries and regions. Available interface languages include English, Español, Français, Português, Deutsch, Italiano, 简体中文, हिन्दी, 日本語, العربية, Bahasa Indonesia, Русский, Kiswahili, Türkçe. Browser preferences and manual selection control the interface. Local network availability varies. Some content remains in English.
+
+## Tool directories by language
+
+- [English](https://convert.miscift.com/tools)
+- [Español](https://convert.miscift.com/tools-es)
+- [Français](https://convert.miscift.com/tools-fr)
+- [Português](https://convert.miscift.com/tools-pt)
+- [Deutsch](https://convert.miscift.com/tools-de)
+- [Italiano](https://convert.miscift.com/tools-it)
+- [简体中文](https://convert.miscift.com/tools-zh)
+- [हिन्दी](https://convert.miscift.com/tools-hi)
+- [日本語](https://convert.miscift.com/tools-ja)
+- [العربية](https://convert.miscift.com/tools-ar)
+- [Bahasa Indonesia](https://convert.miscift.com/tools-id)
+- [Русский](https://convert.miscift.com/tools-ru)
+- [Kiswahili](https://convert.miscift.com/tools-sw)
+- [Türkçe](https://convert.miscift.com/tools-tr)

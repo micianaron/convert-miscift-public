@@ -1,0 +1,78 @@
+(() => {
+  const field=document.getElementById('toolSearch')
+  const reset=document.getElementById('clear-tools')
+  const filters=document.querySelector('.tool-filters')
+  const select=document.getElementById('category-select')
+  const summary=document.querySelector('.match-summary')
+  const empty=document.getElementById('empty-search')
+  const buttons=[...filters.querySelectorAll('button')]
+  const normalize=s=>s.normalize('NFD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')
+  const groups=Array.from(document.querySelectorAll('.directory-group'),section=>{
+    const key=section.dataset.group
+    const expand=section.querySelector('.expand-tools')
+    const heading=section.querySelector('h2')
+    const entries=Array.from(section.querySelectorAll('li'),li=>({
+      li,en:li.dataset.search||li.textContent.trim()
+    }))
+    const group={section,key,expand,heading,title:heading.textContent.trim(),entries,open:false}
+    expand.onclick=()=>{
+      group.open=!group.open
+      render()
+      if(!group.open) section.scrollIntoView({block:'start',behavior:'instant'})
+    }
+    return group
+  })
+  let category='all'
+  function render(){
+    const raw=field.value.trim()
+    const query=normalize(raw)
+    const matches=s=>normalize(s).includes(query)
+    const matchesLabel=s=>matches(s)||matches(window.misciftTranslate?.(s)||s)
+    const compact=category==='all'&&!raw
+    reset.hidden=!field.value
+    let count=0
+    for(const group of groups){
+      const {section,key,heading,title,entries,expand}=group
+      const selected=category==='all'||category===key
+      const matchGroup=matches(title)||matches(heading.textContent)
+      let n=0
+      const limit=key==='formats'?12:6
+      for(const {li,en} of entries){
+        const aliases=key==='formats'&&en.startsWith('JPG')&&['JPG Converter','JPEG Converter'].some(matchesLabel)
+        const match=selected&&(!raw||!!query&&(matchGroup||matches(en)||matches(li.textContent)||aliases||
+          (key==='formats'&&matchesLabel(en))))
+        if(match)n++
+        li.hidden=!match||(compact&&!group.open&&n>limit)
+      }
+      count+=n
+      section.hidden=!n
+      section.querySelector('.group-count').textContent=n
+      expand.hidden=!compact||n<=limit
+      expand.setAttribute('aria-expanded',String(group.open))
+      expand.children[0].hidden=group.open
+      expand.children[1].hidden=!group.open
+    }
+    summary.hidden=!raw||!count
+    summary.querySelector('b').textContent=count
+    empty.hidden=!!count
+    for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.filter===category))
+    select.value=category
+  }
+  function choose(key){
+    category=key
+    render()
+    if(field.getBoundingClientRect().top<70)field.closest('.directory-controls').scrollIntoView({block:'start',behavior:'instant'})
+  }
+  for(const button of buttons)button.onclick=()=>choose(button.dataset.filter)
+  select.onchange=()=>choose(select.value)
+  filters.hidden=select.hidden=false
+  field.oninput=render
+  reset.onclick=()=>{field.value='';render();field.focus()}
+  empty.querySelector('button').onclick=()=>{field.value='';choose('all');field.focus()}
+  field.onkeydown=e=>{
+    if(e.key==='Enter'&&field.value.trim())document.querySelector('.directory-group:not([hidden]) li:not([hidden]) a')?.click()
+  }
+  field.value=new URLSearchParams(location.search).get('q')||''
+  render()
+  window.addEventListener('pageshow',render)
+})()

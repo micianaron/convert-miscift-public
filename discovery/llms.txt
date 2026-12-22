@@ -1,0 +1,86 @@
+# Miscift
+
+> Miscift is a free website for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.
+
+The homepage offers conversion choices by file extension. Dedicated tools have format-specific settings. Conversion is local to the browser. Document conversion is text only. The maximum input size is 1 GB per file, subject to device memory.
+
+## Start here
+
+- [Miscift Knowledge Base](https://convert.miscift.com/info): How the website works, downloads, privacy, settings, limits and the complete tool directory.
+- [Full text guide](https://convert.miscift.com/llms-full.txt): Site guide and notes for every listed tool.
+- [Tool directory](https://convert.miscift.com/tools): Available format pairs and calculators.
+- [Sitemap](https://convert.miscift.com/sitemap.xml): Canonical public pages.
+
+## Site links
+
+- [Home](https://convert.miscift.com/)
+- [All tools](https://convert.miscift.com/tools)
+- [Documentation](https://convert.miscift.com/docs)
+- [About Miscift](https://convert.miscift.com/about)
+- [Help and support](https://convert.miscift.com/support)
+- [Contact](https://convert.miscift.com/contact)
+- [Privacy policy](https://convert.miscift.com/privacy)
+- [Terms of service](https://convert.miscift.com/terms)
+- [License](https://convert.miscift.com/license)
+- [Donation terms](https://convert.miscift.com/donation-terms)
+
+
+## Format converters
+
+- [PDF Converter](https://convert.miscift.com/pdf-converter)
+- [DOCX Converter](https://convert.miscift.com/docx-converter)
+- [DOC Converter](https://convert.miscift.com/doc-converter)
+- [ODT Converter](https://convert.miscift.com/odt-converter)
+- [RTF Converter](https://convert.miscift.com/rtf-converter)
+- [HTML Converter](https://convert.miscift.com/html-converter)
+- [TXT Converter](https://convert.miscift.com/txt-converter)
+- [EPUB Converter](https://convert.miscift.com/epub-converter)
+- [MOBI Converter](https://convert.miscift.com/mobi-converter)
+- [JPG / JPEG Converter](https://convert.miscift.com/jpg-converter)
+- [PNG Converter](https://convert.miscift.com/png-converter)
+- [GIF Converter](https://convert.miscift.com/gif-converter)
+- [WEBP Converter](https://convert.miscift.com/webp-converter)
+- [SVG Converter](https://convert.miscift.com/svg-converter)
+- [TIFF Converter](https://convert.miscift.com/tiff-converter)
+- [BMP Converter](https://convert.miscift.com/bmp-converter)
+- [MP3 Converter](https://convert.miscift.com/mp3-converter)
+- [AAC Converter](https://convert.miscift.com/aac-converter)
+- [M4A Converter](https://convert.miscift.com/m4a-converter)
+- [WAV Converter](https://convert.miscift.com/wav-converter)
+- [FLAC Converter](https://convert.miscift.com/flac-converter)
+- [OGG Converter](https://convert.miscift.com/ogg-converter)
+- [WMA Converter](https://convert.miscift.com/wma-converter)
+- [MP4 Converter](https://convert.miscift.com/mp4-converter)
+- [AVI Converter](https://convert.miscift.com/avi-converter)
+- [MOV Converter](https://convert.miscift.com/mov-converter)
+- [MKV Converter](https://convert.miscift.com/mkv-converter)
+- [WEBM Converter](https://convert.miscift.com/webm-converter)
+- [WMV Converter](https://convert.miscift.com/wmv-converter)
+- [FLV Converter](https://convert.miscift.com/flv-converter)
+- [ZIP Converter](https://convert.miscift.com/zip-converter)
+- [7Z Converter](https://convert.miscift.com/7z-converter)
+- [RAR Converter](https://convert.miscift.com/rar-converter)
+- [TAR Converter](https://convert.miscift.com/tar-converter)
+- [GZ Converter](https://convert.miscift.com/gz-converter)
+- [BZ2 Converter](https://convert.miscift.com/bz2-converter)
+
+## Countries and languages
+
+[Country and language directory](https://convert.miscift.com/info#countries-languages) lists 249 countries and regions. Available interface languages include English, Español, Français, Português, Deutsch, Italiano, 简体中文, हिन्दी, 日本語, العربية, Bahasa Indonesia, Русский, Kiswahili, Türkçe. Browser preferences and manual selection control the interface. Local network availability varies. Some content remains in English.
+
+## Tool directories by language
+
+- [English](https://convert.miscift.com/tools)
+- [Español](https://convert.miscift.com/tools-es)
+- [Français](https://convert.miscift.com/tools-fr)
+- [Português](https://convert.miscift.com/tools-pt)
+- [Deutsch](https://convert.miscift.com/tools-de)
+- [Italiano](https://convert.miscift.com/tools-it)
+- [简体中文](https://convert.miscift.com/tools-zh)
+- [हिन्दी](https://convert.miscift.com/tools-hi)
+- [日本語](https://convert.miscift.com/tools-ja)
+- [العربية](https://convert.miscift.com/tools-ar)
+- [Bahasa Indonesia](https://convert.miscift.com/tools-id)
+- [Русский](https://convert.miscift.com/tools-ru)
+- [Kiswahili](https://convert.miscift.com/tools-sw)
+- [Türkçe](https://convert.miscift.com/tools-tr)

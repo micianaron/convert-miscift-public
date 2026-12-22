@@ -1,0 +1,17 @@
+# Miscift Robots.txt
+# https://convert.miscift.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://convert.miscift.com/sitemap.xml
+
+# Block utility/dev files
+Disallow: /*.py$
+Disallow: /*.ps1$
+Disallow: /fix_*
+Disallow: /gen_*
+Disallow: /seo_*
+Disallow: /spin_*
+Disallow: /inject_*

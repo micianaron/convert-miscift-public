@@ -1,123 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- miscift trust block -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Miscift",
-  "url": "https://miscift.com",
-  "email": "miocianaron@gmail.com",
-  "foundingDate": "2026",
-  "logo": "https://miscift.com/assets/favicon-dark.png",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ],
-  "founder": {
-    "@type": "Person",
-    "name": "Mic Ian Aron",
-    "email": "miocianaron@gmail.com"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Miscift",
-  "url": "https://miscift.com"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Mic Ian Aron",
-  "email": "miocianaron@gmail.com",
-  "jobTitle": "Founder",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ]
-}
-</script>
-<!-- end miscift trust block -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Audio Converter Tools (Online & Free) | Miscift</title>
+    
     <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
     <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
 
-    
-    <meta name="description" content="Browse all Audio Converter tools. Securely convert and compress audio converter files entirely in your browser. 100% free and private.">
-    <link rel="canonical" href="https://miscift.com/AudioConverterHub">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-    
-    <meta property="og:title" content="Audio Converter Tools (Online & Free) | Miscift">
-    <meta property="og:description" content="Browse all Audio Converter tools. Securely convert and compress audio converter files entirely in your browser. 100% free and private.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://miscift.com/AudioConverterHub">
-    <meta property="og:site_name" content="Miscift">
-    
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Audio Converter Tools (Online & Free) | Miscift">
-    <meta name="twitter:description" content="Browse all Audio Converter tools. Securely convert and compress audio converter files entirely in your browser. 100% free and private.">
-    
-    <link rel="stylesheet" href="css/style.css?v=4">
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Miscift Audio Converter Tools",
-      "url": "https://miscift.com/AudioConverterHub",
-      "description": "Browse all Audio Converter tools. Securely convert and compress audio converter files entirely in your browser. 100% free and private."
-    }
-    </script>
-    <meta property="og:image" content="https://miscift.com/assets/favicon-dark.png">
-    <meta name="twitter:image" content="https://miscift.com/assets/favicon-dark.png">
+    <link rel="stylesheet" href="css/style.css?v=10">
+
     <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-</head>
-<body>
-    <main>
-        <div class="page-header">
-            <h1>Miscift Audio Converter Hub</h1>
-        </div>
-        <div class="content-box">
-            <ul class="tool-list">
-                <li><a href="pages/audio/aac-to-flac.html"><i class="fa-solid fa-file-audio"></i> Aac To Flac</a></li>
-                <li><a href="pages/audio/aac-to-m4a.html"><i class="fa-solid fa-file-audio"></i> Aac To M4A</a></li>
-                <li><a href="pages/audio/aac-to-ogg.html"><i class="fa-solid fa-file-audio"></i> Aac To Ogg</a></li>
-                <li><a href="pages/audio/aac-to-wma.html"><i class="fa-solid fa-file-audio"></i> Aac To Wma</a></li>
-                <li><a href="pages/audio/flac-to-m4a.html"><i class="fa-solid fa-file-audio"></i> Flac To M4A</a></li>
-                <li><a href="pages/audio/flac-to-ogg.html"><i class="fa-solid fa-file-audio"></i> Flac To Ogg</a></li>
-                <li><a href="pages/audio/flac-to-wma.html"><i class="fa-solid fa-file-audio"></i> Flac To Wma</a></li>
-                <li><a href="pages/audio/m4a-to-wma.html"><i class="fa-solid fa-file-audio"></i> M4A To Wma</a></li>
-                <li><a href="pages/audio/mp3-to-aac.html"><i class="fa-solid fa-file-audio"></i> Mp3 To Aac</a></li>
-                <li><a href="pages/audio/mp3-to-flac.html"><i class="fa-solid fa-file-audio"></i> Mp3 To Flac</a></li>
-                <li><a href="pages/audio/mp3-to-m4a.html"><i class="fa-solid fa-file-audio"></i> Mp3 To M4A</a></li>
-                <li><a href="pages/audio/mp3-to-ogg.html"><i class="fa-solid fa-file-audio"></i> Mp3 To Ogg</a></li>
-                <li><a href="pages/audio/mp3-to-wav.html"><i class="fa-solid fa-file-audio"></i> Mp3 To Wav</a></li>
-                <li><a href="pages/audio/mp3-to-wma.html"><i class="fa-solid fa-file-audio"></i> Mp3 To Wma</a></li>
-                <li><a href="pages/audio/ogg-to-m4a.html"><i class="fa-solid fa-file-audio"></i> Ogg To M4A</a></li>
-                <li><a href="pages/audio/ogg-to-wma.html"><i class="fa-solid fa-file-audio"></i> Ogg To Wma</a></li>
-                <li><a href="pages/audio/wav-to-aac.html"><i class="fa-solid fa-file-audio"></i> Wav To Aac</a></li>
-                <li><a href="pages/audio/wav-to-flac.html"><i class="fa-solid fa-file-audio"></i> Wav To Flac</a></li>
-                <li><a href="pages/audio/wav-to-m4a.html"><i class="fa-solid fa-file-audio"></i> Wav To M4A</a></li>
-                <li><a href="pages/audio/wav-to-ogg.html"><i class="fa-solid fa-file-audio"></i> Wav To Ogg</a></li>
-                <li><a href="pages/audio/wav-to-wma.html"><i class="fa-solid fa-file-audio"></i> Wav To Wma</a></li>
-            </ul>
-        </div>
-    </main>
-    <footer>
-        &copy; 2026 Miscift. All rights reserved.
-    </footer>
-    <script src="js/navigation.js?v=4"></script>
-</body>
-</html>
-
-
-
-
+<title>Audio converters | Miscift</title>
+<meta name="description" content="Convert audio for your player. Compare uncompressed WAV, lossless FLAC and smaller AAC files, then check the available formats for your recording.">
+<link rel="canonical" href="https://convert.miscift.com/AudioConverterHub">
+<meta property="og:title" content="Audio converters | Miscift">
+<meta property="og:description" content="Convert audio for your player. Compare uncompressed WAV, lossless FLAC and smaller AAC files, then check the available formats for your recording.">
+<meta property="og:url" content="https://convert.miscift.com/AudioConverterHub">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="vendor/css/tools.css">
+<link rel="stylesheet" href="css/hubs.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Audio converters | Miscift","url":"https://convert.miscift.com/AudioConverterHub","description":"Convert audio for your player. Compare uncompressed WAV, lossless FLAC and smaller AAC files, then check the available formats for your recording.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Audio converters","position":2,"item":"https://convert.miscift.com/AudioConverterHub"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+</head><body><main class="hub"><nav class="trail" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Audio converters</span></nav><h1>Audio converters</h1><p class="lead" data-hub-intro>Choose an audio format for your player. WAV stores uncompressed samples. FLAC supports lossless compression, while MP3 and AAC trade some detail for smaller files.</p><section class="universal" aria-label="File converter">
+            <div class="universal-drop" data-target="" data-paths="pages/audio/aac-to-flac pages/audio/aac-to-m4a pages/audio/aac-to-ogg pages/audio/aac-to-wma pages/audio/flac-to-m4a pages/audio/flac-to-ogg pages/audio/flac-to-wma pages/audio/m4a-to-wma pages/audio/mp3-to-aac pages/audio/mp3-to-flac pages/audio/mp3-to-m4a pages/audio/mp3-to-ogg pages/audio/mp3-to-wav pages/audio/mp3-to-wma pages/audio/ogg-to-m4a pages/audio/ogg-to-wma pages/audio/wav-to-aac pages/audio/wav-to-flac pages/audio/wav-to-m4a pages/audio/wav-to-ogg pages/audio/wav-to-wma"><svg viewBox="0 0 140 130" class="paper" aria-hidden="true" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><g stroke="#ab561b"><rect x="24" y="19" width="71" height="91" rx="8" fill="#ffdcba" transform="rotate(-13 59 64)"/><path fill="#fffaf4" d="M51 12H95L118 35V103Q118 110 111 110H51Q44 110 44 103V19Q44 12 51 12Z"/><path d="M95 12V35H118" fill="#ffbd78"/><path d="M60 50H101M60 62H94M60 74H78"/><circle cx="103" cy="95" r="26" fill="#ffb36b"/><path d="M90 90H115L108 83M116 101H91L98 108" stroke="#652c0a" stroke-width="3"/></g></svg>
+                <input id="universal-files" type="file" multiple hidden>
+                <button class="btn btn-primary" id="choose-files"><i class="fa-solid fa-file-arrow-up" aria-hidden="true"></i> Choose Files</button>
+                <p>or drop files here</p>
+                <small>Choose an output format for each file. Up to 1 GB per file, subject to browser memory.</small>
+            </div>
+            <div id="file-queue"></div>
+        </section><section class="block"><h2>How it works</h2><ol class="steps"><li><b aria-hidden="true">1</b><h3>Add your files</h3><p>Drop files here or use the arrow to choose a folder, a direct link or the clipboard.</p></li><li><b aria-hidden="true">2</b><h3>Choose the result</h3><p>Check the output beside each filename. Open a specific tool below for advanced settings.</p></li><li><b aria-hidden="true">3</b><h3>Save a copy</h3><p>Select Convert and download the result. Return to the list to process the next file.</p></li></ol></section><section class="block"><h2>Supported formats</h2><ul class="cards"><li><a href="/aac-converter">AAC</a><p>AAC is a compressed audio codec. A raw AAC stream and an M4A file may contain similar audio, but some players require the M4A container.</p></li><li><a href="/flac-converter">FLAC</a><p>FLAC compresses audio samples without throwing them away. Use a lossless source when archiving music and keep the sample rate unchanged to avoid resampling.</p></li><li><a href="/m4a-converter">M4A</a><p>M4A is an audio container. Miscift writes AAC audio inside it. Test playback in your music app and check track information before replacing the source.</p></li><li><a href="/mp3-converter">MP3</a><p>MP3 reduces size by discarding audio detail. Converting a recording to WAV can make editing easier, but it cannot bring back frequencies removed during encoding.</p></li><li><a href="/ogg-converter">OGG</a><p>Ogg is a container. Miscift writes stereo Vorbis audio into it. Check that your intended player accepts Vorbis, particularly on older portable devices.</p></li><li><a href="/wav-converter">WAV</a><p>WAV output uses 16-bit PCM. It is useful for editing recordings, but the uncompressed samples can occupy more space than the original audio.</p></li><li><a href="/wma-converter">WMA</a><p>WMA is often found in older Windows music collections. This writer produces stereo audio. Play a short passage on the target device to check compatibility.</p></li></ul></section><section class="block"><h2>All conversions</h2><ul class="pairs"><li><a href="/pages/audio/aac-to-flac">AAC to FLAC</a></li><li><a href="/pages/audio/aac-to-m4a">AAC to M4A</a></li><li><a href="/pages/audio/aac-to-ogg">AAC to OGG</a></li><li><a href="/pages/audio/aac-to-wma">AAC to WMA</a></li><li><a href="/pages/audio/flac-to-m4a">FLAC to M4A</a></li><li><a href="/pages/audio/flac-to-ogg">FLAC to OGG</a></li><li><a href="/pages/audio/flac-to-wma">FLAC to WMA</a></li><li><a href="/pages/audio/m4a-to-wma">M4A to WMA</a></li><li><a href="/pages/audio/mp3-to-aac">MP3 to AAC</a></li><li><a href="/pages/audio/mp3-to-flac">MP3 to FLAC</a></li><li><a href="/pages/audio/mp3-to-m4a">MP3 to M4A</a></li><li><a href="/pages/audio/mp3-to-ogg">MP3 to OGG</a></li><li><a href="/pages/audio/mp3-to-wav">MP3 to WAV</a></li><li><a href="/pages/audio/mp3-to-wma">MP3 to WMA</a></li><li><a href="/pages/audio/ogg-to-m4a">OGG to M4A</a></li><li><a href="/pages/audio/ogg-to-wma">OGG to WMA</a></li><li><a href="/pages/audio/wav-to-aac">WAV to AAC</a></li><li><a href="/pages/audio/wav-to-flac">WAV to FLAC</a></li><li><a href="/pages/audio/wav-to-m4a">WAV to M4A</a></li><li><a href="/pages/audio/wav-to-ogg">WAV to OGG</a></li><li><a href="/pages/audio/wav-to-wma">WAV to WMA</a></li></ul></section><section class="block"><h2>Frequently Asked Questions</h2><details><summary>Can I restore missing audio detail?</summary><p>A higher bitrate cannot undo an earlier lossy recording. Start from the best copy and compare quiet passages through headphones.</p></details><details><summary>Why is an output missing?</summary><p>The menu only shows supported choices for the file you added. Changing its extension alone does not convert its contents.</p></details><details><summary>Where do my files go?</summary><p>Conversion runs in this tab. A URL import contacts the site hosting the file. Save the result before closing the tab.</p></details></section><p class="return"><a href="/tools">Browse all tools</a></p></main><footer></footer><script id="page-translations" type="application/json">{"how it works":["Cómo funciona","Fonctionnement","Como funciona"],"add your files":["Añade tus archivos","Ajoutez vos fichiers","Adicione os arquivos"],"drop files here or use the arrow to choose a folder, a direct link or the clipboard.":["Suelta archivos o usa la flecha para elegir carpeta, enlace directo o portapapeles.","Déposez des fichiers ou utilisez la flèche pour choisir un dossier, un lien direct ou le presse-papiers.","Solte arquivos ou use a seta para escolher pasta, link direto ou área de transferência."],"choose the result":["Elige el resultado","Choisissez le résultat","Escolha o resultado"],"check the output beside each filename. open a specific tool below for advanced settings.":["Verifica el formato junto a cada nombre. Abre una herramienta de abajo para ajustes avanzados.","Vérifiez le format à côté du nom. Ouvrez un outil ci-dessous pour les réglages avancés.","Confira o formato ao lado do nome. Abra uma ferramenta abaixo para opções avançadas."],"save a copy":["Guarda una copia","Enregistrez une copie","Salve uma cópia"],"select convert and download the result. return to the list to process the next file.":["Pulsa Convertir y descarga el resultado. Vuelve a la lista para el siguiente archivo.","Cliquez sur Convertir et téléchargez le résultat. Revenez à la liste pour le fichier suivant.","Selecione Converter e baixe o resultado. Volte à lista para o próximo arquivo."],"supported formats":["Formatos compatibles","Formats pris en charge","Formatos compatíveis"],"all conversions":["Todas las conversiones","Toutes les conversions","Todas as conversões"],"where do my files go?":["¿Adónde van mis archivos?","Où vont mes fichiers ?","Para onde vão meus arquivos?"],"conversion runs in this tab. a url import contacts the site hosting the file. save the result before closing the tab.":["La conversión se realiza en esta pestaña. Importar por URL contacta al sitio de origen. Guarda el resultado antes de cerrar.","La conversion se fait dans cet onglet. Un import par URL contacte le site source. Enregistrez le résultat avant de fermer.","A conversão ocorre nesta aba. Importar por URL acessa o site de origem. Salve o resultado antes de fechar."],"why is an output missing?":["¿Por qué falta un formato de salida?","Pourquoi un format de sortie manque-t-il ?","Por que falta um formato de saída?"],"the menu only shows supported choices for the file you added. changing its extension alone does not convert its contents.":["El menú solo muestra opciones compatibles con tu archivo. Cambiar la extensión no convierte el contenido.","Le menu affiche les options compatibles avec votre fichier. Changer l’extension ne convertit pas son contenu.","O menu mostra as opções compatíveis com seu arquivo. Mudar a extensão não converte o conteúdo."],"from":["Desde","De","De"],"to":["A","Vers","Para"],"can i restore missing audio detail?":["¿Puedo recuperar detalles de audio?","Peut-on restaurer les détails perdus ?","Posso recuperar detalhes do áudio?"],"a higher bitrate cannot undo an earlier lossy recording. start from the best copy and compare quiet passages through headphones.":["Una tasa mayor no recupera pérdidas previas. Usa la mejor copia y compara pasajes suaves con auriculares.","Un débit supérieur ne récupère pas les pertes précédentes. Utilisez la meilleure copie et comparez les passages calmes au casque.","Uma taxa maior não recupera perdas anteriores. Use a melhor cópia e compare trechos suaves com fones."],"aac is a compressed audio codec. a raw aac stream and an m4a file may contain similar audio, but some players require the m4a container.":["AAC es un códec de audio comprimido. Un flujo AAC y un archivo M4A pueden contener audio similar, pero algunos reproductores exigen M4A.","AAC est un codec audio compressé. Un flux AAC et un fichier M4A peuvent contenir un son similaire, mais certains lecteurs exigent le conteneur M4A.","AAC é um codec de áudio comprimido. Um fluxo AAC e um arquivo M4A podem ter áudio semelhante, mas alguns reprodutores exigem M4A."],"flac compresses audio samples without throwing them away. use a lossless source when archiving music and keep the sample rate unchanged to avoid resampling.":["FLAC comprime las muestras sin descartarlas. Para archivar música usa un original sin pérdida y conserva la frecuencia de muestreo.","FLAC compresse les échantillons sans perte. Pour archiver la musique, utilisez une source sans perte et gardez la fréquence d’échantillonnage.","FLAC comprime as amostras sem descartá-las. Para arquivar músicas, use uma fonte sem perdas e mantenha a taxa de amostragem."],"m4a is an audio container. miscift writes aac audio inside it. test playback in your music app and check track information before replacing the source.":["M4A es un contenedor de audio. Miscift guarda audio AAC. Comprueba la reproducción y los datos de la pista antes de reemplazar el original.","M4A est un conteneur audio. Miscift y écrit de l’AAC. Vérifiez la lecture et les informations du morceau avant de remplacer l’original.","M4A é um contêiner de áudio. O Miscift grava áudio AAC. Teste a reprodução e confira os dados da faixa antes de substituir o original."],"mp3 reduces size by discarding audio detail. converting a recording to wav can make editing easier, but it cannot bring back frequencies removed during encoding.":["MP3 descarta detalles de audio para reducir el tamaño. Pasar a WAV facilita la edición sin recuperar frecuencias perdidas.","MP3 élimine des détails pour réduire la taille. Passer en WAV facilite le montage sans récupérer les fréquences perdues.","MP3 descarta detalhes para reduzir o tamanho. Converter para WAV facilita a edição sem recuperar frequências perdidas."],"ogg is a container. miscift writes stereo vorbis audio into it. check that your intended player accepts vorbis, particularly on older portable devices.":["Ogg es un contenedor. Miscift guarda audio Vorbis estéreo. Comprueba la compatibilidad con Vorbis en reproductores antiguos.","Ogg est un conteneur. Miscift y enregistre du son Vorbis stéréo. Vérifiez la compatibilité Vorbis des anciens lecteurs.","Ogg é um contêiner. O Miscift grava áudio Vorbis estéreo. Confira se o reprodutor aceita Vorbis, especialmente em aparelhos antigos."],"wav output uses 16-bit pcm. it is useful for editing recordings, but the uncompressed samples can occupy more space than the original audio.":["La salida WAV usa PCM de 16 bits. Facilita la edición, pero las muestras sin comprimir pueden ocupar más espacio.","La sortie WAV utilise du PCM 16 bits. Pratique pour le montage, elle peut prendre plus de place à cause des échantillons non compressés.","A saída WAV usa PCM de 16 bits. É prática para edição, mas as amostras sem compressão podem ocupar mais espaço."],"wma is often found in older windows music collections. this writer produces stereo audio. play a short passage on the target device to check compatibility.":["WMA aparece en colecciones antiguas de Windows. La salida es estéreo. Prueba un fragmento en el dispositivo de destino.","WMA est courant dans les anciennes bibliothèques Windows. La sortie est stéréo. Testez un extrait sur l’appareil cible.","WMA é comum em coleções antigas do Windows. A saída é estéreo. Teste um trecho no dispositivo de destino."]}</script><script defer src="js/catalog.js"></script><script defer src="js/downloads.js?v=3"></script><script defer src="js/universal.js?v=3"></script><script src="js/navigation.js?v=13"></script></body></html>

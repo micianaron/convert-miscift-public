@@ -2,86 +2,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- miscift trust block -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Miscift",
-  "url": "https://miscift.com",
-  "email": "miocianaron@gmail.com",
-  "foundingDate": "2026",
-  "logo": "https://miscift.com/assets/favicon-dark.png",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ],
-  "founder": {
-    "@type": "Person",
-    "name": "Mic Ian Aron",
-    "email": "miocianaron@gmail.com"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Miscift",
-  "url": "https://miscift.com"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Mic Ian Aron",
-  "email": "miocianaron@gmail.com",
-  "jobTitle": "Founder",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ]
-}
-</script>
-<!-- end miscift trust block -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - 100% Secure & Private | Miscift</title>
+    
     <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
     <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
 
-    
-    <meta name="description" content="Read our Privacy Policy. At Miscift, your files never leave your device. We use WebAssembly to process everything locally.">
-    <link rel="canonical" href="https://miscift.com/privacy">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-    
-    <meta property="og:title" content="Privacy Policy - 100% Secure & Private | Miscift">
-    <meta property="og:description" content="Read our Privacy Policy. At Miscift, your files never leave your device. We use WebAssembly to process everything locally.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://miscift.com/privacy">
-    <meta property="og:site_name" content="Miscift">
-    
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Privacy Policy - 100% Secure & Private | Miscift">
-    <meta name="twitter:description" content="Read our Privacy Policy. At Miscift, your files never leave your device. We use WebAssembly to process everything locally.">
-    
-    <link rel="stylesheet" href="css/style.css?v=4">
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "Miscift Privacy",
-      "url": "https://miscift.com/privacy",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "All",
-      "description": "Read our Privacy Policy. At Miscift, your files never leave your device. We use WebAssembly to process everything locally."
-    }
-    </script>
-    <meta property="og:image" content="https://miscift.com/assets/favicon-dark.png">
-    <meta name="twitter:image" content="https://miscift.com/assets/favicon-dark.png">
+    <link rel="stylesheet" href="css/style.css?v=10">
+
     <link rel="apple-touch-icon" href="assets/favicon-dark.png">
+<title>Privacy Policy - 100% Secure &amp; Private | Miscift</title>
+<meta name="description" content="Read our Privacy Policy. At Miscift, your files never leave your device. We use WebAssembly to process everything locally.">
+<link rel="canonical" href="https://convert.miscift.com/privacy">
+<meta property="og:title" content="Privacy Policy - 100% Secure &amp; Private | Miscift">
+<meta property="og:description" content="Read our Privacy Policy. At Miscift, your files never leave your device. We use WebAssembly to process everything locally.">
+<meta property="og:url" content="https://convert.miscift.com/privacy">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy Policy - 100% Secure & Private | Miscift", "url": "https://convert.miscift.com/privacy", "description": "Read our Privacy Policy. At Miscift, your files never leave your device. We use WebAssembly to process everything locally."}</script>
 </head>
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center;">
@@ -112,7 +52,8 @@
     </main>
 
     <footer></footer>
-    <script src="js/navigation.js?v=4"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/navigation.js?v=11"></script>
 </body>
 </html>
 

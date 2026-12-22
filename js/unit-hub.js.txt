@@ -1,0 +1,23 @@
+(() => {
+  const source=document.querySelector('#measure-from')
+  const target=document.querySelector('#measure-to')
+  const input=document.querySelector('#measure-value')
+  const output=document.querySelector('#measure-result')
+  const example=document.querySelector('#measure-example')
+  const pairs=Array.from(target.options)
+  function calculate(){
+    const opt=target.selectedOptions[0]
+    const n=input.valueAsNumber
+    const value=n*Number(opt.dataset.factor)+Number(opt.dataset.offset)
+    output.value=Number.isFinite(value)?String(Number(value.toPrecision(12))):''
+    example.textContent=opt.dataset.rule
+  }
+  function update(){
+    target.replaceChildren(...pairs.filter(opt=>opt.dataset.from===source.value).map(opt=>opt.cloneNode(true)))
+    target.selectedIndex=0
+    calculate()
+  }
+  source.onchange=update
+  target.onchange=input.oninput=calculate
+  update()
+})()

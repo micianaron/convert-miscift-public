@@ -1,117 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- miscift trust block -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Miscift",
-  "url": "https://miscift.com",
-  "email": "miocianaron@gmail.com",
-  "foundingDate": "2026",
-  "logo": "https://miscift.com/assets/favicon-dark.png",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ],
-  "founder": {
-    "@type": "Person",
-    "name": "Mic Ian Aron",
-    "email": "miocianaron@gmail.com"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Miscift",
-  "url": "https://miscift.com"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Mic Ian Aron",
-  "email": "miocianaron@gmail.com",
-  "jobTitle": "Founder",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ]
-}
-</script>
-<!-- end miscift trust block -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zip Convert Tools (Online & Free) | Miscift</title>
+    
     <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
     <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
 
-    
-    <meta name="description" content="Browse all Zip Convert tools. Securely convert and compress zip convert files entirely in your browser. 100% free and private.">
-    <link rel="canonical" href="https://miscift.com/ZipConvertHub">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-    
-    <meta property="og:title" content="Zip Convert Tools (Online & Free) | Miscift">
-    <meta property="og:description" content="Browse all Zip Convert tools. Securely convert and compress zip convert files entirely in your browser. 100% free and private.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://miscift.com/ZipConvertHub">
-    <meta property="og:site_name" content="Miscift">
-    
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Zip Convert Tools (Online & Free) | Miscift">
-    <meta name="twitter:description" content="Browse all Zip Convert tools. Securely convert and compress zip convert files entirely in your browser. 100% free and private.">
-    
-    <link rel="stylesheet" href="css/style.css?v=4">
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Miscift Zip Convert Tools",
-      "url": "https://miscift.com/ZipConvertHub",
-      "description": "Browse all Zip Convert tools. Securely convert and compress zip convert files entirely in your browser. 100% free and private."
-    }
-    </script>
-    <meta property="og:image" content="https://miscift.com/assets/favicon-dark.png">
-    <meta name="twitter:image" content="https://miscift.com/assets/favicon-dark.png">
+    <link rel="stylesheet" href="css/style.css?v=10">
+
     <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-</head>
-<body>
-    <main>
-        <div class="page-header">
-            <h1>Miscift Zip Convert Hub</h1>
-        </div>
-        <div class="content-box">
-            <ul class="tool-list">
-                <li><a href="pages/zip/7z-to-bz2.html"><i class="fa-solid fa-file-zipper"></i> 7Z To Bz2</a></li>
-                <li><a href="pages/zip/7z-to-gz.html"><i class="fa-solid fa-file-zipper"></i> 7Z To Gz</a></li>
-                <li><a href="pages/zip/7z-to-tar.html"><i class="fa-solid fa-file-zipper"></i> 7Z To Tar</a></li>
-                <li><a href="pages/zip/gz-to-bz2.html"><i class="fa-solid fa-file-zipper"></i> Gz To Bz2</a></li>
-                <li><a href="pages/zip/rar-to-7z.html"><i class="fa-solid fa-file-zipper"></i> Rar To 7Z</a></li>
-                <li><a href="pages/zip/rar-to-bz2.html"><i class="fa-solid fa-file-zipper"></i> Rar To Bz2</a></li>
-                <li><a href="pages/zip/rar-to-gz.html"><i class="fa-solid fa-file-zipper"></i> Rar To Gz</a></li>
-                <li><a href="pages/zip/rar-to-tar.html"><i class="fa-solid fa-file-zipper"></i> Rar To Tar</a></li>
-                <li><a href="pages/zip/tar-to-bz2.html"><i class="fa-solid fa-file-zipper"></i> Tar To Bz2</a></li>
-                <li><a href="pages/zip/tar-to-gz.html"><i class="fa-solid fa-file-zipper"></i> Tar To Gz</a></li>
-                <li><a href="pages/zip/zip-to-7z.html"><i class="fa-solid fa-file-zipper"></i> Zip To 7Z</a></li>
-                <li><a href="pages/zip/zip-to-bz2.html"><i class="fa-solid fa-file-zipper"></i> Zip To Bz2</a></li>
-                <li><a href="pages/zip/zip-to-gz.html"><i class="fa-solid fa-file-zipper"></i> Zip To Gz</a></li>
-                <li><a href="pages/zip/zip-to-rar.html"><i class="fa-solid fa-file-zipper"></i> Zip To Rar</a></li>
-                <li><a href="pages/zip/zip-to-tar.html"><i class="fa-solid fa-file-zipper"></i> Zip To Tar</a></li>
-            </ul>
-        </div>
-    </main>
-    <footer>
-        &copy; 2026 Miscift. All rights reserved.
-    </footer>
-    <script src="js/navigation.js?v=4"></script>
-</body>
-</html>
-
-
-
-
+<title>Archive converters | Miscift</title>
+<meta name="description" content="Choose TAR to group files or 7z for compression. The RAR writer uses store mode. The output is not password protected, so review the contents before sharing.">
+<link rel="canonical" href="https://convert.miscift.com/ZipConvertHub">
+<meta property="og:title" content="Archive converters | Miscift">
+<meta property="og:description" content="Choose TAR to group files or 7z for compression. The RAR writer uses store mode. The output is not password protected, so review the contents before sharing.">
+<meta property="og:url" content="https://convert.miscift.com/ZipConvertHub">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="vendor/css/tools.css">
+<link rel="stylesheet" href="css/hubs.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Archive converters | Miscift","url":"https://convert.miscift.com/ZipConvertHub","description":"Choose TAR to group files or 7z for compression. The RAR writer uses store mode. The output is not password protected, so review the contents before sharing.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Archive converters","position":2,"item":"https://convert.miscift.com/ZipConvertHub"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+</head><body><main class="hub"><nav class="trail" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Archive converters</span></nav><h1>Archive converters</h1><p class="lead" data-hub-intro>Choose TAR to group files or 7z for compression. The RAR writer uses store mode. The output is not password protected, so review the contents before sharing.</p><section class="universal" aria-label="File converter">
+            <div class="universal-drop" data-target="" data-paths="pages/zip/7z-to-bz2 pages/zip/7z-to-gz pages/zip/7z-to-tar pages/zip/gz-to-bz2 pages/zip/rar-to-7z pages/zip/rar-to-bz2 pages/zip/rar-to-gz pages/zip/rar-to-tar pages/zip/tar-to-bz2 pages/zip/tar-to-gz pages/zip/zip-to-7z pages/zip/zip-to-bz2 pages/zip/zip-to-gz pages/zip/zip-to-rar pages/zip/zip-to-tar"><svg viewBox="0 0 140 130" class="paper" aria-hidden="true" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><g stroke="#ab561b"><rect x="24" y="19" width="71" height="91" rx="8" fill="#ffdcba" transform="rotate(-13 59 64)"/><path fill="#fffaf4" d="M51 12H95L118 35V103Q118 110 111 110H51Q44 110 44 103V19Q44 12 51 12Z"/><path d="M95 12V35H118" fill="#ffbd78"/><path d="M60 50H101M60 62H94M60 74H78"/><circle cx="103" cy="95" r="26" fill="#ffb36b"/><path d="M90 90H115L108 83M116 101H91L98 108" stroke="#652c0a" stroke-width="3"/></g></svg>
+                <input id="universal-files" type="file" multiple hidden>
+                <button class="btn btn-primary" id="choose-files"><i class="fa-solid fa-file-arrow-up" aria-hidden="true"></i> Choose Files</button>
+                <p>or drop files here</p>
+                <small>Choose an output format for each file. Up to 1 GB per file, subject to browser memory.</small>
+            </div>
+            <div id="file-queue"></div>
+        </section><section class="block"><h2>How it works</h2><ol class="steps"><li><b aria-hidden="true">1</b><h3>Add your files</h3><p>Drop files here or use the arrow to choose a folder, a direct link or the clipboard.</p></li><li><b aria-hidden="true">2</b><h3>Choose the result</h3><p>Check the output beside each filename. Open a specific tool below for advanced settings.</p></li><li><b aria-hidden="true">3</b><h3>Save a copy</h3><p>Select Convert and download the result. Return to the list to process the next file.</p></li></ol></section><section class="block"><h2>Supported formats</h2><ul class="cards"><li><a href="/7z-converter">7Z</a><p>7Z can compress related files together. A small archive may expand well beyond its download size, so close other memory-intensive tabs before unpacking it.</p></li><li><a href="/bz2-converter">BZ2</a><p>Bzip2 compresses a stream of bytes. Several entries are packaged in TAR first. A .tar.bz2 download may therefore need two extraction steps.</p></li><li><a href="/gz-converter">GZ</a><p>Gzip compresses a single stream. A .tar.gz file contains a TAR archive inside that stream. After decompression, open the inner TAR to reach the files.</p></li><li><a href="/rar-converter">RAR</a><p>RAR is an archive format used for distributing collections of files. The RAR 4 output here stores entries without compression. Choose 7Z instead when reducing size matters.</p></li><li><a href="/tar-converter">TAR</a><p>TAR collects files and folder paths in a single stream. A plain TAR does not compress them. Add Gzip or Bzip2 when the receiving system supports it.</p></li><li><a href="/zip-converter">ZIP</a><p>ZIP bundles files and folders into one archive. Check the extracted folder tree after repacking and compare the number of files before discarding the ZIP.</p></li></ul></section><section class="block"><h2>All conversions</h2><ul class="pairs"><li><a href="/pages/zip/7z-to-bz2">7Z to BZ2</a></li><li><a href="/pages/zip/7z-to-gz">7Z to GZ</a></li><li><a href="/pages/zip/7z-to-tar">7Z to TAR</a></li><li><a href="/pages/zip/gz-to-bz2">GZ to BZ2</a></li><li><a href="/pages/zip/rar-to-7z">RAR to 7Z</a></li><li><a href="/pages/zip/rar-to-bz2">RAR to BZ2</a></li><li><a href="/pages/zip/rar-to-gz">RAR to GZ</a></li><li><a href="/pages/zip/rar-to-tar">RAR to TAR</a></li><li><a href="/pages/zip/tar-to-bz2">TAR to BZ2</a></li><li><a href="/pages/zip/tar-to-gz">TAR to GZ</a></li><li><a href="/pages/zip/zip-to-7z">ZIP to 7Z</a></li><li><a href="/pages/zip/zip-to-bz2">ZIP to BZ2</a></li><li><a href="/pages/zip/zip-to-gz">ZIP to GZ</a></li><li><a href="/pages/zip/zip-to-rar">ZIP to RAR</a></li><li><a href="/pages/zip/zip-to-tar">ZIP to TAR</a></li></ul></section><section class="block"><h2>Frequently Asked Questions</h2><details><summary>Will my archive keep its password?</summary><p>Output archives have no password protection. For encrypted input, open the specific tool to see whether it accepts a source password.</p></details><details><summary>Why is an output missing?</summary><p>The menu only shows supported choices for the file you added. Changing its extension alone does not convert its contents.</p></details><details><summary>Where do my files go?</summary><p>Conversion runs in this tab. A URL import contacts the site hosting the file. Save the result before closing the tab.</p></details></section><p class="return"><a href="/tools">Browse all tools</a></p></main><footer></footer><script id="page-translations" type="application/json">{"how it works":["Cómo funciona","Fonctionnement","Como funciona"],"add your files":["Añade tus archivos","Ajoutez vos fichiers","Adicione os arquivos"],"drop files here or use the arrow to choose a folder, a direct link or the clipboard.":["Suelta archivos o usa la flecha para elegir carpeta, enlace directo o portapapeles.","Déposez des fichiers ou utilisez la flèche pour choisir un dossier, un lien direct ou le presse-papiers.","Solte arquivos ou use a seta para escolher pasta, link direto ou área de transferência."],"choose the result":["Elige el resultado","Choisissez le résultat","Escolha o resultado"],"check the output beside each filename. open a specific tool below for advanced settings.":["Verifica el formato junto a cada nombre. Abre una herramienta de abajo para ajustes avanzados.","Vérifiez le format à côté du nom. Ouvrez un outil ci-dessous pour les réglages avancés.","Confira o formato ao lado do nome. Abra uma ferramenta abaixo para opções avançadas."],"save a copy":["Guarda una copia","Enregistrez une copie","Salve uma cópia"],"select convert and download the result. return to the list to process the next file.":["Pulsa Convertir y descarga el resultado. Vuelve a la lista para el siguiente archivo.","Cliquez sur Convertir et téléchargez le résultat. Revenez à la liste pour le fichier suivant.","Selecione Converter e baixe o resultado. Volte à lista para o próximo arquivo."],"supported formats":["Formatos compatibles","Formats pris en charge","Formatos compatíveis"],"all conversions":["Todas las conversiones","Toutes les conversions","Todas as conversões"],"where do my files go?":["¿Adónde van mis archivos?","Où vont mes fichiers ?","Para onde vão meus arquivos?"],"conversion runs in this tab. a url import contacts the site hosting the file. save the result before closing the tab.":["La conversión se realiza en esta pestaña. Importar por URL contacta al sitio de origen. Guarda el resultado antes de cerrar.","La conversion se fait dans cet onglet. Un import par URL contacte le site source. Enregistrez le résultat avant de fermer.","A conversão ocorre nesta aba. Importar por URL acessa o site de origem. Salve o resultado antes de fechar."],"why is an output missing?":["¿Por qué falta un formato de salida?","Pourquoi un format de sortie manque-t-il ?","Por que falta um formato de saída?"],"the menu only shows supported choices for the file you added. changing its extension alone does not convert its contents.":["El menú solo muestra opciones compatibles con tu archivo. Cambiar la extensión no convierte el contenido.","Le menu affiche les options compatibles avec votre fichier. Changer l’extension ne convertit pas son contenu.","O menu mostra as opções compatíveis com seu arquivo. Mudar a extensão não converte o conteúdo."],"to":["A","Vers","Para"],"will my archive keep its password?":["¿Se conserva la contraseña?","Le mot de passe sera-t-il conservé ?","O arquivo manterá a senha?"],"output archives have no password protection. for encrypted input, open the specific tool to see whether it accepts a source password.":["La salida no lleva contraseña. Para entradas cifradas, comprueba si la herramienta específica acepta contraseña.","La sortie n’est pas protégée. Pour une archive chiffrée, ouvrez l’outil dédié et vérifiez s’il accepte un mot de passe.","A saída não tem senha. Para entradas criptografadas, veja se a ferramenta específica aceita senha."],"7z can compress related files together. a small archive may expand well beyond its download size, so close other memory-intensive tabs before unpacking it.":["7Z puede comprimir archivos relacionados juntos. El tamaño extraído puede ser mucho mayor. Cierra otras pestañas que usen mucha memoria.","7Z peut compresser des fichiers ensemble. L’archive extraite peut être beaucoup plus grande. Fermez les onglets gourmands en mémoire.","7Z pode comprimir arquivos em conjunto. O tamanho extraído pode ser muito maior. Feche abas que consomem muita memória."],"bzip2 compresses a stream of bytes. several entries are packaged in tar first. a .tar.bz2 download may therefore need two extraction steps.":["Bzip2 comprime un flujo de bytes. Varios elementos se agrupan primero en TAR. Un archivo .tar.bz2 puede requerir dos extracciones.","Bzip2 compresse un flux d’octets. Plusieurs éléments sont d’abord regroupés en TAR. Un fichier .tar.bz2 peut nécessiter deux extractions.","Bzip2 comprime um fluxo de bytes. Vários itens são agrupados em TAR antes. Um arquivo .tar.bz2 pode exigir duas extrações."],"gzip compresses a single stream. a .tar.gz file contains a tar archive inside that stream. after decompression, open the inner tar to reach the files.":["Gzip comprime un flujo. Un archivo .tar.gz contiene un TAR. Tras descomprimir, abre el TAR para acceder a los archivos.","Gzip compresse un seul flux. Un fichier .tar.gz contient une archive TAR. Après décompression, ouvrez le TAR pour accéder aux fichiers.","Gzip comprime um fluxo. Um arquivo .tar.gz contém um TAR. Após descomprimir, abra o TAR para acessar os arquivos."],"rar is an archive format used for distributing collections of files. the rar 4 output here stores entries without compression. choose 7z instead when reducing size matters.":["RAR distribuye colecciones de archivos. La salida RAR 4 almacena sin comprimir. Elige 7Z para reducir el tamaño.","RAR sert à distribuer des ensembles de fichiers. La sortie RAR 4 stocke sans compression. Choisissez 7Z pour réduire la taille.","RAR distribui coleções de arquivos. A saída RAR 4 armazena sem compressão. Escolha 7Z para reduzir o tamanho."],"tar collects files and folder paths in a single stream. a plain tar does not compress them. add gzip or bzip2 when the receiving system supports it.":["TAR agrupa archivos y rutas sin comprimir. Añade Gzip o Bzip2 si el sistema de destino lo admite.","TAR regroupe les fichiers et chemins sans compression. Ajoutez Gzip ou Bzip2 si le système cible le permet.","TAR agrupa arquivos e caminhos sem compressão. Adicione Gzip ou Bzip2 se o sistema de destino aceitar."],"zip bundles files and folders into one archive. check the extracted folder tree after repacking and compare the number of files before discarding the zip.":["ZIP reúne archivos y carpetas. Comprueba la estructura extraída y compara el número de archivos antes de descartar el ZIP.","ZIP regroupe fichiers et dossiers. Vérifiez l’arborescence extraite et le nombre de fichiers avant de supprimer le ZIP.","ZIP reúne arquivos e pastas. Confira a estrutura extraída e a quantidade de arquivos antes de descartar o ZIP."]}</script><script defer src="js/catalog.js"></script><script defer src="js/downloads.js?v=3"></script><script defer src="js/universal.js?v=3"></script><script src="js/navigation.js?v=13"></script></body></html>

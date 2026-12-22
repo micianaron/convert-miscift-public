@@ -1,0 +1,81 @@
+importScripts('../../vendor/7zz.umd.js')
+// RAR 4 store mode. Write headers and the original payloads without compression.
+function storeRar(entries){
+  function crc(data){
+    let c=-1
+    for(const byte of data){
+      c^=byte
+      for(let j=0;j<8;j++)c=(c>>>1)^((c&1)?0xedb88320:0)
+    }
+    return (~c)>>>0
+  }
+  function header(kind,flags,size,fill){
+    const b=new Uint8Array(size),v=new DataView(b.buffer)
+    b[2]=kind;v.setUint16(3,flags,true);v.setUint16(5,size,true)
+    fill?.(v,b)
+    v.setUint16(0,crc(b.subarray(2)),true)
+    return b
+  }
+  const parts=[new Uint8Array([82,97,114,33,26,7,0]),header(115,0,13)]
+  for(const {name,bytes,dir} of entries){
+    const path=new TextEncoder().encode(name.replaceAll('/','\\'))
+    if(path.length>4096)throw Error('Archive path too long.')
+    parts.push(header(116,dir?0x80e0:0x8000,32+path.length,(v,b)=>{
+      v.setUint32(7,bytes.length,true);v.setUint32(11,bytes.length,true)
+      b[15]=2;v.setUint32(16,crc(bytes),true);v.setUint32(20,0x50210000,true)
+      b[24]=20;b[25]=48;v.setUint16(26,path.length,true)
+      v.setUint32(28,dir?16:32,true);b.set(path,32)
+    }),bytes)
+  }
+  parts.push(header(123,0x4000,7))
+  return new Blob(parts,{type:'application/vnd.rar'})
+}
+onmessage=async({data:{data,options:o}})=>{
+  try{
+    let message=''
+    const z=await SevenZip({locateFile:()=>new URL('../../vendor/7zz.wasm',location.href).href,
+      print:()=>{},printErr:s=>{if(s.trim())message=s}})
+    const fs=z.FS
+    function run(...args){
+      if(z.callMain([...args,'-y','-bd','-bso0'])!==0)throw Error(message||'Cannot process this archive. Check the file and password.')
+    }
+    fs.mkdir('/work');fs.chdir('/work')
+    const src='source.'+o.source
+    fs.writeFile(src,new Uint8Array(data))
+    fs.mkdir('files')
+    run('x',src,'-ofiles','-aou','-p'+(o.password||''))
+    fs.chdir('/work/files')
+    const entries=[]
+    let total=0
+    function walk(base){
+      for(const child of fs.readdir(base||'.')){
+        if(['.','..'].includes(child))continue
+        const name=base?base+'/'+child:child
+        const stat=fs.lstat(name),dir=fs.isDir(stat.mode)
+        if(!dir&&!fs.isFile(stat.mode))throw Error('Links and special files cannot be repacked.')
+        total+=stat.size
+        if(total>400000000||entries.length>=10000)throw Error('Archive exceeds browser limits.')
+        entries.push({name,dir,bytes:!dir&&o.target==='rar'?fs.readFile(name):new Uint8Array()})
+        if(dir)walk(name)
+      }
+    }
+    walk('')
+    if(!entries.length)throw Error('No archive entries found.')
+    postMessage({status:'Packing '+entries.length+' entries…'})
+    if(o.target==='rar')return postMessage({blob:storeRar(entries),note:'RAR store mode. '})
+    const stream=['gz','bz2'].includes(o.target)
+    let srcPath='.',ext=o.target
+    if(stream){
+      if(o.source==='gz'&&entries.length===1)srcPath='./'+entries[0].name
+      else{
+        run('a','-ttar','../bundle.tar','.')
+        srcPath='../bundle.tar'
+        ext='tar.'+o.target
+      }
+    }
+    const type=({gz:'gzip',bz2:'bzip2'})[o.target]||o.target
+    run('a','-t'+type,'../output',srcPath,...(type==='tar'?[]:['-mx='+[5,1,7][o.a]]))
+    const output=fs.readdir('..').find(n=>n.startsWith('output'))
+    postMessage({blob:new Blob([fs.readFile('../'+output)]),ext})
+  }catch(e){postMessage({error:e.message||'Cannot open archive.'})}
+}

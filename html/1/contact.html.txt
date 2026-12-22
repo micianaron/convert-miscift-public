@@ -1,60 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- miscift trust block -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Miscift",
-  "url": "https://miscift.com",
-  "email": "miocianaron@gmail.com",
-  "foundingDate": "2026",
-  "logo": "https://miscift.com/assets/favicon-dark.png",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ],
-  "founder": {
-    "@type": "Person",
-    "name": "Mic Ian Aron",
-    "email": "miocianaron@gmail.com"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Miscift",
-  "url": "https://miscift.com"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Mic Ian Aron",
-  "email": "miocianaron@gmail.com",
-  "jobTitle": "Founder",
-  "sameAs": [
-    "https://github.com/micianaron/miscift-public",
-    "https://x.com/misciftpublic"
-  ]
-}
-</script>
-<!-- end miscift trust block -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - Miscift</title>
+    
     <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
     <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
 
-    
-    <link rel="stylesheet" href="css/style.css?v=4">
-    <meta property="og:image" content="https://miscift.com/assets/favicon-dark.png">
-    <meta name="twitter:image" content="https://miscift.com/assets/favicon-dark.png">
+    <link rel="stylesheet" href="css/style.css?v=10">
+
     <link rel="apple-touch-icon" href="assets/favicon-dark.png">
+<title>Contact Us - Miscift</title>
+<meta name="description" content="Contact Miscift with technical questions, feedback or press inquiries.">
+<link rel="canonical" href="https://convert.miscift.com/contact">
+<meta property="og:title" content="Contact Us - Miscift">
+<meta property="og:description" content="Contact Miscift with technical questions, feedback or press inquiries.">
+<meta property="og:url" content="https://convert.miscift.com/contact">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Contact Us - Miscift", "url": "https://convert.miscift.com/contact", "description": "Contact Miscift with technical questions, feedback or press inquiries."}</script>
 </head>
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center;">
@@ -90,8 +56,7 @@
     </main>
 
     <footer></footer>
-    <script src="js/navigation.js?v=4"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/navigation.js?v=11"></script>
 </body>
 </html>
-
-

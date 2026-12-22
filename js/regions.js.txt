@@ -1,0 +1,43 @@
+(() => {
+  const box=document.querySelector('#countries-languages')
+  const field=box.querySelector('#region-query')
+  const filter=box.querySelector('#region-filter')
+  const table=box.querySelector('tbody')
+  const buttons=[...box.querySelectorAll('[data-lang]')]
+  const normalize=value=>value.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f]/g,'')
+  const rows=Array.from(table.rows,row=>({row,en:row.cells[0].textContent,code:row.dataset.code,langs:row.dataset.langs.split(' ')}))
+  const show=()=>{
+    const q=normalize(field.value.trim())
+    let n=0
+    for(const item of rows){
+      const match=(!filter.value||item.langs.includes(filter.value))&&(!q||item.search.includes(q)||item.code.toLowerCase()===q)
+      item.row.hidden=!match
+      if(match)n++
+    }
+    box.querySelector('#no-regions').hidden=!!n
+    box.querySelector('#region-total').textContent=n+' / '+rows.length
+    box.querySelector('.region-list').scrollTop=0
+  }
+  function render(code){
+    const display=typeof Intl.DisplayNames==='function'?new Intl.DisplayNames([code,'en'],{type:'region'}):null
+    for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.lang===code))
+    for(const item of rows){
+      const name=display?.of(item.code)||item.en
+      item.row.cells[0].textContent=name
+      item.search=normalize(name+' '+item.en)
+    }
+    const collator=new Intl.Collator(code)
+    rows.sort((a,b)=>collator.compare(a.row.cells[0].textContent,b.row.cells[0].textContent))
+    table.replaceChildren(...rows.map(item=>item.row))
+    show()
+  }
+  for(const button of buttons)button.onclick=()=>{
+    const top=document.querySelector('.language-picker select')
+    top.value=button.dataset.lang
+    top.dispatchEvent(new Event('change'))
+  }
+  field.oninput=filter.onchange=show
+  window.addEventListener('miscift-language',e=>render(e.detail))
+  box.querySelector('.region-controls').hidden=false
+  render('en')
+})()
