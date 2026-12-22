@@ -25,7 +25,7 @@ const downloads = (() => {
         </svg>
         <h2>Support Miscift</h2>
         <p>Did this save you time? Your donation helps keep these tools free and ad-free.</p>
-        <a class="btn donate-action" href="https://donate.stripe.com/28E4gBezV4Ph01W2pBgw001" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-heart" aria-hidden="true"></i> Donate to Miscift</a>
+        <a class="btn donate-action" href="https://buy.stripe.com/7sYdR8cD30iU6yLdMCcMM00" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-heart" aria-hidden="true"></i> Donate to Miscift</a>
       </aside>
       <div class="result-files">
         <div class="result-list"></div>

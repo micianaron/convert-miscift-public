@@ -51,7 +51,7 @@
             <div style="text-align: center; padding: 40px; background: var(--color-bg); border-radius: 8px; border: 1px solid var(--color-border); margin-bottom: 40px;">
             <h3 style="font-size: 24px; font-weight: 700; margin-bottom: 16px;">Support the Project</h3>
             <p style="color: var(--color-text-muted); margin-bottom: 24px;">Your contribution helps keep Miscift free and private forever.</p>
-            <a href="https://donate.stripe.com/28E4gBezV4Ph01W2pBgw001" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="donate-stripe-btn" style="display: inline-block; padding: 16px 32px; font-size: 18px; border-radius: 8px; font-weight: 700; text-decoration: none; color: white; cursor: pointer;"><i class="fas fa-heart" style="margin-right: 8px;"></i> Support Us via Stripe</a>
+            <a href="https://buy.stripe.com/7sYdR8cD30iU6yLdMCcMM00" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="donate-stripe-btn" style="display: inline-block; padding: 16px 32px; font-size: 18px; border-radius: 8px; font-weight: 700; text-decoration: none; color: white; cursor: pointer;"><i class="fas fa-heart" style="margin-right: 8px;"></i> Support Us via Stripe</a>
         </div>
     </main>
 
