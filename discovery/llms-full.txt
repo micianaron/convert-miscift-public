@@ -1,8 +1,12 @@
-# Miscift
+# Miscift File Converter
 
-> Miscift is a free website for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.
+A browser tool from [Miscift](https://miscift.com/).
 
-## How Miscift works
+On December 22, 2026, the converter moved from https://miscift.com/ to https://convert.miscift.com/. The [migration note](https://miscift.com/migration) explains the change. Please use the [converter sitemap](https://convert.miscift.com/sitemap.xml) for current tool URLs.
+
+> Miscift File Converter is a free website for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.
+
+## How Miscift File Converter works
 
 ### Getting started
 

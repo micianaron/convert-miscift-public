@@ -13,22 +13,23 @@ if (location.protocol !== 'file:' && !location.pathname.endsWith('/404.html')) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>404 - Page Not Found | Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>404 - Page Not Found | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="The page you are looking for does not exist.">
 <link rel="canonical" href="https://convert.miscift.com/404">
-<meta property="og:title" content="404 - Page Not Found | Miscift">
+<meta property="og:title" content="404 - Page Not Found | Miscift File Converter">
 <meta property="og:description" content="The page you are looking for does not exist.">
 <meta property="og:url" content="https://convert.miscift.com/404">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><meta name="robots" content="noindex"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "404 - Page Not Found | Miscift", "url": "https://convert.miscift.com/404", "description": "The page you are looking for does not exist."}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><meta name="robots" content="noindex"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"404 - Page Not Found | Miscift File Converter","url":"https://convert.miscift.com/404","description":"The page you are looking for does not exist.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 </head>
 <body>
     <div class="hero" style="padding: 100px 20px; text-align: center; background: var(--color-surface); height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center;">

@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>Support Miscift - Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>Support Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Support the maintenance of free browser-based conversion tools with an optional donation.">
 <link rel="canonical" href="https://convert.miscift.com/donate">
-<meta property="og:title" content="Support Miscift - Miscift">
+<meta property="og:title" content="Support Miscift File Converter">
 <meta property="og:description" content="Support the maintenance of free browser-based conversion tools with an optional donation.">
 <meta property="og:url" content="https://convert.miscift.com/donate">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Support Miscift - Miscift", "url": "https://convert.miscift.com/donate", "description": "Support the maintenance of free browser-based conversion tools with an optional donation."}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Support Miscift File Converter","url":"https://convert.miscift.com/donate","description":"Support the maintenance of free browser-based conversion tools with an optional donation.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 </head>
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center;">

@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>Miscift - Documentation</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>Miscift File Converter Documentation</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Learn how to choose a converter, adjust settings and save a local download. Check supported formats and browser requirements.">
 <link rel="canonical" href="https://convert.miscift.com/docs">
-<meta property="og:title" content="Miscift - Documentation">
+<meta property="og:title" content="Miscift File Converter Documentation">
 <meta property="og:description" content="Learn how to choose a converter, adjust settings and save a local download. Check supported formats and browser requirements.">
 <meta property="og:url" content="https://convert.miscift.com/docs">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Miscift - Documentation", "url": "https://convert.miscift.com/docs", "description": "Learn how to choose a converter, adjust settings and save a local download. Check supported formats and browser requirements."}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Miscift File Converter Documentation","url":"https://convert.miscift.com/docs","description":"Learn how to choose a converter, adjust settings and save a local download. Check supported formats and browser requirements.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 </head>
 <body>
     <main style="max-width: 900px; margin: 60px auto; padding: 40px; background: var(--color-surface); border-radius: 12px; box-shadow: var(--shadow-sm); border: 1px solid var(--color-border);">

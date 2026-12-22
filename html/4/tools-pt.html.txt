@@ -6,22 +6,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>Conversores de arquivos, compressores e unidades | Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>Conversores de arquivos, compressores e unidades | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Explore 226 ferramentas e 36 formatos. Converta PDF, imagens, vídeos e áudio, comprima arquivos ou calcule unidades diretamente no navegador.">
 <link rel="canonical" href="https://convert.miscift.com/tools-pt">
-<meta property="og:title" content="Conversores de arquivos, compressores e unidades | Miscift">
+<meta property="og:title" content="Conversores de arquivos, compressores e unidades | Miscift File Converter">
 <meta property="og:description" content="Explore 226 ferramentas e 36 formatos. Converta PDF, imagens, vídeos e áudio, comprima arquivos ou calcule unidades diretamente no navegador.">
 <meta property="og:url" content="https://convert.miscift.com/tools-pt">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/tools.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Conversores de arquivos, compressores e unidades | Miscift", "url": "https://convert.miscift.com/tools-pt", "description": "Explore 226 ferramentas e 36 formatos. Converta PDF, imagens, vídeos e áudio, comprima arquivos ou calcule unidades diretamente no navegador.", "isPartOf": {"@type": "WebSite", "name": "Miscift", "url": "https://convert.miscift.com/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://convert.miscift.com/"}, {"@type": "ListItem", "position": 2, "name": "Todas as ferramentas", "item": "https://convert.miscift.com/tools-pt"}]}, "inLanguage": "pt"}</script>
+<link rel="stylesheet" href="vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Conversores de arquivos, compressores e unidades | Miscift File Converter","url":"https://convert.miscift.com/tools-pt","description":"Explore 226 ferramentas e 36 formatos. Converta PDF, imagens, vídeos e áudio, comprima arquivos ou calcule unidades diretamente no navegador.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Miscift File Converter","item":"https://convert.miscift.com/"},{"@type":"ListItem","position":2,"name":"Todas as ferramentas","item":"https://convert.miscift.com/tools-pt"}]},"inLanguage":"pt"}</script>
 <link rel="stylesheet" href="css/directory.css?v=2">
 <!-- intl-start --><link rel="alternate" hreflang="en" href="https://convert.miscift.com/tools">
 <link rel="alternate" hreflang="es" href="https://convert.miscift.com/tools-es">

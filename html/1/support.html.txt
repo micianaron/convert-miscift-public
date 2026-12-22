@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>Help &amp; Support - Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>Help &amp; Support - Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Get help choosing a tool, saving downloads and troubleshooting file sizes or unsupported formats.">
 <link rel="canonical" href="https://convert.miscift.com/support">
-<meta property="og:title" content="Help &amp; Support - Miscift">
+<meta property="og:title" content="Help &amp; Support - Miscift File Converter">
 <meta property="og:description" content="Get help choosing a tool, saving downloads and troubleshooting file sizes or unsupported formats.">
 <meta property="og:url" content="https://convert.miscift.com/support">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Help & Support - Miscift", "url": "https://convert.miscift.com/support", "description": "Get help choosing a tool, saving downloads and troubleshooting file sizes or unsupported formats."}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Help & Support - Miscift File Converter","url":"https://convert.miscift.com/support","description":"Get help choosing a tool, saving downloads and troubleshooting file sizes or unsupported formats.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 </head>
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center;">

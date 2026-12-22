@@ -6,22 +6,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>File Converters, Compressors and Unit Calculators | Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>File Converters, Compressors and Unit Calculators | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Search 226 browser tools and 36 file format guides. Filter image, audio, video, document and archive conversions, compression tools and unit calculators.">
 <link rel="canonical" href="https://convert.miscift.com/tools">
-<meta property="og:title" content="File Converters, Compressors and Unit Calculators | Miscift">
+<meta property="og:title" content="File Converters, Compressors and Unit Calculators | Miscift File Converter">
 <meta property="og:description" content="Search 226 browser tools and 36 file format guides. Filter image, audio, video, document and archive conversions, compression tools and unit calculators.">
 <meta property="og:url" content="https://convert.miscift.com/tools">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"File Converters, Compressors and Unit Calculators | Miscift","url":"https://convert.miscift.com/tools","description":"Search 226 browser tools and 36 file format guides. Filter image, audio, video, document and archive conversions, compression tools and unit calculators.","isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://convert.miscift.com/"},{"@type":"ListItem","position":2,"name":"All Tools","item":"https://convert.miscift.com/tools"}]}}</script>
+<link rel="stylesheet" href="vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"File Converters, Compressors and Unit Calculators | Miscift File Converter","url":"https://convert.miscift.com/tools","description":"Search 226 browser tools and 36 file format guides. Filter image, audio, video, document and archive conversions, compression tools and unit calculators.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Miscift File Converter","item":"https://convert.miscift.com/"},{"@type":"ListItem","position":2,"name":"All Tools","item":"https://convert.miscift.com/tools"}]}}</script>
 <link rel="stylesheet" href="css/directory.css?v=2">
 <!-- intl-start --><link rel="alternate" hreflang="en" href="https://convert.miscift.com/tools">
 <link rel="alternate" hreflang="es" href="https://convert.miscift.com/tools-es">
@@ -39,7 +40,7 @@
 <link rel="alternate" hreflang="tr" href="https://convert.miscift.com/tools-tr">
 <link rel="alternate" hreflang="x-default" href="https://convert.miscift.com/tools"><!-- intl-end --></head><body><main class="directory">
 <nav class="directory-trail" aria-label="Breadcrumb"><a href="/">Home</a> <i aria-hidden="true" class="fa-solid fa-chevron-right"></i> <span>All Tools</span></nav>
-<div class="directory-title"><div><h1>The Miscift Tool Directory</h1><p>Find a converter, compress a file or calculate units right in your browser.</p></div></div>
+<div class="directory-title"><div><h1>Miscift File Converter tools</h1><p>Find a converter, compress a file or calculate units right in your browser.</p></div></div>
 <div class="directory-controls">
 <div class="lookup" role="search"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input id="toolSearch" type="search" aria-label="Search tools or formats" placeholder="Search tools or formats" autocomplete="off"><button type="button" id="clear-tools" aria-label="Clear search" hidden><i aria-hidden="true" class="fa-solid fa-xmark"></i></button></div>
 <select id="category-select" aria-label="Categories" hidden><option value="all">All Tools</option><option value="formats">File formats</option><option value="image">Image converters</option><option value="document">Document and ebook converters</option><option value="video">Video converters</option><option value="audio">Audio converters</option><option value="zip">Archive converters</option><option value="word">Word and OpenDocument converters</option><option value="unit">Unit converters</option><option value="image-compress">Image compression</option><option value="video-compress">Video compression</option><option value="audio-compress">Audio compression</option></select></div>

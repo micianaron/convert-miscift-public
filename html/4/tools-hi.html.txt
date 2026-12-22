@@ -6,22 +6,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>फ़ाइल कन्वर्टर, कंप्रेशन और इकाई रूपांतरण | Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>फ़ाइल कन्वर्टर, कंप्रेशन और इकाई रूपांतरण | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="226 टूल और 36 फ़ाइल फ़ॉर्मैट खोजें। ब्राउज़र में PDF, चित्र, वीडियो और ऑडियो बदलें, फ़ाइलें कंप्रेस करें और इकाइयों की गणना करें।">
 <link rel="canonical" href="https://convert.miscift.com/tools-hi">
-<meta property="og:title" content="फ़ाइल कन्वर्टर, कंप्रेशन और इकाई रूपांतरण | Miscift">
+<meta property="og:title" content="फ़ाइल कन्वर्टर, कंप्रेशन और इकाई रूपांतरण | Miscift File Converter">
 <meta property="og:description" content="226 टूल और 36 फ़ाइल फ़ॉर्मैट खोजें। ब्राउज़र में PDF, चित्र, वीडियो और ऑडियो बदलें, फ़ाइलें कंप्रेस करें और इकाइयों की गणना करें।">
 <meta property="og:url" content="https://convert.miscift.com/tools-hi">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/tools.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "फ़ाइल कन्वर्टर, कंप्रेशन और इकाई रूपांतरण | Miscift", "url": "https://convert.miscift.com/tools-hi", "description": "226 टूल और 36 फ़ाइल फ़ॉर्मैट खोजें। ब्राउज़र में PDF, चित्र, वीडियो और ऑडियो बदलें, फ़ाइलें कंप्रेस करें और इकाइयों की गणना करें।", "isPartOf": {"@type": "WebSite", "name": "Miscift", "url": "https://convert.miscift.com/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "होम", "item": "https://convert.miscift.com/"}, {"@type": "ListItem", "position": 2, "name": "सभी टूल", "item": "https://convert.miscift.com/tools-hi"}]}, "inLanguage": "hi"}</script>
+<link rel="stylesheet" href="vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"फ़ाइल कन्वर्टर, कंप्रेशन और इकाई रूपांतरण | Miscift File Converter","url":"https://convert.miscift.com/tools-hi","description":"226 टूल और 36 फ़ाइल फ़ॉर्मैट खोजें। ब्राउज़र में PDF, चित्र, वीडियो और ऑडियो बदलें, फ़ाइलें कंप्रेस करें और इकाइयों की गणना करें।","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Miscift File Converter","item":"https://convert.miscift.com/"},{"@type":"ListItem","position":2,"name":"सभी टूल","item":"https://convert.miscift.com/tools-hi"}]},"inLanguage":"hi"}</script>
 <link rel="stylesheet" href="css/directory.css?v=2">
 <!-- intl-start --><link rel="alternate" hreflang="en" href="https://convert.miscift.com/tools">
 <link rel="alternate" hreflang="es" href="https://convert.miscift.com/tools-es">

@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>AAC to FLAC Converter | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>AAC to FLAC Converter | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Convert AAC to FLAC in your browser. FLAC stores decoded samples losslessly but cannot restore detail lost earlier.">
 <link rel="canonical" href="https://convert.miscift.com/pages/audio/aac-to-flac">
-<meta property="og:title" content="AAC to FLAC Converter | Miscift">
+<meta property="og:title" content="AAC to FLAC Converter | Miscift File Converter">
 <meta property="og:description" content="Convert AAC to FLAC in your browser. FLAC stores decoded samples losslessly but cannot restore detail lost earlier.">
 <meta property="og:url" content="https://convert.miscift.com/pages/audio/aac-to-flac">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"AAC to FLAC Converter | Miscift","url":"https://convert.miscift.com/pages/audio/aac-to-flac","description":"Convert AAC to FLAC in your browser. FLAC stores decoded samples losslessly but cannot restore detail lost earlier.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Audio converters","position":2,"item":"https://convert.miscift.com/AudioConverterHub"},{"@type":"ListItem","name":"AAC to FLAC","position":3,"item":"https://convert.miscift.com/pages/audio/aac-to-flac"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"AAC to FLAC Converter | Miscift File Converter","url":"https://convert.miscift.com/pages/audio/aac-to-flac","description":"Convert AAC to FLAC in your browser. FLAC stores decoded samples losslessly but cannot restore detail lost earlier.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Audio converters","position":2,"item":"https://convert.miscift.com/AudioConverterHub"},{"@type":"ListItem","name":"AAC to FLAC","position":3,"item":"https://convert.miscift.com/pages/audio/aac-to-flac"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/hubs.css">
 </head>
 <body>
@@ -78,7 +79,7 @@
 </div>
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: AAC to FLAC</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: AAC to FLAC</h2>
 <p style="line-height: 1.8;">Choose any available advanced settings first, then select or drop your AAC files. Use Download for each result. FLAC stores decoded samples losslessly but cannot restore detail lost earlier. Choose the sample rate before selecting your audio.</p>
 <p style="line-height: 1.8;">The first use loads the local media engine. Large files depend on available memory.</p></div>
 <section class="format-note"><h2>About the formats</h2><p><a href="/aac-converter">AAC</a> · AAC is a compressed audio codec. A raw AAC stream and an M4A file may contain similar audio, but some players require the M4A container.</p><p><a href="/flac-converter">FLAC</a> · FLAC compresses audio samples without throwing them away. Use a lossless source when archiving music and keep the sample rate unchanged to avoid resampling.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert AAC to other formats</summary><ul><li><a href="/pages/audio/aac-to-m4a">AAC to M4A</a></li><li><a href="/pages/audio/aac-to-ogg">AAC to OGG</a></li><li><a href="/pages/audio/aac-to-wma">AAC to WMA</a></li></ul></details><details open><summary>Convert to FLAC</summary><ul><li><a href="/pages/audio/mp3-to-flac">MP3 to FLAC</a></li><li><a href="/pages/audio/wav-to-flac">WAV to FLAC</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/audio-compress/compress-aac">Compress AAC</a></li><li><a href="/pages/audio-compress/compress-flac">Compress FLAC</a></li><li><a href="/pages/audio/flac-to-m4a">FLAC to M4A</a></li><li><a href="/pages/audio/flac-to-ogg">FLAC to OGG</a></li><li><a href="/pages/audio/flac-to-wma">FLAC to WMA</a></li><li><a href="/pages/audio/mp3-to-aac">MP3 to AAC</a></li></ul></details></section><!-- Donate Button -->

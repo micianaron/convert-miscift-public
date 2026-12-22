@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>Compress WMA Online | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>Compress WMA Online | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Compress WMA in your browser. Choose the sample rate before encoding. Compare the original and output sizes before you save.">
 <link rel="canonical" href="https://convert.miscift.com/pages/audio-compress/compress-wma">
-<meta property="og:title" content="Compress WMA Online | Miscift">
+<meta property="og:title" content="Compress WMA Online | Miscift File Converter">
 <meta property="og:description" content="Compress WMA in your browser. Choose the sample rate before encoding. Compare the original and output sizes before you save.">
 <meta property="og:url" content="https://convert.miscift.com/pages/audio-compress/compress-wma">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Compress WMA Online | Miscift","url":"https://convert.miscift.com/pages/audio-compress/compress-wma","description":"Compress WMA in your browser. Choose the sample rate before encoding. Compare the original and output sizes before you save.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Audio compression","position":2,"item":"https://convert.miscift.com/AudioCompressHub"},{"@type":"ListItem","name":"Compress WMA","position":3,"item":"https://convert.miscift.com/pages/audio-compress/compress-wma"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Compress WMA Online | Miscift File Converter","url":"https://convert.miscift.com/pages/audio-compress/compress-wma","description":"Compress WMA in your browser. Choose the sample rate before encoding. Compare the original and output sizes before you save.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Audio compression","position":2,"item":"https://convert.miscift.com/AudioCompressHub"},{"@type":"ListItem","name":"Compress WMA","position":3,"item":"https://convert.miscift.com/pages/audio-compress/compress-wma"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/hubs.css">
 </head>
 <body>
@@ -78,7 +79,7 @@
 </div>
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: Compress WMA</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: Compress WMA</h2>
 <p style="line-height: 1.8;">Choose any available advanced settings first, then select or drop your WMA files. Use Download for each result. WMA uses stereo Windows Media Audio. Check playback on the target device. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed.</p>
 <p style="line-height: 1.8;">The first use loads the local media engine. Large files depend on available memory.</p></div>
 <section class="format-note"><h2>About the formats</h2><p><a href="/wma-converter">WMA</a> · WMA is often found in older Windows music collections. This writer produces stereo audio. Play a short passage on the target device to check compatibility.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert to WMA</summary><ul><li><a href="/pages/audio/aac-to-wma">AAC to WMA</a></li><li><a href="/pages/audio/flac-to-wma">FLAC to WMA</a></li><li><a href="/pages/audio/m4a-to-wma">M4A to WMA</a></li><li><a href="/pages/audio/mp3-to-wma">MP3 to WMA</a></li><li><a href="/pages/audio/ogg-to-wma">OGG to WMA</a></li><li><a href="/pages/audio/wav-to-wma">WAV to WMA</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/audio-compress/compress-aac">Compress AAC</a></li><li><a href="/pages/audio-compress/compress-flac">Compress FLAC</a></li><li><a href="/pages/audio-compress/compress-m4a">Compress M4A</a></li><li><a href="/pages/audio-compress/compress-mp3">Compress MP3</a></li><li><a href="/pages/audio-compress/compress-ogg">Compress OGG</a></li><li><a href="/pages/audio-compress/compress-wav">Compress WAV</a></li></ul></details></section><!-- Donate Button -->

@@ -3,28 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Miscift Knowledge Base | Site Guide &amp; Tool Reference</title>
-<meta name="description" content="How Miscift works, where files are processed, how to save results, and which formats, settings and unit conversions are available.">
+<title>Miscift File Converter Knowledge Base</title>
+<meta property="og:site_name" content="Miscift File Converter">
+<meta name="description" content="How Miscift File Converter works, where files are processed, how to save results, and which formats, settings and unit conversions are available.">
 <link rel="canonical" href="https://convert.miscift.com/info">
 <link rel="alternate" type="text/plain" href="llms-full.txt" title="Full text reference">
-<link rel="icon" href="assets/favicon-dark.png">
+<link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
 <link rel="stylesheet" href="css/style.css?v=11">
 <link rel="stylesheet" href="vendor/css/all.min.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Miscift Knowledge Base", "description": "How Miscift works, where files are processed, how to save results, and which formats, settings and unit conversions are available.", "url": "https://convert.miscift.com/info", "isPartOf": {"@type": "WebSite", "name": "Miscift", "url": "https://convert.miscift.com/"}, "about": {"@type": "WebApplication", "name": "Miscift", "url": "https://convert.miscift.com/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "description": "Miscift is a free website for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.", "isAccessibleForFree": true}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Miscift File Converter Knowledge Base","description":"How Miscift File Converter works, where files are processed, how to save results, and which formats, settings and unit conversions are available.","url":"https://convert.miscift.com/info","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}},"about":{"@type":"WebApplication","name":"Miscift","url":"https://convert.miscift.com/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web browser","description":"Miscift File Converter is a free website for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.","isAccessibleForFree":true}}</script>
 <meta property="og:url" content="https://convert.miscift.com/info">
-<meta property="og:title" content="Miscift Knowledge Base | Site Guide &amp; Tool Reference">
-<meta property="og:description" content="How Miscift works, where files are processed, how to save results, and which formats, settings and unit conversions are available.">
+<meta property="og:title" content="Miscift File Converter Knowledge Base">
+<meta property="og:description" content="How Miscift File Converter works, where files are processed, how to save results, and which formats, settings and unit conversions are available.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="css/regions.css">
 </head>
 <body>
 <main class="reference">
-<h1>Miscift Knowledge Base</h1>
-<p>Miscift is a free website for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.</p>
+<h1>Miscift File Converter Knowledge Base</h1>
+<p>Miscift File Converter is a free website from <a href="https://miscift.com/">Miscift</a> from <a href="https://miscift.com/">Miscift</a> for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.</p>
 <nav aria-label="On this page"><a href="#countries-languages" data-country-nav>Countries and languages</a> <a href="#site-guide">Site guide</a> <a href="#resources">Help and policies</a> <a href="#tool-reference">Tool reference</a> <a href="llms-full.txt">Plain text</a></nav>
-<section id="site-guide"><h2>How Miscift works</h2>
+<section id="site-guide"><h2>How Miscift File Converter works</h2>
 <h3>Getting started</h3><p>Choose a file on the homepage or drop several files into the converter. Miscift uses the file extension to list available outputs. Choose a format for each file, then select Convert. If no choices appear, the site has no matching conversion for that file type. Renaming a file does not change its format.</p>
 <h3>Formats and file sources</h3><p>Browse the directory by category or file format. A format page lists the supported directions and selects the target when possible. Choose a folder, paste from the clipboard or enter a direct HTTPS link using the arrow beside Choose Files. The browser contacts the source site for URL imports. Some sites block these requests. See the <a href="/tools">tool directory</a>, <a href="/pdf-converter">PDF converter</a> and <a href="/jpg-converter">JPG and JPEG converter</a>.</p>
 <h3>Finding tools and settings</h3><p>Open the magnifying glass in the header to search by format or tool name. For advanced settings, open a dedicated tool first. Set options such as image dimensions, audio sample rate or video trim times before adding files. The dedicated tool starts processing when you select the files.</p>

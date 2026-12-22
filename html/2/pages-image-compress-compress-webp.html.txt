@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>Compress WEBP Online | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>Compress WEBP Online | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Compress WEBP in your browser. Resize the image before encoding. Compare the original and output sizes before you save.">
 <link rel="canonical" href="https://convert.miscift.com/pages/image-compress/compress-webp">
-<meta property="og:title" content="Compress WEBP Online | Miscift">
+<meta property="og:title" content="Compress WEBP Online | Miscift File Converter">
 <meta property="og:description" content="Compress WEBP in your browser. Resize the image before encoding. Compare the original and output sizes before you save.">
 <meta property="og:url" content="https://convert.miscift.com/pages/image-compress/compress-webp">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Compress WEBP Online | Miscift","url":"https://convert.miscift.com/pages/image-compress/compress-webp","description":"Compress WEBP in your browser. Resize the image before encoding. Compare the original and output sizes before you save.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Image compression","position":2,"item":"https://convert.miscift.com/imageCompressHub"},{"@type":"ListItem","name":"Compress WEBP","position":3,"item":"https://convert.miscift.com/pages/image-compress/compress-webp"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Compress WEBP Online | Miscift File Converter","url":"https://convert.miscift.com/pages/image-compress/compress-webp","description":"Compress WEBP in your browser. Resize the image before encoding. Compare the original and output sizes before you save.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Image compression","position":2,"item":"https://convert.miscift.com/imageCompressHub"},{"@type":"ListItem","name":"Compress WEBP","position":3,"item":"https://convert.miscift.com/pages/image-compress/compress-webp"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/hubs.css">
 </head>
 <body>
@@ -80,7 +81,7 @@
 </div>
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: Compress WEBP</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: Compress WEBP</h2>
 <p style="line-height: 1.8;">Choose any available advanced settings first, then select or drop your WEBP files. Use Download for each result. Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed.</p>
 <p style="line-height: 1.8;">Animated WebP files are reduced to one frame. Compare a medium-quality copy with the original at full zoom.</p></div>
 <section class="format-note"><h2>About the formats</h2><p><a href="/webp-converter">WEBP</a> · WebP supports transparency and both lossy and lossless compression. Compare a photo at full size and check gradients for banding. Animated inputs yield one frame.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert WEBP to other formats</summary><ul><li><a href="/pages/image/webp-to-bmp">WEBP to BMP</a></li><li><a href="/pages/image/webp-to-gif">WEBP to GIF</a></li><li><a href="/pages/image/webp-to-svg">WEBP to SVG</a></li><li><a href="/pages/image/webp-to-tiff">WEBP to TIFF</a></li></ul></details><details open><summary>Convert to WEBP</summary><ul><li><a href="/pages/image/jpeg-to-webp">JPEG to WEBP</a></li><li><a href="/pages/image/jpg-to-webp">JPG to WEBP</a></li><li><a href="/pages/image/png-to-webp">PNG to WEBP</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/image-compress/compress-bmp">Compress BMP</a></li><li><a href="/pages/image-compress/compress-gif">Compress GIF</a></li><li><a href="/pages/image-compress/compress-jpeg">Compress JPEG</a></li><li><a href="/pages/image-compress/compress-jpg">Compress JPG</a></li><li><a href="/pages/image-compress/compress-png">Compress PNG</a></li><li><a href="/pages/image-compress/compress-svg">Compress SVG</a></li></ul></details></section><!-- Donate Button -->

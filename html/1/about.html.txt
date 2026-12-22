@@ -5,39 +5,40 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-<link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
 <link rel="stylesheet" href="css/style.css?v=10">
 
-<link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>About Us - Secure Client-Side File Conversion | Miscift</title>
-<meta name="description" content="Learn about Miscift, the revolutionary file converter that runs entirely in your browser using WebAssembly for ultimate privacy.">
+<link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>About Us - Secure Client-Side File Conversion | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
+<meta name="description" content="Learn how Miscift File Converter uses your browser to convert and compress files, which formats it supports and how local processing works.">
 <link rel="canonical" href="https://convert.miscift.com/about">
-<meta property="og:title" content="About Us - Secure Client-Side File Conversion | Miscift">
-<meta property="og:description" content="Learn about Miscift, the revolutionary file converter that runs entirely in your browser using WebAssembly for ultimate privacy.">
+<meta property="og:title" content="About Us - Secure Client-Side File Conversion | Miscift File Converter">
+<meta property="og:description" content="Learn how Miscift File Converter uses your browser to convert and compress files, which formats it supports and how local processing works.">
 <meta property="og:url" content="https://convert.miscift.com/about">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "About Us - Secure Client-Side File Conversion | Miscift", "url": "https://convert.miscift.com/about", "description": "Learn about Miscift, the revolutionary file converter that runs entirely in your browser using WebAssembly for ultimate privacy."}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"About Us - Secure Client-Side File Conversion | Miscift File Converter","url":"https://convert.miscift.com/about","description":"Learn how Miscift File Converter uses your browser to convert and compress files, which formats it supports and how local processing works.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 </head>
 <body>
 <div class="hero" style="padding: 60px 20px; text-align: center;">
-<h1 style="font-size: 48px; font-weight: 800; margin-bottom: 16px;">About Us</h1>
+<h1 style="font-size: 48px; font-weight: 800; margin-bottom: 16px;">About Miscift File Converter</h1>
 <p style="color: var(--color-text-muted); font-size: 20px;">The Miscift Vision</p>
 </div>
 <main style="max-width: 900px; margin: 0 auto; padding: 40px 20px;">
 <div class="content-section" style="background: var(--color-surface); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm);">
 <h2 style="font-size: 28px; font-weight: 800; margin: 40px 0 20px 0; border-bottom: 2px solid var(--color-border); padding-bottom: 10px;">Our Story</h2>
 <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 20px;">
-Miscift was built by <strong>Mic Ian Aron</strong>, a developer passionate about privacy and efficient web tools. I started this project because I was frustrated with online converters that required uploading sensitive documents to unknown servers, often gating features behind paywalls or spamming users with ads. I wanted to create a tool I could trust myself.
+Miscift File Converter was built by <strong>Mic Ian Aron</strong>, a developer passionate about privacy and efficient web tools. I started this project because I was frustrated with online converters that required uploading sensitive documents to unknown servers, often gating features behind paywalls or spamming users with ads. I wanted to create a tool I could trust myself.
 </p>
 <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 20px;">
-To solve this, I built Miscift using modern WebAssembly (Wasm) algorithms and client-side processing technologies. The technology stack relies entirely on the browser's native capabilities, meaning your files are processed directly on your device. We use a combination of HTML, CSS, JavaScript, and powerful open-source Wasm libraries like FFmpeg and PDF.js to handle conversions locally.
+To solve this, I built Miscift File Converter using modern WebAssembly (Wasm) algorithms and client-side processing technologies. The technology stack relies entirely on the browser's native capabilities, meaning your files are processed directly on your device. We use a combination of HTML, CSS, JavaScript, and powerful open-source Wasm libraries like FFmpeg and PDF.js to handle conversions locally.
 </p>
 <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">
-Miscift is a revolutionary client-side file conversion platform designed to process your media natively within your browser. By utilizing the incredible computational power of modern WebAssembly algorithms, we completely eliminate the need to upload your sensitive payloads to remote third-party servers. This ensures your documents, photos, and videos remain strictly on your local machine at all times.</p>
+Miscift File Converter is a client-side file conversion platform designed to process your media natively within your browser. By utilizing the incredible computational power of modern WebAssembly algorithms, we completely eliminate the need to upload your sensitive payloads to remote third-party servers. This ensures your documents, photos, and videos remain strictly on your local machine at all times.</p>
 <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">Our expansive suite of over 200 conversion tools provides unparalleled flexibility for digital creators and professionals. Whether you are migrating vast libraries of high-resolution TIFF images or compressing dense 4K MKV video containers, Miscift handles the workload effortlessly. You can seamlessly transition between drastically different data structures without ever installing bulky desktop software.</p>
 <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">Privacy is not simply an afterthought for our engineering team; it is the fundamental architectural constraint of the Miscift ecosystem. Because your files are parsed and rewritten directly in the browser's sandbox environment, there are zero data leaks and zero data retention policies to worry about. We physically cannot see, store, or sell your personal data.</p>
 <p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">Speed and efficiency define the core user experience across all of our conversion hubs. Traditional online converters force you to wait in agonizing server queues while your gigabyte-sized files painfully upload over standard internet protocols. Here, the conversion speed is limited solely by the processing capabilities of your own local CPU and memory.</p>

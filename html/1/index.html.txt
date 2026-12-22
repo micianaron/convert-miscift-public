@@ -5,23 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
     
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>Free Online File Converter for Images, PDF, Video &amp; Audio | Miscift</title>
-<meta name="description" content="Convert files, compress images, video and audio, or calculate units in your browser. Explore over 200 free Miscift tools without signing up.">
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>Miscift File Converter | Free Online Conversion Tools</title>
+<meta property="og:site_name" content="Miscift File Converter">
+<meta name="description" content="Use Miscift File Converter to convert PDFs, images, audio and video online. Compress files or convert units in your browser without signing up.">
 <link rel="canonical" href="https://convert.miscift.com/">
-<meta property="og:title" content="Free Online File Converter for Images, PDF, Video &amp; Audio | Miscift">
-<meta property="og:description" content="Convert files, compress images, video and audio, or calculate units in your browser. Explore over 200 free Miscift tools without signing up.">
+<meta property="og:title" content="Miscift File Converter | Free Online Conversion Tools">
+<meta property="og:description" content="Use Miscift File Converter to convert PDFs, images, audio and video online. Compress files or convert units in your browser without signing up.">
 <meta property="og:url" content="https://convert.miscift.com/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Miscift", "url": "https://convert.miscift.com/", "description": "Convert files, compress images, video and audio, or calculate units in your browser. Explore over 200 free Miscift tools without signing up."}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Miscift File Converter","url":"https://convert.miscift.com/","description":"Use Miscift File Converter to convert PDFs, images, audio and video online. Compress files or convert units in your browser without signing up.","@id":"https://convert.miscift.com/#website","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}</script>
 <link rel="alternate" type="text/plain" href="llms.txt" title="Miscift site reference">
 </head>
 <body class="home">

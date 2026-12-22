@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>RTF to DOCX Converter | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>RTF to DOCX Converter | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Convert RTF to DOCX in your browser. Transfer readable text without the original images or page layout.">
 <link rel="canonical" href="https://convert.miscift.com/pages/document/rtf-to-docx">
-<meta property="og:title" content="RTF to DOCX Converter | Miscift">
+<meta property="og:title" content="RTF to DOCX Converter | Miscift File Converter">
 <meta property="og:description" content="Convert RTF to DOCX in your browser. Transfer readable text without the original images or page layout.">
 <meta property="og:url" content="https://convert.miscift.com/pages/document/rtf-to-docx">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"RTF to DOCX Converter | Miscift","url":"https://convert.miscift.com/pages/document/rtf-to-docx","description":"Convert RTF to DOCX in your browser. Transfer readable text without the original images or page layout.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Word and OpenDocument converters","position":2,"item":"https://convert.miscift.com/WordProcessHub"},{"@type":"ListItem","name":"RTF to DOCX","position":3,"item":"https://convert.miscift.com/pages/document/rtf-to-docx"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"RTF to DOCX Converter | Miscift File Converter","url":"https://convert.miscift.com/pages/document/rtf-to-docx","description":"Convert RTF to DOCX in your browser. Transfer readable text without the original images or page layout.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Word and OpenDocument converters","position":2,"item":"https://convert.miscift.com/WordProcessHub"},{"@type":"ListItem","name":"RTF to DOCX","position":3,"item":"https://convert.miscift.com/pages/document/rtf-to-docx"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/hubs.css">
 </head>
 <body>
@@ -81,7 +82,7 @@
 </div>
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: RTF to DOCX</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: RTF to DOCX</h2>
 <p style="line-height: 1.8;">Choose any available advanced settings first, then select or drop your RTF files. Use Download for each result. Text and Unicode escapes are read without embedded objects. Open the new Word document to review paragraph breaks before editing.</p>
 <p style="line-height: 1.8;">Text conversion only. Images, styling and original layout are not preserved.</p></div>
 <section class="format-note"><h2>About the formats</h2><p><a href="/rtf-converter">RTF</a> · RTF describes text with control words and character escapes. Miscift transfers paragraphs and Unicode text, leaving embedded objects behind.</p><p><a href="/docx-converter">DOCX</a> · DOCX stores paragraphs and styles in a package of XML files. Use it to edit extracted text in Word, then rebuild headers and check table cells.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert RTF to other formats</summary><ul><li><a href="/pages/document/rtf-to-doc">RTF to DOC</a></li><li><a href="/pages/document/rtf-to-epub">RTF to EPUB</a></li><li><a href="/pages/document/rtf-to-html">RTF to HTML</a></li><li><a href="/pages/document/rtf-to-mobi">RTF to MOBI</a></li><li><a href="/pages/document/rtf-to-pdf">RTF to PDF</a></li><li><a href="/pages/document/rtf-to-txt">RTF to TXT</a></li><li><a href="/pages/word/rtf-to-odt">RTF to ODT</a></li></ul></details><details open><summary>Convert to DOCX</summary><ul><li><a href="/pages/document/doc-to-docx">DOC to DOCX</a></li><li><a href="/pages/document/epub-to-docx">EPUB to DOCX</a></li><li><a href="/pages/document/html-to-docx">HTML to DOCX</a></li><li><a href="/pages/document/mobi-to-docx">MOBI to DOCX</a></li><li><a href="/pages/document/pdf-to-docx">PDF to DOCX</a></li><li><a href="/pages/document/txt-to-docx">TXT to DOCX</a></li><li><a href="/pages/word/odt-to-docx">ODT to DOCX</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/document/doc-to-rtf">DOC to RTF</a></li><li><a href="/pages/document/docx-to-doc">DOCX to DOC</a></li><li><a href="/pages/document/docx-to-epub">DOCX to EPUB</a></li><li><a href="/pages/document/docx-to-html">DOCX to HTML</a></li><li><a href="/pages/document/docx-to-mobi">DOCX to MOBI</a></li><li><a href="/pages/word/docx-to-odt">DOCX to ODT</a></li></ul></details></section><!-- Donate Button -->

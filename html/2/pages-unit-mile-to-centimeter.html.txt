@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>Mile to centimeter calculator | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>Mile to centimeter calculator | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Mile to centimeter calculator. 3.1 mi ≈ 498896.64 cm. Enter a value or check the formula and reference table.">
 <link rel="canonical" href="https://convert.miscift.com/pages/unit/mile-to-centimeter">
-<meta property="og:title" content="Mile to centimeter calculator | Miscift">
+<meta property="og:title" content="Mile to centimeter calculator | Miscift File Converter">
 <meta property="og:description" content="Mile to centimeter calculator. 3.1 mi ≈ 498896.64 cm. Enter a value or check the formula and reference table.">
 <meta property="og:url" content="https://convert.miscift.com/pages/unit/mile-to-centimeter">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Mile to centimeter calculator | Miscift","url":"https://convert.miscift.com/pages/unit/mile-to-centimeter","description":"Mile to centimeter calculator. 3.1 mi ≈ 498896.64 cm. Enter a value or check the formula and reference table.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Unit converters","position":2,"item":"https://convert.miscift.com/UnitConverterHub"},{"@type":"ListItem","name":"Mile to centimeter","position":3,"item":"https://convert.miscift.com/pages/unit/mile-to-centimeter"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Mile to centimeter calculator | Miscift File Converter","url":"https://convert.miscift.com/pages/unit/mile-to-centimeter","description":"Mile to centimeter calculator. 3.1 mi ≈ 498896.64 cm. Enter a value or check the formula and reference table.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Unit converters","position":2,"item":"https://convert.miscift.com/UnitConverterHub"},{"@type":"ListItem","name":"Mile to centimeter","position":3,"item":"https://convert.miscift.com/pages/unit/mile-to-centimeter"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/unit-table.css"></head>
 <body>
     <nav class="breadcrumb-nav" aria-label="Breadcrumb"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><a href="/UnitConverterHub">Unit converters</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span class="breadcrumb-current" aria-current="page">Mile to centimeter</span></nav>
@@ -51,7 +52,7 @@
             <main style="max-width: 900px; margin: 0 auto; padding: 20px;">
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: MILE to CENTIMETER</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: MILE to CENTIMETER</h2>
 <p style="line-height: 1.8;"> Enter a value in the mile field. The centimeter result updates as you type.</p>
 <p style="line-height: 1.8;">Multiply by 160934.4. For example, 10 mile = 1609344 centimeter. Results show up to 12 significant digits.</p></div>
 <section class="unit-reference"><table><caption>Conversion table</caption><thead><tr><th scope="col"><span>MILE</span> (mi)</th><th scope="col"><span>CENTIMETER</span> (cm)</th></tr></thead><tbody><tr><th scope="row">1</th><td>160934.4</td></tr><tr><th scope="row">3.1</th><td>498896.64</td></tr><tr><th scope="row">5</th><td>804672</td></tr><tr><th scope="row">10</th><td>1609344</td></tr><tr><th scope="row">13.1</th><td>2108240.64</td></tr><tr><th scope="row">26.2</th><td>4216481.28</td></tr></tbody></table><p>Values are rounded to ten significant digits.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert Mile to other units</summary><ul><li><a href="/pages/unit/mile-to-kilometer">MILE to KILOMETER</a></li><li><a href="/pages/unit/mile-to-millimeter">MILE to MILLIMETER</a></li><li><a href="/pages/unit/mile-to-yard">MILE to YARD</a></li></ul></details><details open><summary>Convert to Centimeter</summary><ul><li><a href="/pages/unit/foot-to-centimeter">FOOT to CENTIMETER</a></li><li><a href="/pages/unit/inch-to-centimeter">INCH to CENTIMETER</a></li><li><a href="/pages/unit/kilometer-to-centimeter">KILOMETER to CENTIMETER</a></li><li><a href="/pages/unit/meter-to-centimeter">METER to CENTIMETER</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/unit/centimeter-to-millimeter">CENTIMETER to MILLIMETER</a></li><li><a href="/pages/unit/centimeter-to-yard">CENTIMETER to YARD</a></li><li><a href="/pages/unit/foot-to-mile">FOOT to MILE</a></li><li><a href="/pages/unit/inch-to-mile">INCH to MILE</a></li><li><a href="/pages/unit/meter-to-mile">METER to MILE</a></li><li><a href="/pages/unit/foot-to-inch">FOOT to INCH</a></li></ul></details></section><!-- Donate Button -->

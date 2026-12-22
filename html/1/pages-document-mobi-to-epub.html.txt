@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>MOBI to EPUB Converter | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>MOBI to EPUB Converter | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Convert MOBI to EPUB in your browser. Transfer readable text without the original images or page layout.">
 <link rel="canonical" href="https://convert.miscift.com/pages/document/mobi-to-epub">
-<meta property="og:title" content="MOBI to EPUB Converter | Miscift">
+<meta property="og:title" content="MOBI to EPUB Converter | Miscift File Converter">
 <meta property="og:description" content="Convert MOBI to EPUB in your browser. Transfer readable text without the original images or page layout.">
 <meta property="og:url" content="https://convert.miscift.com/pages/document/mobi-to-epub">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"MOBI to EPUB Converter | Miscift","url":"https://convert.miscift.com/pages/document/mobi-to-epub","description":"Convert MOBI to EPUB in your browser. Transfer readable text without the original images or page layout.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Document and ebook converters","position":2,"item":"https://convert.miscift.com/DocumentConverterHub"},{"@type":"ListItem","name":"MOBI to EPUB","position":3,"item":"https://convert.miscift.com/pages/document/mobi-to-epub"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"MOBI to EPUB Converter | Miscift File Converter","url":"https://convert.miscift.com/pages/document/mobi-to-epub","description":"Convert MOBI to EPUB in your browser. Transfer readable text without the original images or page layout.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Document and ebook converters","position":2,"item":"https://convert.miscift.com/DocumentConverterHub"},{"@type":"ListItem","name":"MOBI to EPUB","position":3,"item":"https://convert.miscift.com/pages/document/mobi-to-epub"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/hubs.css">
 </head>
 <body>
@@ -81,7 +82,7 @@
 </div>
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: MOBI to EPUB</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: MOBI to EPUB</h2>
 <p style="line-height: 1.8;">Choose any available advanced settings first, then select or drop your MOBI files. Use Download for each result. Use a DRM-free book. Some formatting may appear as Markdown. The book contains one reflowable chapter and a table of contents.</p>
 <p style="line-height: 1.8;">Text conversion only. Images, styling and original layout are not preserved.</p></div>
 <section class="format-note"><h2>About the formats</h2><p><a href="/mobi-converter">MOBI</a> · MOBI is a legacy ebook format. Use a DRM-free copy. Miscift writes basic MOBI 6 text, so test a chapter on the intended reader before moving a library.</p><p><a href="/epub-converter">EPUB</a> · EPUB lets a reader reflow text as the font size changes. Use a DRM-free book. Check chapter order after export, since a new EPUB here has one flowing chapter.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert MOBI to other formats</summary><ul><li><a href="/pages/document/mobi-to-doc">MOBI to DOC</a></li><li><a href="/pages/document/mobi-to-docx">MOBI to DOCX</a></li><li><a href="/pages/document/mobi-to-html">MOBI to HTML</a></li><li><a href="/pages/document/mobi-to-pdf">MOBI to PDF</a></li><li><a href="/pages/document/mobi-to-rtf">MOBI to RTF</a></li><li><a href="/pages/document/mobi-to-txt">MOBI to TXT</a></li></ul></details><details open><summary>Convert to EPUB</summary><ul><li><a href="/pages/document/doc-to-epub">DOC to EPUB</a></li><li><a href="/pages/document/docx-to-epub">DOCX to EPUB</a></li><li><a href="/pages/document/html-to-epub">HTML to EPUB</a></li><li><a href="/pages/document/pdf-to-epub">PDF to EPUB</a></li><li><a href="/pages/document/rtf-to-epub">RTF to EPUB</a></li><li><a href="/pages/document/txt-to-epub">TXT to EPUB</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/document/doc-to-mobi">DOC to MOBI</a></li><li><a href="/pages/document/docx-to-mobi">DOCX to MOBI</a></li><li><a href="/pages/document/epub-to-doc">EPUB to DOC</a></li><li><a href="/pages/document/epub-to-docx">EPUB to DOCX</a></li><li><a href="/pages/document/epub-to-html">EPUB to HTML</a></li><li><a href="/pages/document/epub-to-mobi">EPUB to MOBI</a></li></ul></details></section><!-- Donate Button -->

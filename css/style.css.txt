@@ -1730,6 +1730,9 @@ header[dir=rtl] :is(.nav-links,#search-container){direction:rtl;text-align:right
 [dir=rtl] .file-row select,[dir=rtl] input[type=url]{direction:ltr}
 @media(max-width:780px){[dir=rtl] .hub .universal-drop{padding-inline-start:16px}}
 
+.brand .product-name,.footer-brand .product-name{display:flex;flex-direction:column;text-align:left;line-height:1.04;white-space:nowrap}
+.product-name>span{font:600 12px/1.2 system-ui,sans-serif;letter-spacing:0;text-transform:none;margin-top:2px}
+@media(max-width:480px){.brand .product-name>span{font-size:11px}}
 /* Fading linework behind the page, independent of the interactive controls. */
 body { isolation:isolate; }
 body > .page-art {

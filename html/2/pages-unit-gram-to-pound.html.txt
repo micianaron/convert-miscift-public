@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>Gram to pound calculator | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>Gram to pound calculator | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Gram to pound calculator. 10 g ≈ 0.02204622622 lb. Enter a value or check the formula and reference table.">
 <link rel="canonical" href="https://convert.miscift.com/pages/unit/gram-to-pound">
-<meta property="og:title" content="Gram to pound calculator | Miscift">
+<meta property="og:title" content="Gram to pound calculator | Miscift File Converter">
 <meta property="og:description" content="Gram to pound calculator. 10 g ≈ 0.02204622622 lb. Enter a value or check the formula and reference table.">
 <meta property="og:url" content="https://convert.miscift.com/pages/unit/gram-to-pound">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Gram to pound calculator | Miscift","url":"https://convert.miscift.com/pages/unit/gram-to-pound","description":"Gram to pound calculator. 10 g ≈ 0.02204622622 lb. Enter a value or check the formula and reference table.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Unit converters","position":2,"item":"https://convert.miscift.com/UnitConverterHub"},{"@type":"ListItem","name":"Gram to pound","position":3,"item":"https://convert.miscift.com/pages/unit/gram-to-pound"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Gram to pound calculator | Miscift File Converter","url":"https://convert.miscift.com/pages/unit/gram-to-pound","description":"Gram to pound calculator. 10 g ≈ 0.02204622622 lb. Enter a value or check the formula and reference table.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Unit converters","position":2,"item":"https://convert.miscift.com/UnitConverterHub"},{"@type":"ListItem","name":"Gram to pound","position":3,"item":"https://convert.miscift.com/pages/unit/gram-to-pound"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/unit-table.css"></head>
 <body>
     <nav class="breadcrumb-nav" aria-label="Breadcrumb"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><a href="/UnitConverterHub">Unit converters</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span class="breadcrumb-current" aria-current="page">Gram to pound</span></nav>
@@ -51,7 +52,7 @@
             <main style="max-width: 900px; margin: 0 auto; padding: 20px;">
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: GRAM to POUND</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: GRAM to POUND</h2>
 <p style="line-height: 1.8;"> Enter a value in the gram field. The pound result updates as you type.</p>
 <p style="line-height: 1.8;">Multiply by 0.00220462262185. For example, 10 gram = 0.02204622622 pound. Results show up to 12 significant digits.</p></div>
 <section class="unit-reference"><table><caption>Conversion table</caption><thead><tr><th scope="col"><span>GRAM</span> (g)</th><th scope="col"><span>POUND</span> (lb)</th></tr></thead><tbody><tr><th scope="row">1</th><td>0.002204622622</td></tr><tr><th scope="row">10</th><td>0.02204622622</td></tr><tr><th scope="row">50</th><td>0.1102311311</td></tr><tr><th scope="row">100</th><td>0.2204622622</td></tr><tr><th scope="row">500</th><td>1.102311311</td></tr><tr><th scope="row">1000</th><td>2.204622622</td></tr></tbody></table><p>Values are rounded to ten significant digits.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert Gram to other units</summary><ul><li><a href="/pages/unit/gram-to-kilogram">GRAM to KILOGRAM</a></li><li><a href="/pages/unit/gram-to-ounce">GRAM to OUNCE</a></li></ul></details><details open><summary>Convert to Pound</summary><ul><li><a href="/pages/unit/kilogram-to-pound">KILOGRAM to POUND</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/unit/pound-to-ounce">POUND to OUNCE</a></li><li><a href="/pages/unit/kilogram-to-ounce">KILOGRAM to OUNCE</a></li></ul></details></section><!-- Donate Button -->

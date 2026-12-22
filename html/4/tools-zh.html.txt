@@ -6,22 +6,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>文件格式转换、压缩和单位换算工具 | Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>文件格式转换、压缩和单位换算工具 | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="浏览 226 种工具和 36 种文件格式。按输入或输出格式搜索，在浏览器中转换 PDF、图片、音频和视频，压缩文件或换算常用计量单位。">
 <link rel="canonical" href="https://convert.miscift.com/tools-zh">
-<meta property="og:title" content="文件格式转换、压缩和单位换算工具 | Miscift">
+<meta property="og:title" content="文件格式转换、压缩和单位换算工具 | Miscift File Converter">
 <meta property="og:description" content="浏览 226 种工具和 36 种文件格式。按输入或输出格式搜索，在浏览器中转换 PDF、图片、音频和视频，压缩文件或换算常用计量单位。">
 <meta property="og:url" content="https://convert.miscift.com/tools-zh">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/tools.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "文件格式转换、压缩和单位换算工具 | Miscift", "url": "https://convert.miscift.com/tools-zh", "description": "浏览 226 种工具和 36 种文件格式。按输入或输出格式搜索，在浏览器中转换 PDF、图片、音频和视频，压缩文件或换算常用计量单位。", "isPartOf": {"@type": "WebSite", "name": "Miscift", "url": "https://convert.miscift.com/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://convert.miscift.com/"}, {"@type": "ListItem", "position": 2, "name": "全部工具", "item": "https://convert.miscift.com/tools-zh"}]}, "inLanguage": "zh-Hans"}</script>
+<link rel="stylesheet" href="vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"文件格式转换、压缩和单位换算工具 | Miscift File Converter","url":"https://convert.miscift.com/tools-zh","description":"浏览 226 种工具和 36 种文件格式。按输入或输出格式搜索，在浏览器中转换 PDF、图片、音频和视频，压缩文件或换算常用计量单位。","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Miscift File Converter","item":"https://convert.miscift.com/"},{"@type":"ListItem","position":2,"name":"全部工具","item":"https://convert.miscift.com/tools-zh"}]},"inLanguage":"zh-Hans"}</script>
 <link rel="stylesheet" href="css/directory.css?v=2">
 <!-- intl-start --><link rel="alternate" hreflang="en" href="https://convert.miscift.com/tools">
 <link rel="alternate" hreflang="es" href="https://convert.miscift.com/tools-es">

@@ -5,21 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="assets/favicon-dark.png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>Security &amp; Compliance Architecture | Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>Security &amp; Compliance Architecture | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Read the technical specifications of Miscift&#x27;s zero-knowledge, client-side WebAssembly architecture. 100% GDPR and HIPAA compliant by default.">
 <link rel="canonical" href="https://convert.miscift.com/security-and-compliance">
-<meta property="og:title" content="Security &amp; Compliance Architecture | Miscift">
+<meta property="og:title" content="Security &amp; Compliance Architecture | Miscift File Converter">
 <meta property="og:description" content="Read the technical specifications of Miscift&#x27;s zero-knowledge, client-side WebAssembly architecture. 100% GDPR and HIPAA compliant by default.">
 <meta property="og:url" content="https://convert.miscift.com/security-and-compliance">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Security & Compliance Architecture | Miscift", "url": "https://convert.miscift.com/security-and-compliance", "description": "Read the technical specifications of Miscift's zero-knowledge, client-side WebAssembly architecture. 100% GDPR and HIPAA compliant by default."}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Security & Compliance Architecture | Miscift File Converter","url":"https://convert.miscift.com/security-and-compliance","description":"Read the technical specifications of Miscift's zero-knowledge, client-side WebAssembly architecture. 100% GDPR and HIPAA compliant by default.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 </head>
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center; background: var(--color-surface); border-bottom: 1px solid var(--color-border);">

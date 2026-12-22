@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>Compress JPG Online | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>Compress JPG Online | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Compress JPG in your browser. Resize the image before encoding. Compare the original and output sizes before you save.">
 <link rel="canonical" href="https://convert.miscift.com/pages/image-compress/compress-jpg">
-<meta property="og:title" content="Compress JPG Online | Miscift">
+<meta property="og:title" content="Compress JPG Online | Miscift File Converter">
 <meta property="og:description" content="Compress JPG in your browser. Resize the image before encoding. Compare the original and output sizes before you save.">
 <meta property="og:url" content="https://convert.miscift.com/pages/image-compress/compress-jpg">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Compress JPG Online | Miscift","url":"https://convert.miscift.com/pages/image-compress/compress-jpg","description":"Compress JPG in your browser. Resize the image before encoding. Compare the original and output sizes before you save.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Image compression","position":2,"item":"https://convert.miscift.com/imageCompressHub"},{"@type":"ListItem","name":"Compress JPG","position":3,"item":"https://convert.miscift.com/pages/image-compress/compress-jpg"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Compress JPG Online | Miscift File Converter","url":"https://convert.miscift.com/pages/image-compress/compress-jpg","description":"Compress JPG in your browser. Resize the image before encoding. Compare the original and output sizes before you save.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Image compression","position":2,"item":"https://convert.miscift.com/imageCompressHub"},{"@type":"ListItem","name":"Compress JPG","position":3,"item":"https://convert.miscift.com/pages/image-compress/compress-jpg"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/hubs.css">
 </head>
 <body>
@@ -80,7 +81,7 @@
 </div>
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: Compress JPG</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: Compress JPG</h2>
 <p style="line-height: 1.8;">Choose any available advanced settings first, then select or drop your JPG files. Use Download for each result. Use Percentage to keep the aspect ratio. Exact Dimensions stretches the image to the width and height you enter. The output limit is 24 megapixels. Compare both byte counts before replacing your original. A smaller file is not guaranteed.</p>
 <p style="line-height: 1.8;">Re-encoding a JPEG cannot recover lost detail. The white background replaces transparent pixels. Use high quality for fine edges.</p></div>
 <section class="format-note"><h2>About the formats</h2><p><a href="/jpg-converter">JPG / JPEG</a> · JPG and JPEG use the same photographic format. Repeated saves can soften fine detail. Keep the original and check sharp edges at full size before replacing it.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert JPG to other formats</summary><ul><li><a href="/pages/image/jpg-to-bmp">JPG to BMP</a></li><li><a href="/pages/image/jpg-to-gif">JPG to GIF</a></li><li><a href="/pages/image/jpg-to-jpeg">JPG to JPEG</a></li><li><a href="/pages/image/jpg-to-svg">JPG to SVG</a></li><li><a href="/pages/image/jpg-to-tiff">JPG to TIFF</a></li><li><a href="/pages/image/jpg-to-webp">JPG to WEBP</a></li></ul></details><details open><summary>Convert to JPG</summary><ul><li><a href="/pages/image/png-to-jpg">PNG to JPG</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/image-compress/compress-bmp">Compress BMP</a></li><li><a href="/pages/image-compress/compress-gif">Compress GIF</a></li><li><a href="/pages/image-compress/compress-jpeg">Compress JPEG</a></li><li><a href="/pages/image-compress/compress-png">Compress PNG</a></li><li><a href="/pages/image-compress/compress-svg">Compress SVG</a></li><li><a href="/pages/image-compress/compress-tiff">Compress TIFF</a></li></ul></details></section><!-- Donate Button -->

@@ -5,24 +5,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="assets/favicon-dark.png">
-<title>MOBI Converter | Miscift</title>
+    <link rel="apple-touch-icon" href="assets/miscift-icon.png">
+<title>MOBI Converter | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Convert MOBI to PDF, DOCX or TXT, or create MOBI files from PDF, DOCX or TXT in your browser. Text only. Scans need OCR first.">
 <link rel="canonical" href="https://convert.miscift.com/mobi-converter">
-<meta property="og:title" content="MOBI Converter | Miscift">
+<meta property="og:title" content="MOBI Converter | Miscift File Converter">
 <meta property="og:description" content="Convert MOBI to PDF, DOCX or TXT, or create MOBI files from PDF, DOCX or TXT in your browser. Text only. Scans need OCR first.">
 <meta property="og:url" content="https://convert.miscift.com/mobi-converter">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="vendor/css/tools.css">
 <link rel="stylesheet" href="css/hubs.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"MOBI Converter | Miscift","url":"https://convert.miscift.com/mobi-converter","description":"Convert MOBI to PDF, DOCX or TXT, or create MOBI files from PDF, DOCX or TXT in your browser. Text only. Scans need OCR first.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Document and ebook converters","position":2,"item":"https://convert.miscift.com/DocumentConverterHub"},{"@type":"ListItem","name":"MOBI Converter","position":3,"item":"https://convert.miscift.com/mobi-converter"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"MOBI Converter | Miscift File Converter","url":"https://convert.miscift.com/mobi-converter","description":"Convert MOBI to PDF, DOCX or TXT, or create MOBI files from PDF, DOCX or TXT in your browser. Text only. Scans need OCR first.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Document and ebook converters","position":2,"item":"https://convert.miscift.com/DocumentConverterHub"},{"@type":"ListItem","name":"MOBI Converter","position":3,"item":"https://convert.miscift.com/mobi-converter"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 </head><body><main class="hub"><nav class="trail" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/DocumentConverterHub">Document and ebook converters</a><span aria-hidden="true">›</span><span aria-current="page">MOBI Converter</span></nav><h1>MOBI Converter</h1><p class="lead">Drop MOBI files to choose an output, or add a supported file to convert it to MOBI.</p><section class="universal" aria-label="File converter">
             <div class="universal-drop" data-target="mobi" data-paths="pages/document/doc-to-mobi pages/document/docx-to-mobi pages/document/epub-to-mobi pages/document/html-to-mobi pages/document/mobi-to-doc pages/document/mobi-to-docx pages/document/mobi-to-epub pages/document/mobi-to-html pages/document/mobi-to-pdf pages/document/mobi-to-rtf pages/document/mobi-to-txt pages/document/pdf-to-mobi pages/document/rtf-to-mobi pages/document/txt-to-mobi"><svg viewBox="0 0 140 130" class="paper" aria-hidden="true" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><g stroke="#ab561b"><rect x="24" y="19" width="71" height="91" rx="8" fill="#ffdcba" transform="rotate(-13 59 64)"/><path fill="#fffaf4" d="M51 12H95L118 35V103Q118 110 111 110H51Q44 110 44 103V19Q44 12 51 12Z"/><path d="M95 12V35H118" fill="#ffbd78"/><path d="M60 50H101M60 62H94M60 74H78"/><circle cx="103" cy="95" r="26" fill="#ffb36b"/><path d="M90 90H115L108 83M116 101H91L98 108" stroke="#652c0a" stroke-width="3"/></g></svg>
                 <input id="universal-files" type="file" multiple hidden>

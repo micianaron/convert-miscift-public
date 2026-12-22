@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="icon" href="../../assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
-    <link rel="icon" href="../../assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../../assets/miscift-icon.png" type="image/png" sizes="192x192">
+
 
     <link rel="stylesheet" href="../../css/style.css?v=10">
 
-    <link rel="apple-touch-icon" href="../../assets/favicon-dark.png">
-<title>TAR to GZ Converter | Miscift</title>
+    <link rel="apple-touch-icon" href="../../assets/miscift-icon.png">
+<title>TAR to GZ Converter | Miscift File Converter</title>
+<meta property="og:site_name" content="Miscift File Converter">
 <meta name="description" content="Convert TAR to GZ in your browser. Folders and files are packed into TAR and then compressed as .tar.gz.">
 <link rel="canonical" href="https://convert.miscift.com/pages/zip/tar-to-gz">
-<meta property="og:title" content="TAR to GZ Converter | Miscift">
+<meta property="og:title" content="TAR to GZ Converter | Miscift File Converter">
 <meta property="og:description" content="Convert TAR to GZ in your browser. Folders and files are packed into TAR and then compressed as .tar.gz.">
 <meta property="og:url" content="https://convert.miscift.com/pages/zip/tar-to-gz">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://convert.miscift.com/assets/favicon-dark.png">
+<meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"TAR to GZ Converter | Miscift","url":"https://convert.miscift.com/pages/zip/tar-to-gz","description":"Convert TAR to GZ in your browser. Folders and files are packed into TAR and then compressed as .tar.gz.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Archive converters","position":2,"item":"https://convert.miscift.com/ZipConvertHub"},{"@type":"ListItem","name":"TAR to GZ","position":3,"item":"https://convert.miscift.com/pages/zip/tar-to-gz"}]},"isPartOf":{"@type":"WebSite","name":"Miscift","url":"https://convert.miscift.com/"}}</script>
+<link rel="stylesheet" href="../../vendor/css/tools.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"TAR to GZ Converter | Miscift File Converter","url":"https://convert.miscift.com/pages/zip/tar-to-gz","description":"Convert TAR to GZ in your browser. Folders and files are packed into TAR and then compressed as .tar.gz.","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Miscift File Converter","position":1,"item":"https://convert.miscift.com/"},{"@type":"ListItem","name":"Archive converters","position":2,"item":"https://convert.miscift.com/ZipConvertHub"},{"@type":"ListItem","name":"TAR to GZ","position":3,"item":"https://convert.miscift.com/pages/zip/tar-to-gz"}]},"isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
 <link rel="stylesheet" href="../../css/hubs.css">
 </head>
 <body>
@@ -81,7 +82,7 @@
 </div>
 
         <div class="content-section" style="margin-bottom: 50px;">
-<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">The Miscift Guide: TAR to GZ</h2>
+<h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: TAR to GZ</h2>
 <p style="line-height: 1.8;">Choose any available advanced settings first, then select or drop your TAR files. Use Download for each result. The converter unpacks the TAR entries in memory. Check filenames and file counts before discarding the original. Output archives are not password protected.</p>
 <p style="line-height: 1.8;">Folders and files are packed into TAR and then compressed as .tar.gz.</p></div>
 <section class="format-note"><h2>About the formats</h2><p><a href="/tar-converter">TAR</a> · TAR collects files and folder paths in a single stream. A plain TAR does not compress them. Add Gzip or Bzip2 when the receiving system supports it.</p><p><a href="/gz-converter">GZ</a> · Gzip compresses a single stream. A .tar.gz file contains a TAR archive inside that stream. After decompression, open the inner TAR to reach the files.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert TAR to other formats</summary><ul><li><a href="/pages/zip/tar-to-bz2">TAR to BZ2</a></li></ul></details><details open><summary>Convert to GZ</summary><ul><li><a href="/pages/zip/7z-to-gz">7Z to GZ</a></li><li><a href="/pages/zip/rar-to-gz">RAR to GZ</a></li><li><a href="/pages/zip/zip-to-gz">ZIP to GZ</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/zip/7z-to-tar">7Z to TAR</a></li><li><a href="/pages/zip/gz-to-bz2">GZ to BZ2</a></li><li><a href="/pages/zip/rar-to-tar">RAR to TAR</a></li><li><a href="/pages/zip/zip-to-tar">ZIP to TAR</a></li><li><a href="/pages/zip/7z-to-bz2">7Z to BZ2</a></li><li><a href="/pages/zip/rar-to-7z">RAR to 7Z</a></li></ul></details></section><!-- Donate Button -->
