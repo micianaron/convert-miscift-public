@@ -15,6 +15,6 @@ This is the public source review copy of [convert.miscift.com](https://convert.m
 
 ## Feedback
 
-[Report an issue](https://github.com/micianaron/miscift-public/issues) with the tool URL, browser, input and output formats, and steps to reproduce. Please use a non-sensitive example and keep personal files out of public issues.
+[Report an issue](https://github.com/micianaron/convert-miscift-public/issues) with the tool URL, browser, input and output formats, and steps to reproduce. Please use a non-sensitive example and keep personal files out of public issues.
 
 See the [license](LICENSE) and [recognition statement](FAIR_USE_AND_RECOGNITION.txt).

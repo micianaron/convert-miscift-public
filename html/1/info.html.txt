@@ -23,7 +23,7 @@
 <body>
 <main class="reference">
 <h1>Miscift File Converter Knowledge Base</h1>
-<p>Miscift File Converter is a free website from <a href="https://miscift.com/">Miscift</a> from <a href="https://miscift.com/">Miscift</a> for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.</p>
+<p>Miscift File Converter is a free website from <a href="https://miscift.com/">Miscift</a> from <a href="https://miscift.com/">Miscift</a> from <a href="https://miscift.com/">Miscift</a> for converting and compressing files and calculating units in a browser. Its directory lists 226 distinct tools. No account or installation is required.</p>
 <nav aria-label="On this page"><a href="#countries-languages" data-country-nav>Countries and languages</a> <a href="#site-guide">Site guide</a> <a href="#resources">Help and policies</a> <a href="#tool-reference">Tool reference</a> <a href="llms-full.txt">Plain text</a></nav>
 <section id="site-guide"><h2>How Miscift File Converter works</h2>
 <h3>Getting started</h3><p>Choose a file on the homepage or drop several files into the converter. Miscift uses the file extension to list available outputs. Choose a format for each file, then select Convert. If no choices appear, the site has no matching conversion for that file type. Renaming a file does not change its format.</p>
