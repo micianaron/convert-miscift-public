@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url><loc>https://convert.miscift.com/</loc></url>
 <url><loc>https://convert.miscift.com/AudioCompressHub</loc></url>
 <url><loc>https://convert.miscift.com/AudioConverterHub</loc></url>
@@ -302,4 +302,13 @@
 <url><loc>https://convert.miscift.com/tools-ru</loc></url>
 <url><loc>https://convert.miscift.com/tools-sw</loc></url>
 <url><loc>https://convert.miscift.com/tools-tr</loc></url>
+<url><loc>https://convert.miscift.com/research/png-vs-webp/</loc><image:image><image:loc>https://convert.miscift.com/media/dark-edges.png</image:loc></image:image></url>
+<url><loc>https://convert.miscift.com/comparisons</loc></url>
+<url><loc>https://convert.miscift.com/png-to-webp-tools</loc><image:image><image:loc>https://convert.miscift.com/media/webp-settings.png</image:loc></image:image></url>
+<url><loc>https://convert.miscift.com/convert-screenshots</loc><image:image><image:loc>https://convert.miscift.com/media/screenshots-zoom.png</image:loc></image:image></url>
+<url><loc>https://convert.miscift.com/media-library</loc><image:image><image:loc>https://convert.miscift.com/media/save-webp.png</image:loc></image:image><image:image><image:loc>https://convert.miscift.com/media/compare-icon.png</image:loc></image:image><image:image><image:loc>https://convert.miscift.com/media/screenshots-small.png</image:loc></image:image></url>
+<url><loc>https://convert.miscift.com/video-png-to-webp</loc><video:video><video:thumbnail_loc>https://convert.miscift.com/media/video-png-to-webp.jpg</video:thumbnail_loc><video:title>Convert PNG to WebP</video:title><video:description>Set the quality, choose a local PNG and save the WebP before closing the tab.</video:description><video:content_loc>https://convert.miscift.com/media/video-png-to-webp.mp4</video:content_loc><video:duration>21</video:duration></video:video></url>
+<url><loc>https://convert.miscift.com/video-compare-formats</loc><video:video><video:thumbnail_loc>https://convert.miscift.com/media/video-compare-formats.jpg</video:thumbnail_loc><video:title>Compare PNG, JPG and WebP</video:title><video:description>Read the chart, spot a larger output and download the sample that fits your needs.</video:description><video:content_loc>https://convert.miscift.com/media/video-compare-formats.mp4</video:content_loc><video:duration>21</video:duration></video:video></url>
+<url><loc>https://convert.miscift.com/video-check-screenshots</loc><video:video><video:thumbnail_loc>https://convert.miscift.com/media/video-check-screenshots.jpg</video:thumbnail_loc><video:title>Check screenshot quality</video:title><video:description>Use synchronized zoom to inspect text and compare two WebP settings against the same PNG.</video:description><video:content_loc>https://convert.miscift.com/media/video-check-screenshots.mp4</video:content_loc><video:duration>21</video:duration></video:video></url>
+<url><loc>https://convert.miscift.com/compare-file-converters</loc></url>
 </urlset>

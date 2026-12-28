@@ -1,0 +1,36 @@
+(()=>{
+const $=id=>document.getElementById(id)
+const data=JSON.parse($('bench-data').textContent)
+const rows=[...document.querySelectorAll('.compare .row')]
+let fmt='png'
+function refresh(){
+ const key=$('graphic').value,q=$('preset').value,s=data[key]
+ const bytes={png:s.png,jpg:s.jpg[q],webp:s.webp[q]}
+ const max=Math.max(...Object.values(bytes))
+ for(const row of rows){
+  const f=row.dataset.f
+  row.setAttribute('aria-pressed',String(f===fmt))
+  row.querySelector('u').style.width=100*bytes[f]/max+'%'
+  row.lastElementChild.textContent=bytes[f].toLocaleString('en-US')+' B'
+ }
+ const file=fmt==='png'?key+'.png':key+'-'+q+'.'+fmt
+ const viewer=$('get-output').nextElementSibling
+ viewer.search=new URLSearchParams({sample:key,quality:q})
+ const img=$('sample-image')
+ img.src=(fmt==='jpg'?'research/jpg/':'research/png-vs-webp/samples/')+file
+ img.alt=s.name+' in '+fmt.toUpperCase()
+ $('get-output').href=img.src
+ $('get-output').textContent='Download '+fmt.toUpperCase()
+ $('caption').textContent=fmt.toUpperCase()+' · '+s.width+' × '+s.height
+ const delta=f=>Math.abs(100*(1-bytes[f]/s.png)).toFixed(1)+'% '+(bytes[f]>s.png?'larger':'smaller')
+ $('summary').textContent='Compared with PNG, JPG is '+delta('jpg')+' and WebP is '+delta('webp')+'.'
+}
+rows.forEach(r=>r.onclick=()=>{fmt=r.dataset.f;refresh()})
+$('graphic').onchange=$('preset').onchange=refresh
+refresh()
+const tabs=document.querySelectorAll('.compare .tabs button')
+tabs.forEach(b=>b.onclick=()=>{
+ for(const t of tabs)t.setAttribute('aria-pressed',String(b===t))
+ for(const card of document.querySelectorAll('.compare .story[data-kind]'))card.hidden=!!b.dataset.kind&&b.dataset.kind!==card.dataset.kind
+})
+})()

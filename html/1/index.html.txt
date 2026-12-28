@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Miscift File Converter","url":"https://convert.miscift.com/","description":"Use Miscift File Converter to convert PDFs, images, audio and video online. Compress files or convert units in your browser without signing up.","@id":"https://convert.miscift.com/#website","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}</script>
 <link rel="alternate" type="text/plain" href="llms.txt" title="Miscift site reference">
-</head>
+<meta name="robots" content="max-image-preview:large,max-video-preview:-1"></head>
 <body class="home">
     <div class="hero">
         <h1>Miscift File Converter</h1>
@@ -135,7 +135,7 @@
                 </details>
             </div>
         </div>
-    </main>
+    <section style="width:100%;max-width:960px;margin:32px auto 0;text-align:start"><h2>Learn to use Miscift File Converter</h2><p style="margin-top:10px"><a href="media-library">Video guides and screenshots</a> · <a href="comparisons">Compare image formats and tools</a> · <a href="compare-file-converters">Compare file converters</a></p></section></main>
 
     <footer style="text-align: center; padding: 24px;">
         <p style="margin-bottom: 8px;">

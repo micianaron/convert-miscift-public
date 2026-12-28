@@ -1,0 +1,70 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>PNG vs WebP for UI graphics | Miscift File Converter</title>
+<meta name=description content="Compare five original PNG graphics with 15 WebP outputs. Inspect text, transparency and file size at three quality settings.">
+<link rel=canonical href="https://convert.miscift.com/research/png-vs-webp/">
+<link rel=icon href="../../assets/miscift-icon.png">
+<link rel="stylesheet" href="../../css/style.css?v=10"><link rel="stylesheet" href="../../vendor/css/tools.css"><style>@scope (.studyPage){
+*{box-sizing:border-box}:scope{margin:0 auto;padding:25px 5vw 65px;max-width:1120px;color:var(--color-text);background:var(--color-surface);font:17px/1.58 system-ui}.labTrail,.labSettings,.labFoot{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.labTrail{border-bottom:1px solid #e0dcd5;padding-bottom:18px}nav b{font-size:20px;letter-spacing:-.8px}a{color:var(--color-primary);text-underline-offset:4px}h1,h2{line-height:1.1;letter-spacing:-.045em}h1{font-size:clamp(38px,6vw,70px);margin:.25em 0}h2{font-size:31px;margin:44px 0 12px}p{max-width:75ch}small{color:var(--color-primary);font-weight:650;letter-spacing:.04em}article{margin:45px 0 25px}select,button{padding:10px;color:inherit;background:var(--color-surface);border:1px solid #bcb6ad;border-radius:8px;font:inherit;max-width:100%}.labSettings{justify-content:start}section{display:grid;grid-template-columns:1fr 1fr;gap:10px}figure{margin:16px 0;min-width:0}figcaption{padding:8px 0;font-weight:650}canvas{width:100%;height:auto;display:block;background:repeating-conic-gradient(#eee 0 25%,white 0 50%) 0/24px 24px;border:1px solid #ddd;cursor:crosshair}canvas.dark{background:#212529}aside{background:var(--color-primary-soft);padding:12px 18px;border-left:4px solid #e68126}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:10px;text-align:right;border-bottom:1px solid #e0dcd5}th:first-child{text-align:left}:scope table+div{overflow:auto}pre{font-size:14px;overflow:auto;background:var(--color-surface-alt);padding:14px}.labFoot{margin-top:42px;border-top:1px solid #ddd;padding-top:20px} @media(max-width:600px){section{grid-template-columns:1fr}figure{margin:4px 0}td,th{padding:6px;font-size:14px}}
+ :scope{display:block;text-align:start;width:100%} :scope h1,:scope h2,:scope p{text-align:start;color:inherit} :scope p{margin:15px 0} :scope div:has(>table){overflow:auto} :scope .labSettings{overflow:visible} }</style><meta property="og:image" content="https://convert.miscift.com/media/dark-edges.png"><meta property="og:site_name" content="Miscift File Converter"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How much smaller is WebP for interface graphics?", "url": "https://convert.miscift.com/research/png-vs-webp/", "image": "https://convert.miscift.com/media/dark-edges.png", "author": {"@type": "Organization", "name": "Miscift File Converter", "url": "https://convert.miscift.com/"}, "datePublished": "2026-12-23"}</script></head><body><main class="studyPage">
+<div class="labTrail"><a href="../../comparisons">← Comparisons &amp; guides</a> · <a href="../../pages/image/png-to-webp">Convert a PNG ↗</a></div>
+<article><small>IMAGE LAB &nbsp; / &nbsp; 23 DEC 2026</small><h1>How much smaller is WebP for interface graphics?</h1>
+<p>We encoded a banner, two icons and two screenshots at three quality settings. Our 1,500 × 500 banner went from 165,066 bytes to 52,148 at the highest setting, a 68.4% reduction. The two 192 × 192 icons tell a more interesting story.</p>
+<aside>At the same 0.94 setting, WebP saved 21.7% on the converter icon and 69.9% on the peach. The smaller of those gains was just 1,072 bytes. For a logo with precise brand colors, zoom in before trading away the original PNG.</aside></article>
+<h2>Compare the edges</h2><p>Choose a graphic, then click or tap either full image to inspect the same area in both files. The zoom menu also works with the keyboard.</p>
+<div class="labSettings"><label>Graphic <select id="asset"><option value="banner">Banner · 1500 × 500</option><option value="directory">Directory · 1366 × 900</option><option value="icon">Icon · 192 × 192</option><option value="peach">Peach · 192 × 192</option><option value="tool">Tool · 1280 × 840</option></select></label><label>Quality <select id="quality"><option value="94">0.94</option><option value="68">0.68</option><option value="36">0.36</option></select></label><label>Zoom <select id="zoom"><option value="0">Fit</option><option value="2">2×</option><option value="4">4×</option></select></label><label><input type=checkbox id="dark"> Dark background</label></div>
+<section><figure><figcaption>Original PNG</figcaption><canvas aria-label="Original PNG preview"></canvas><a download id="original" href="samples/banner.png">Download PNG</a></figure><figure><figcaption>Lossy WebP</figcaption><canvas aria-label="Converted WebP preview"></canvas><a download id="output" href="samples/banner-94.webp">Download WebP</a></figure></section>
+<p role=status id="note"></p>
+<h2>All 15 results in bytes</h2><p>Select a WebP size to download the corresponding file. The column labels are encoder settings, not scores for visual quality.</p>
+<div><table><thead><tr><th>Graphic</th><th>PNG</th><th>0.94</th><th>0.68</th><th>0.36</th></tr></thead><tbody><tr><th scope="row">Banner</th><td>165,066</td><td><a href="samples/banner-94.webp" download>52,148</a></td><td><a href="samples/banner-68.webp" download>25,550</a></td><td><a href="samples/banner-36.webp" download>18,516</a></td></tr><tr><th scope="row">Directory</th><td>188,758</td><td><a href="samples/directory-94.webp" download>60,246</a></td><td><a href="samples/directory-68.webp" download>30,532</a></td><td><a href="samples/directory-36.webp" download>23,972</a></td></tr><tr><th scope="row">Icon</th><td>4,950</td><td><a href="samples/icon-94.webp" download>3,878</a></td><td><a href="samples/icon-68.webp" download>2,974</a></td><td><a href="samples/icon-36.webp" download>2,780</a></td></tr><tr><th scope="row">Peach</th><td>12,328</td><td><a href="samples/peach-94.webp" download>3,710</a></td><td><a href="samples/peach-68.webp" download>3,128</a></td><td><a href="samples/peach-36.webp" download>2,944</a></td></tr><tr><th scope="row">Tool</th><td>167,620</td><td><a href="samples/tool-94.webp" download>46,538</a></td><td><a href="samples/tool-68.webp" download>17,128</a></td><td><a href="samples/tool-36.webp" download>11,796</a></td></tr></tbody></table></div>
+<p><a href="measurements.csv" download>Download measurements and pixel counts</a></p>
+<p><a href="../../video-check-screenshots">▶ Watch how to check screenshot quality · 21 seconds</a></p><h2>What to check before switching</h2>
+<p>Try the tool screenshot at 0.36. Look closely at colored letters against white. Then switch to the converter icon and toggle the dark background. Opacity matched pixel for pixel in all 15 tests, even though colors changed.</p>
+<p>All 15 encodings were smaller than their PNG sources. Each changed at least one visible RGB value when composited on white. Keep PNG when an exact pixel match matters. For a web preview, compare the output at its intended display size.</p>
+<figure><img style="width:100%;height:auto" loading="lazy" width="1000" height="364" src="../../media/dark-edges.png" alt="The converter icon on dark backgrounds in the original PNG and WebP"><figcaption>Both transparent icons on a dark background at the same scale.</figcaption></figure><h2>Serving the banner on a web page</h2><p>At 0.94 a browser choosing WebP requests 112,918 fewer image payload bytes for this banner. This calculation excludes headers, caching and network latency. Here is a responsive example with a PNG fallback.</p>
+<pre>&lt;picture&gt;
+  &lt;source type="image/webp" srcset="samples/banner-94.webp"&gt;
+  &lt;img src="samples/banner.png" width="1500" height="500"
+       style="width:100%;height:auto" alt="Miscift banner"&gt;
+&lt;/picture&gt;</pre>
+<h2>How we measured</h2><p>Miscift ran its own browser conversion engine in Chromium 150.0.7871.181. We decoded each PNG, drew it on a canvas at its native dimensions and exported WebP with quality 0.94, 0.68 and 0.36. We counted file bytes and checked every output’s format and dimensions. Reduction equals 100 × (1 − WebP bytes ÷ PNG bytes).</p>
+<p>We decoded both files with Pillow and counted pixels where any RGB channel changed on white, and separately counted changes in opacity. A numerical difference may be invisible. This small set of Miscift graphics excludes photographs, animation and lossless WebP. Other browsers and source files may give different results.</p>
+<div class="labFoot"><b>Miscift File Converter</b><a href="../../tools">Explore tools ↗</a></div>
+<script>
+const el=id=>document.getElementById(id),panels=[...document.querySelectorAll('canvas')],images=[new Image(),new Image()]
+let x=.5,y=.5,seq=0
+function draw(){
+ const z=+el('zoom').value
+ panels.forEach((c,i)=>{
+  const a=images[i],w=a.naturalWidth,h=a.naturalHeight
+  if(!w)return
+  c.width=Math.max(1,c.clientWidth);c.height=Math.round(c.width*0.525);c.classList.toggle('dark',el('dark').checked)
+  const ctx=c.getContext('2d'),s=z||Math.min(c.width/w,c.height/h)
+  ctx.imageSmoothingEnabled=!z
+  const left=Math.round(c.width/2-w*s*x),top=Math.round(c.height/2-h*s*y)
+  ctx.drawImage(a,left,top,w*s,h*s)
+  c.onclick=e=>{
+   if(z){el('zoom').value='0';x=y=.5}
+   else{x=Math.max(0,Math.min(1,(e.offsetX*c.width/c.clientWidth-left)/(w*s)));y=Math.max(0,Math.min(1,(e.offsetY*c.height/c.clientHeight-top)/(h*s)));el('zoom').value='4'}
+   draw()
+  }
+ })
+}
+async function refresh(){
+ let n=++seq,base='samples/'+el('asset').value,urls=[base+'.png',base+'-'+el('quality').value+'.webp']
+ el('original').href=urls[0];el('output').href=urls[1]
+ images.forEach((a,i)=>a.src=urls[i])
+ const row=document.querySelectorAll('tbody tr')[el('asset').selectedIndex].cells
+ el('note').textContent=row[1].textContent+' → '+row[2+el('quality').selectedIndex].textContent+' bytes'
+ try{await Promise.all(images.map(a=>a.decode()));if(seq===n)draw()}catch{if(n===seq)el('note').textContent='Preview unavailable. Open the files using the download links.'}
+}
+el('asset').onchange=()=>{x=y=.5;el('zoom').value='0';refresh()}
+el('quality').onchange=refresh
+el('zoom').onchange=()=>{x=y=.5;draw()}
+el('dark').onchange=draw
+window.addEventListener('resize',draw)
+const args=new URLSearchParams(location.search)
+for(const [name,id] of [['sample','asset'],['quality','quality']]){
+ if([...el(id).options].some(o=>o.value===args.get(name)))el(id).value=args.get(name)
+}
+refresh()
+</script></main><script src="../../js/catalog.js"></script><script src="../../js/navigation.js?v=15"></script></body></html>

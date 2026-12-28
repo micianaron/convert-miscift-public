@@ -376,3 +376,8 @@ The tools are free to use. Donations are optional and do not unlock downloads. T
 - [Русский](https://convert.miscift.com/tools-ru)
 - [Kiswahili](https://convert.miscift.com/tools-sw)
 - [Türkçe](https://convert.miscift.com/tools-tr)
+
+## Guides and media
+
+- [Video guides and screenshots](https://convert.miscift.com/media-library)
+- [Image benchmarks and tool comparisons](https://convert.miscift.com/comparisons)
