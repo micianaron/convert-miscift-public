@@ -31,7 +31,7 @@ const downloads = (() => {
         <div class="result-list"></div>
         <div class="result-actions">
           <button class="back-to-files" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> <span></span></button>
-          <a class="review-action" href="https://www.trustpilot.com/evaluate/miscift.com" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-star" aria-hidden="true"></i> Review on Trustpilot</a>
+          <a class="review-action" href="https://www.trustpilot.com/evaluate/convert.miscift.com" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-star" aria-hidden="true"></i> Review on Trustpilot</a>
         </div>
         <p class="result-privacy"><i class="fa-solid fa-lock"></i> Files stay on this device. Save your downloads before refreshing or closing this tab.</p>
       </div>
