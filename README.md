@@ -1,7 +1,7 @@
 # Miscift File Converter
 
 [Open the file converter](https://convert.miscift.com/) · [Browse all tools](https://convert.miscift.com/tools) · [Countries and languages](https://convert.miscift.com/info#countries-languages)
-[Official releases](https://github.com/micianaron/miscift-releases/releases) · [Image benchmarks](https://convert.miscift.com/research/png-vs-webp/)
+[Official releases](https://github.com/micianaron/convert-miscift-public/releases) · [Image benchmarks](https://convert.miscift.com/research/png-vs-webp/)
 
 
 [Miscift](https://miscift.com/) File Converter converts and compresses files in your browser. You can also convert units without selecting a file. Device files are processed locally. Choosing a URL asks your browser to fetch that resource from its source.
