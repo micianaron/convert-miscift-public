@@ -1,0 +1,11 @@
+{
+  "name": "Miscift File Converter",
+  "status": "live",
+  "website": "https://convert.miscift.com/",
+  "repository": "https://github.com/micianaron/convert-miscift-public",
+  "release": "converter-2026-12-28",
+  "benchmarks": "https://convert.miscift.com/comparisons",
+  "releases": "https://github.com/micianaron/convert-miscift-public/releases",
+  "sourceType": "text mirror",
+  "measurements": "benchmarks/image-formats.csv"
+}
