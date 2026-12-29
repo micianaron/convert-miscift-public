@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Review Guidelines | Miscift File Converter","url":"https://convert.miscift.com/review-guidelines","description":"Read how to share a review of a Miscift conversion and describe your experience.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Review Guidelines | Miscift File Converter","url":"https://convert.miscift.com/review-guidelines","description":"Read how to share a review of a Miscift conversion and describe your experience.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://convert.miscift.com/#organization","name":"Miscift","url":"https://convert.miscift.com/","logo":"https://convert.miscift.com/assets/miscift-icon.png"}}}</script>
 </head>
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center;">

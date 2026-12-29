@@ -12,17 +12,17 @@
     <link rel="stylesheet" href="css/style.css?v=10">
 
     <link rel="apple-touch-icon" href="assets/miscift-icon.png">
-<title>Miscift File Converter | Free Online Conversion Tools</title>
+<title>Miscift File Converter | Convert &amp; Compress Files Online</title>
 <meta property="og:site_name" content="Miscift File Converter">
-<meta name="description" content="Use Miscift File Converter to convert PDFs, images, audio and video online. Compress files or convert units in your browser without signing up.">
+<meta name="description" content="Convert images, documents, audio and video with Miscift File Converter. Make a PDF, compress a photo or change file formats in your browser.">
 <link rel="canonical" href="https://convert.miscift.com/">
-<meta property="og:title" content="Miscift File Converter | Free Online Conversion Tools">
-<meta property="og:description" content="Use Miscift File Converter to convert PDFs, images, audio and video online. Compress files or convert units in your browser without signing up.">
+<meta property="og:title" content="Miscift File Converter | Convert &amp; Compress Files Online">
+<meta property="og:description" content="Convert images, documents, audio and video with Miscift File Converter. Make a PDF, compress a photo or change file formats in your browser.">
 <meta property="og:url" content="https://convert.miscift.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Miscift File Converter","url":"https://convert.miscift.com/","description":"Use Miscift File Converter to convert PDFs, images, audio and video online. Compress files or convert units in your browser without signing up.","@id":"https://convert.miscift.com/#website","publisher":{"@type":"Organization","@id":"https://miscift.com/#organization","name":"Miscift","url":"https://miscift.com/","logo":"https://miscift.com/assets/peach.png"}}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Miscift File Converter","url":"https://convert.miscift.com/","description":"Convert images, documents, audio and video with Miscift File Converter. Make a PDF, compress a photo or change file formats in your browser.","@id":"https://convert.miscift.com/#website","publisher":{"@type":"Organization","@id":"https://convert.miscift.com/#organization","name":"Miscift","url":"https://convert.miscift.com/","logo":"https://convert.miscift.com/assets/miscift-icon.png"}}</script>
 <link rel="alternate" type="text/plain" href="llms.txt" title="Miscift site reference">
 <meta name="robots" content="max-image-preview:large,max-video-preview:-1"></head>
 <body class="home">
@@ -109,7 +109,7 @@
             <h2 style="text-align: center; margin-bottom: 32px; font-size: 32px;">Frequently Asked Questions</h2>
             
             <div style="background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 12px; padding: 32px; box-shadow: var(--shadow-sm);">
-                <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
+                <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Should I compress a PNG or convert it to WebP?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">If the destination requires PNG, <a href="pages/image-compress/compress-png">compress the PNG</a>. For a website that accepts both formats, make a <a href="pages/image/png-to-webp">WebP copy</a> and compare small text and transparent edges at full size.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">How do I turn a Word résumé into a PDF?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Open <a href="pages/document/docx-to-pdf">DOCX to PDF</a>, select the document and download the result. Check the final line on each page and test links before sending the PDF. Keep the Word original for edits.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Will turning an MP3 into WAV improve the sound?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;"><a href="pages/audio/mp3-to-wav">MP3 to WAV</a> prepares a file for an editor that expects WAV. The larger copy cannot restore details lost during MP3 compression. Start from the original recording when possible.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
                     <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">What file formats do you support?</summary>
                     <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">We support formats including image (JPG, PNG, WebP), video (MP4, AVI, MKV), audio (MP3, WAV), and document (PDF, DOCX) formats.</p>
                 </details>
