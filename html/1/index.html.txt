@@ -28,7 +28,7 @@
 <body class="home">
     <div class="hero">
         <h1>Miscift File Converter</h1>
-        <p>Convert files right in your browser — 100% free, no registration required.</p>
+        <p>Choose a file and the format you need. Conversion runs in your browser, free of charge, without an account.</p>
         
                 <section class="universal" aria-label="File converter">
             <div class="universal-drop">
@@ -76,18 +76,18 @@
         <div class="features-grid">
             <div class="feature-card">
                 <i class="fa-solid fa-lock"></i>
-                <h3>Free & Secure</h3>
-                <p>We guarantee file security and privacy. All processing happens directly in your browser. Your files are never uploaded to any server.</p>
+                <h3>Where the file goes</h3>
+                <p>Choose a file from your device and the browser reads it here. If you use From URL, your browser also asks the website behind that link for the file.</p>
             </div>
             <div class="feature-card">
                 <i class="fa-solid fa-bolt"></i>
-                <h3>High Quality Conversions</h3>
-                <p>We use trusted open-source libraries like FFmpeg and PDF.js to ensure our conversions are of the highest quality. In most cases, you can fine-tune conversion parameters using "Advanced Settings".</p>
+                <h3>What the settings change</h3>
+                <p>A smaller photo can lose fine lines. A lower audio bitrate can dull a quiet passage. Where a tool offers Advanced settings, try a short sample first and compare it with the original before converting the rest.</p>
             </div>
             <div class="feature-card">
                 <i class="fa-solid fa-globe"></i>
-                <h3>200+ Tools</h3>
-                <p>We support over 200 tools for images, video, documents, audio, archives and units. No software to install and it works on any device.</p>
+                <h3>226 tools to choose from</h3>
+                <p>Start with an image, recording, video, document or archive. For measurements, open Units and enter a number. Larger files need more browser memory.</p>
             </div>
         </div>
 
@@ -109,29 +109,29 @@
             <h2 style="text-align: center; margin-bottom: 32px; font-size: 32px;">Frequently Asked Questions</h2>
             
             <div style="background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 12px; padding: 32px; box-shadow: var(--shadow-sm);">
-                <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Should I compress a PNG or convert it to WebP?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">If the destination requires PNG, <a href="pages/image-compress/compress-png">compress the PNG</a>. For a website that accepts both formats, make a <a href="pages/image/png-to-webp">WebP copy</a> and compare small text and transparent edges at full size.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">How do I turn a Word résumé into a PDF?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Open <a href="pages/document/docx-to-pdf">DOCX to PDF</a>, select the document and download the result. Check the final line on each page and test links before sending the PDF. Keep the Word original for edits.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Will turning an MP3 into WAV improve the sound?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;"><a href="pages/audio/mp3-to-wav">MP3 to WAV</a> prepares a file for an editor that expects WAV. The larger copy cannot restore details lost during MP3 compression. Start from the original recording when possible.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">What file formats do you support?</summary>
-                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">We support formats including image (JPG, PNG, WebP), video (MP4, AVI, MKV), audio (MP3, WAV), and document (PDF, DOCX) formats.</p>
+                <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Should I compress a PNG or convert it to WebP?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">If the destination requires PNG, <a href="pages/image-compress/compress-png">compress the PNG</a>. For a website that accepts both formats, make a <a href="pages/image/png-to-webp">WebP copy</a> and compare small text and transparent edges at full size.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">How do I turn a Word résumé into a PDF?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Open <a href="pages/document/docx-to-pdf">DOCX to PDF</a>to make a text copy. The converter rebuilds the text on new pages. It leaves out the original layout, pictures and styling. For a résumé with columns, check the reading order before sending it.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;"><summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Will turning an MP3 into WAV improve the sound?</summary><p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;"><a href="pages/audio/mp3-to-wav">MP3 to WAV</a> prepares a file for an editor that expects WAV. The larger copy cannot restore details lost during MP3 compression. Start from the original recording when possible.</p></details><details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
+                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Which file types can I start with?</summary>
+                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Try a JPG or PNG photo, an MP4, AVI or MKV video, an MP3 or WAV recording, or a PDF or DOCX document. The menu beside each file lists the available destinations for that file type.</p>
                 </details>
 
                 <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Is this file converter truly free?</summary>
-                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Yes, our online file converter is 100% free to use. There are no subscriptions, paywalls, or hidden fees. We believe in providing open access to premium conversion tools.</p>
+                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Do I need an account to download the result?</summary>
+                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">No. You can choose a file, run the conversion and download the result without creating an account or buying a subscription. The support link on the results page is optional.</p>
                 </details>
 
                 <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Is it secure to convert files here?</summary>
-                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Absolutely. Our platform processes your files securely using client-side technology. Your files stay on your device and are never transmitted to our servers.</p>
+                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">What happens to a file I choose from my device?</summary>
+                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Your browser reads the file and builds the result on this device. It may fetch software needed for the format. Save the result before you close the tab. Keep the original until you have checked the copy.</p>
                 </details>
 
                 <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Do you upload my files to your servers?</summary>
-                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">No. Files are processed in your browser. Your files never leave your device.</p>
+                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">What changes when I import a link?</summary>
+                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Your browser requests the file from the website in the link. That site receives the request and can refuse it. If the link opens a sign-in page, download the file yourself and choose the saved copy here.</p>
                 </details>
 
                 <details style="margin-bottom: 0;">
-                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">Do I need to install any software?</summary>
-                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">No installation is required. Our entire suite of tools is accessible directly through your web browser, saving you time and device storage space.</p>
+                    <summary style="font-weight: 600; font-size: 18px; cursor: pointer; color: var(--color-text);">What does my browser need to run a conversion?</summary>
+                    <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Open the tool in a current browser with JavaScript enabled. Some formats load extra code on first use. A short recording may finish on a phone that runs out of memory with a longer clip, even when both fit the file size limit.</p>
                 </details>
             </div>
         </div>

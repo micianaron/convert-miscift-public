@@ -30,7 +30,7 @@
     </div>
 
     <main style="max-width: 900px; margin: 0 auto; padding: 40px 20px;">
-        <div class="content-section" style="background: var(--color-surface); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm);"><p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">Miscift provides 100% free and ad-free tools. Donations are strictly voluntary contributions to help maintain server costs and support development. Donating does not unlock premium features, as we have no premium features—everything is free for everyone. All donations are non-refundable. Thank you for supporting an open internet.</p></div>
+        <div class="content-section" style="background: var(--color-surface); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm);"><p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">You can use the tools and save your files without paying. Donations are voluntary contributions toward hosting and development. A donation does not unlock extra features, change the file limits or give priority access. All donations are non-refundable. Thank you for helping maintain the tools and the pages that explain them.</p></div>
     </main>
 
     <footer></footer>

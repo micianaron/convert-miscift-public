@@ -26,11 +26,11 @@
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center;">
         <h1 style="font-size: 48px; font-weight: 800; margin-bottom: 16px;">Review Guidelines</h1>
-        <p style="color: var(--color-text-muted); font-size: 20px;">How we handle user feedback and reviews.</p>
+        <p style="color: var(--color-text-muted); font-size: 20px;">What makes a review useful to another person</p>
     </div>
 
     <main style="max-width: 900px; margin: 0 auto; padding: 40px 20px;">
-        <div class="content-section" style="background: var(--color-surface); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm);"><p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">We do not force, incentivize, or mandate users to leave reviews. Any review left is entirely voluntary and is not required to access our 100% free conversion tools. We believe in providing value first and foremost, and letting our users choose if they want to support or review us without any hidden requirements.</p></div>
+        <div class="content-section" style="background: var(--color-surface); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm);"><p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: 24px; font-size: 16px;">A review is optional. You can use the tools and save a result without writing one. If you share your experience, name the tool, the file format and the step that went well or went wrong. Leave out confidential text and private links. We welcome critical feedback and offer no reward for a particular rating or for posting a review.</p></div>
     </main>
 
     <footer></footer>

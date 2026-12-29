@@ -36,7 +36,7 @@ if (location.protocol !== 'file:' && !location.pathname.endsWith('/404.html')) {
         <h1 style="font-size: 80px; font-weight: 800; margin-bottom: 16px; color: var(--color-primary);">404</h1>
         <h2 style="font-size: 32px; font-weight: 700; margin-bottom: 24px;">Page Not Found</h2>
         <p style="color: var(--color-text-muted); font-size: 18px; max-width: 500px; margin: 0 auto 40px auto; line-height: 1.6;">
-            Looks like you're lost in the cloud... but don't worry, your files are safe locally. The tool or page you're looking for doesn't exist or was moved.
+            This address does not match a tool in the current directory. Return to the homepage and search for the format you have or the one you want to make.
         </p>
         <a href="/" class="btn btn-primary" style="padding: 14px 32px; font-size: 18px; border-radius: 8px; font-weight: 700; text-decoration: none;"><i class="fa-solid fa-home" style="margin-right: 8px;"></i> Return Home</a>
     </div>

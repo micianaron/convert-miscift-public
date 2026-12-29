@@ -26,7 +26,7 @@
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center;">
         <h1 style="font-size: 48px; font-weight: 800; margin-bottom: 16px;">Help & Support</h1>
-        <p style="color: var(--color-text-muted); font-size: 20px;">Find answers to common questions or get in touch</p>
+        <p style="color: var(--color-text-muted); font-size: 20px;">Find out why a file was declined, which setting to check or what to include when you write to us.</p>
     </div>
 
     <main style="max-width: 900px; margin: 0 auto; padding: 40px 20px;">
@@ -34,49 +34,49 @@
             <h2 style="margin-bottom: 24px; font-size: 28px;">Frequently Asked Questions</h2>
             
             <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">How do I convert a file?</summary>
-                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Choose a tool, adjust optional settings, then select or drop your files. Select Download to save each result.</p>
+                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Where do I choose the output format?</summary>
+                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">On the main page, add a file and open the list beside its name. On a page for a specific pair of formats, the destination is already set. Choose any settings before adding the file, then save the result with Download.</p>
             </details>
 
             <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">What file formats are supported?</summary>
-                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">We support over 200 formats across various categories: Images (PNG, JPG, WebP, SVG), Videos (MP4, WebM, AVI), Audio (MP3, WAV, FLAC), Documents (PDF, DOCX), and Archives (ZIP, 7Z). Check our specific tool pages for detailed lists.</p>
+                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Why is a format missing from the list?</summary>
+                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Each tool handles a particular operation. For example, converting a PNG to WebP and compressing a PNG are separate choices. Search for the source format to see which outputs are available. Renaming a file does not change how it was encoded.</p>
             </details>
 
             <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Is there a file size limit?</summary>
-                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Since all processing is done locally in your browser, the file size limit depends entirely on your device's available RAM and processing power. However, for the most stable experience, we recommend keeping files under 1GB.</p>
+                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">My file is under 1 GB. Why will it not open?</summary>
+                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">The file picker checks the size on disk. The browser also needs room for the decoded contents and the new copy. A compressed photo can occupy many times its saved size when opened. Try one file at a time, starting with a smaller sample.</p>
             </details>
 
             <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Which browsers are compatible?</summary>
-                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Miscift works best on modern browsers that support WebAssembly (Wasm). We highly recommend the latest versions of Google Chrome, Mozilla Firefox, Apple Safari, or Microsoft Edge.</p>
+                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">How can I check whether my browser is compatible?</summary>
+                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Open the tool in an up-to-date browser with JavaScript enabled. Try a small file of the same type first. Some tools need WebAssembly or a background worker, and a browser extension or network rule can prevent those components from loading.</p>
             </details>
 
             <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Why did my conversion fail?</summary>
-                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Conversions usually fail due to corrupted input files, unsupported codecs, or insufficient memory on your device. Try refreshing the page, closing other heavy tabs, or converting a smaller file to troubleshoot the issue.</p>
+                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">What should I check after a failed conversion?</summary>
+                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Read the message beside the file. Open the original in another program to rule out an incomplete download, then try a short sample with the default settings. If only one file fails, include its format and size in your report.</p>
             </details>
 
             <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Are my files uploaded to your servers?</summary>
-                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">No. Miscift operates entirely within your browser environment using WebAssembly. Your files never leave your device, ensuring complete privacy and security.</p>
+                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">What information does a link import send?</summary>
+                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">A file selected on your device is processed by the browser. A direct HTTPS link makes the browser contact the source website first. That website can see the request. A sharing page that requires a login may return a web page instead of the file.</p>
             </details>
 
             <details style="margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 16px;">
-                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Is this service really free?</summary>
-                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Yes, Miscift is 100% free to use. We do not have premium tiers, subscriptions, or paywalls blocking advanced features. We rely on community support to keep the platform running.</p>
+                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Is a donation required to use Download?</summary>
+                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">No. Download and support are separate actions on the results page. Save the file you want first. A contribution is optional and does not change the formats or settings available to you.</p>
             </details>
 
             <details style="margin-bottom: 16px; padding-bottom: 16px;">
-                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Can I use Miscift on my mobile phone?</summary>
-                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Yes! The site is fully responsive. However, due to the heavy processing required for large file conversions, complex tasks (like rendering video) are better suited for desktop environments with more processing power.</p>
+                <summary style="font-weight: 600; font-size: 18px; cursor: pointer;">Can I finish a conversion on my phone?</summary>
+                <p style="color: var(--color-text-muted); margin-top: 12px; line-height: 1.6;">Yes, if the browser supports the format and has enough memory. Keep the tab in the foreground while the job runs. After downloading, find the copy in your device’s file manager and open it before closing the page.</p>
             </details>
         </div>
 
         <div class="content-section" style="background: var(--color-surface); padding: 40px; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm); text-align: center;">
             <h2 style="margin-bottom: 16px; font-size: 28px;">Contact Us</h2>
-            <p style="color: var(--color-text-muted); line-height: 1.6; margin-bottom: 24px;">Still can't find what you're looking for? Reach out to our support team directly.</p>
+            <p style="color: var(--color-text-muted); line-height: 1.6; margin-bottom: 24px;">If the same step keeps failing, send the tool address, your browser version and the exact error message. Leave the original file and private links out of the first message.</p>
             <a href="mailto:micianaron@gmail.com" style="display: inline-block; background: var(--color-primary); color: white; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-weight: 600;">Email Support (micianaron@gmail.com)</a>
         </div>
     </main>

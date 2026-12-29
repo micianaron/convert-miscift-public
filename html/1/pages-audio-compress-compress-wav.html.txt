@@ -28,7 +28,7 @@
     <nav class="breadcrumb-nav" aria-label="Breadcrumb"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><a href="/AudioCompressHub">Audio compression</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span class="breadcrumb-current" aria-current="page">Compress WAV</span></nav>
         <div class="hero" style="padding: 40px 20px; text-align: center;">
         <h1 style="font-size: 40px; font-weight: 800; margin-bottom: 8px;">Compress WAV</h1>
-        <p style="color: var(--color-text-muted); margin-bottom: 32px;">Compress WAV files online & free</p>
+        <p style="color: var(--color-text-muted); margin-bottom: 32px;">Make another WAV recording at a different size. Listen for changes in quiet passages before keeping the copy.</p>
         
         <div class="drag-drop-bar" data-engine="media" data-source="wav" data-target="wav" data-compress="yes" style="padding: 60px 40px; border: 2px dashed var(--color-primary); background: var(--color-surface); border-radius: 12px; max-width: 800px; margin: 0 auto; box-shadow: var(--shadow-sm); transition: all 0.2s;">
             <div class="drag-drop-content">
@@ -40,7 +40,7 @@
                     
                 </div>
 
-                <p class="sub-text" style="margin-top: 16px; font-size: 13px;">Max file size 1GB, subject to browser memory. No registration required.<br>The first use loads the local media engine. Large files depend on available memory.</p>
+                <p class="sub-text" style="margin-top: 16px; font-size: 13px;">Up to 1 GB per file. The browser also needs room for the result. No account is required.<br>The first use loads the local media engine. Large files depend on available memory.</p>
                 
             </div>
         </div>
@@ -80,19 +80,19 @@
 
         <div class="content-section" style="margin-bottom: 50px;">
 <h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: Compress WAV</h2>
-<p style="line-height: 1.8;">Choose any available advanced settings first, then select or drop your WAV files. Use Download for each result. The result uses 16-bit PCM. Uncompressed WAV can be larger than the input. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed.</p>
+<p style="line-height: 1.8;">Before you drop the WAV file into the box, check any settings offered here. Use Download to save each WAV copy separately. The result uses 16-bit PCM. Uncompressed WAV can be larger than the input. Choose the sample rate before selecting your audio. Compare both byte counts before replacing your original. A smaller file is not guaranteed.</p>
 <p style="line-height: 1.8;">The first use loads the local media engine. Large files depend on available memory.</p></div>
 <section class="format-note"><h2>About the formats</h2><p><a href="/wav-converter">WAV</a> · WAV output uses 16-bit PCM. It is useful for editing recordings, but the uncompressed samples can occupy more space than the original audio.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert WAV to other formats</summary><ul><li><a href="/pages/audio/wav-to-aac">WAV to AAC</a></li><li><a href="/pages/audio/wav-to-flac">WAV to FLAC</a></li><li><a href="/pages/audio/wav-to-m4a">WAV to M4A</a></li><li><a href="/pages/audio/wav-to-ogg">WAV to OGG</a></li><li><a href="/pages/audio/wav-to-wma">WAV to WMA</a></li></ul></details><details open><summary>Convert to WAV</summary><ul><li><a href="/pages/audio/mp3-to-wav">MP3 to WAV</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/audio-compress/compress-aac">Compress AAC</a></li><li><a href="/pages/audio-compress/compress-flac">Compress FLAC</a></li><li><a href="/pages/audio-compress/compress-m4a">Compress M4A</a></li><li><a href="/pages/audio-compress/compress-mp3">Compress MP3</a></li><li><a href="/pages/audio-compress/compress-ogg">Compress OGG</a></li><li><a href="/pages/audio-compress/compress-wma">Compress WMA</a></li></ul></details></section><!-- Donate Button -->
         <div style="text-align: center; padding: 20px 0; margin-bottom: 40px;">
             <a href="https://buy.stripe.com/7sYdR8cD30iU6yLdMCcMM00" target="_blank" rel="noopener noreferrer" class="btn" style="display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; font-size: 18px; font-weight: 700; border-radius: 8px; background-color: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-decoration: none; transition: all 0.2s;">
-                <i class="fa-solid fa-heart" style="color: #f45f6d; margin-right: 10px; font-size: 20px;"></i> Support our Serverless Mission!
+                <i class="fa-solid fa-heart" style="color: #f45f6d; margin-right: 10px; font-size: 20px;"></i> Help maintain the conversion tools
             </a>
         </div>
     
         <div style="text-align: center; padding: 16px 0; margin-top: 20px; border-top: 1px solid var(--color-border);">
             <p style="font-size: 13px; color: var(--color-text-muted); margin: 0;">
-                Led by <a href="/about" style="color: var(--color-primary); text-decoration: none; font-weight: 600;">Mic Ian Aron</a> &amp; 40+ Technical Contributors &middot; 
-                <a href="/manifesto" style="color: var(--color-text-muted); text-decoration: none;">Read our Manifesto</a>
+                Led by <a href="/about" style="color: var(--color-primary); text-decoration: none; font-weight: 600;">Mic Ian Aron</a> and the Miscift team · Built from human-designed templates with AI assistance · 
+                <a href="/manifesto" style="color: var(--color-text-muted); text-decoration: none;">Read the project principles</a>
             </p>
         </div>
     </main>

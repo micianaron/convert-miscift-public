@@ -10,64 +10,64 @@
     <link rel="stylesheet" href="css/style.css?v=10">
 
     <link rel="apple-touch-icon" href="assets/miscift-icon.png">
-<title>Security &amp; Compliance Architecture | Miscift File Converter</title>
+<title>Security and file handling | Miscift File Converter</title>
 <meta property="og:site_name" content="Miscift File Converter">
-<meta name="description" content="Read the technical specifications of Miscift&#x27;s zero-knowledge, client-side WebAssembly architecture. 100% GDPR and HIPAA compliant by default.">
+<meta name="description" content="Follow a browser conversion from file selection to download. Check the media, document and archive components and their limits.">
 <link rel="canonical" href="https://convert.miscift.com/security-and-compliance">
-<meta property="og:title" content="Security &amp; Compliance Architecture | Miscift File Converter">
-<meta property="og:description" content="Read the technical specifications of Miscift&#x27;s zero-knowledge, client-side WebAssembly architecture. 100% GDPR and HIPAA compliant by default.">
+<meta property="og:title" content="Security and file handling | Miscift File Converter">
+<meta property="og:description" content="Follow a browser conversion from file selection to download. Check the media, document and archive components and their limits.">
 <meta property="og:url" content="https://convert.miscift.com/security-and-compliance">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Security & Compliance Architecture | Miscift File Converter","url":"https://convert.miscift.com/security-and-compliance","description":"Read the technical specifications of Miscift's zero-knowledge, client-side WebAssembly architecture. 100% GDPR and HIPAA compliant by default.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://convert.miscift.com/#organization","name":"Miscift","url":"https://convert.miscift.com/","logo":"https://convert.miscift.com/assets/miscift-icon.png"}}}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Security and file handling | Miscift File Converter","url":"https://convert.miscift.com/security-and-compliance","description":"Follow a browser conversion from file selection to download. Check the media, document and archive components and their limits.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://convert.miscift.com/#organization","name":"Miscift","url":"https://convert.miscift.com/","logo":"https://convert.miscift.com/assets/miscift-icon.png"}}}</script>
 </head>
 <body>
     <div class="hero" style="padding: 60px 20px; text-align: center; background: var(--color-surface); border-bottom: 1px solid var(--color-border);">
         <h1 style="font-size: 40px; font-weight: 800; margin-bottom: 16px;">Security & Compliance</h1>
-        <p style="color: var(--color-text-muted); font-size: 18px; max-width: 600px; margin: 0 auto;">Technical documentation on our zero-knowledge file processing architecture.</p>
+        <p style="color: var(--color-text-muted); font-size: 18px; max-width: 600px; margin: 0 auto;">What runs in the tab, what needs a network connection and what to check before using a restricted file.</p>
     </div>
 
     <main class="container" style="max-width: 800px; margin: 40px auto; padding: 0 20px;">
         <div class="content-section" style="padding: 40px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 12px; box-shadow: var(--shadow-sm);">
             
-            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 20px;">1. Client-Side Processing Architecture</h2>
+            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 20px;">1. Choosing a file or importing a link</h2>
             <p style="color: var(--color-text); line-height: 1.8; margin-bottom: 20px;">
-                Traditional file converters require users to upload payloads to a remote server. This creates inherent vulnerabilities, including Man-in-the-Middle (MitM) interception, server-side data breaches, and reliance on automated file-deletion chron jobs. 
+                A conversion on this site starts in one of two ways. With a device picker, the browser gives the page access to the files you select. With a URL, the browser first requests a copy from the host in the address. The host can log that request. 
             </p>
             <p style="color: var(--color-text); line-height: 1.8; margin-bottom: 30px;">
-                Miscift mitigates these attack vectors entirely by utilizing <strong>WebAssembly (Wasm)</strong>. When a user selects a file for conversion, the processing engine (such as FFmpeg for media, or PDF.js for documents) is loaded directly into the client's browser. The file is mapped into local RAM and converted on the user's local CPU. At no point is the file payload transmitted over any network.
+                The page loads the engine for the selected format. Some engines use <strong>WebAssembly (Wasm)</strong>to run compiled code on your device. The input and the result can both occupy memory during conversion. Loading the engine involves a request for software, which you can distinguish from a transfer of your document in the browser’s Network panel.
             </p>
 
-            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 20px; border-top: 1px solid var(--color-border); padding-top: 30px;">2. Regulatory Compliance (GDPR, CCPA, HIPAA)</h2>
+            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 20px; border-top: 1px solid var(--color-border); padding-top: 30px;">2. Handling files subject to privacy rules</h2>
             <p style="color: var(--color-text); line-height: 1.8; margin-bottom: 20px;">
-                Because Miscift operates on a <strong>Zero-Knowledge</strong> model, we inherently bypass the data-handling restrictions of major global privacy frameworks. 
-            </p>
-            <ul style="padding-left: 20px; color: var(--color-text); line-height: 1.8; margin-bottom: 30px;">
-                <li style="margin-bottom: 10px;"><strong>GDPR & CCPA:</strong> We do not collect, process, or store personally identifiable information (PII) or user files. There is no requirement for Data Processing Agreements (DPAs) for file conversion because we are not acting as a data processor.</li>
-                <li style="margin-bottom: 10px;"><strong>HIPAA Compliance:</strong> Medical professionals and organizations can safely use Miscift to convert documents containing Protected Health Information (PHI). Because the payload remains on the workstation behind the organization's firewall, it does not constitute a third-party data transmission.</li>
-            </ul>
-
-            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 20px; border-top: 1px solid var(--color-border); padding-top: 30px;">3. Open Source Library Integrations</h2>
-            <p style="color: var(--color-text); line-height: 1.8; margin-bottom: 20px;">
-                To guarantee the highest quality encoding without sacrificing security, Miscift relies on peer-reviewed, industry-standard open-source libraries compiled for the web.
+                A <strong>local conversion</strong> describes where a particular operation takes place. It cannot establish whether a workflow meets the requirements of an employer, a client or a regulator. Consider how you obtained the file, where you will save it and who can access the device. 
             </p>
             <ul style="padding-left: 20px; color: var(--color-text); line-height: 1.8; margin-bottom: 30px;">
-                <li style="margin-bottom: 10px;"><strong>FFmpeg (via Wasm):</strong> Handles all complex audio and video transcodings (MP4, AVI, WAV, FLAC).</li>
-                <li style="margin-bottom: 10px;"><strong>PDF.js:</strong> Handles secure client-side document rendering and extraction.</li>
-                <li style="margin-bottom: 10px;"><strong>JSZip:</strong> Provides zero-upload archive creation and extraction for sensitive batch files.</li>
+                <li style="margin-bottom: 10px;"><strong>Personal records.</strong> Review the rules that apply to the information in the document. Where GDPR or CCPA requirements are relevant, check the entire workflow with the person responsible for privacy in your organization. A browser setting cannot make that determination.</li>
+                <li style="margin-bottom: 10px;"><strong>Health information.</strong> Use a synthetic example when evaluating a tool for a clinical workflow. If the file contains patient information, follow your organization’s approved process. Miscift makes no claim that using this page establishes HIPAA compliance.</li>
             </ul>
 
-            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 20px; border-top: 1px solid var(--color-border); padding-top: 30px;">4. Browser Sandbox Security</h2>
+            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 20px; border-top: 1px solid var(--color-border); padding-top: 30px;">3. Which component reads the file?</h2>
             <p style="color: var(--color-text); line-height: 1.8; margin-bottom: 20px;">
-                All execution occurs within the standard web browser sandbox. This prevents our scripts from accessing the user's broader file system, interacting with unauthorized memory sectors, or executing malicious binaries. The only files we have access to are the ones explicitly dropped into the conversion zone by the user, and that access is revoked immediately upon page reload.
+                The tool selects a reader or encoder according to the operation. These are three examples from the converter source. A supported filename extension alone does not establish that every file using it can be decoded.
+            </p>
+            <ul style="padding-left: 20px; color: var(--color-text); line-height: 1.8; margin-bottom: 30px;">
+                <li style="margin-bottom: 10px;"><strong>FFmpeg in WebAssembly.</strong> The browser loads the media engine for audio and video jobs. For example, WAV output uses signed 16-bit PCM samples. Decoding a compressed recording does not recover detail already lost.</li>
+                <li style="margin-bottom: 10px;"><strong>PDF.js.</strong> The document reader walks the pages of a PDF and extracts available text. A scan with no text layer needs a separate recognition step. Check reading order before relying on the result.</li>
+                <li style="margin-bottom: 10px;"><strong>7-Zip in a web worker.</strong> The archive tool unpacks entries and writes a new container. Extracted data can require much more memory than the archive. The RAR writer uses store mode, so a smaller output is not assured.</li>
+            </ul>
+
+            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 20px; border-top: 1px solid var(--color-border); padding-top: 30px;">4. The device and the downloaded copy</h2>
+            <p style="color: var(--color-text); line-height: 1.8; margin-bottom: 20px;">
+                The browser controls access to selected files. Extensions, synced folders, clipboard tools and device backups have their own permissions. Inspect a result before sharing it and use a destination you control. Closing the tab ends access to that page’s download buttons. It does not erase files saved elsewhere.
             </p>
         </div>
         
         <div style="text-align: center; padding: 16px 0; margin-top: 20px; border-top: 1px solid var(--color-border);">
             <p style="font-size: 13px; color: var(--color-text-muted); margin: 0;">
-                Led by <a href="/about" style="color: var(--color-primary); text-decoration: none; font-weight: 600;">Mic Ian Aron</a> &amp; 40+ Technical Contributors &middot; 
-                <a href="/manifesto" style="color: var(--color-text-muted); text-decoration: none;">Read our Manifesto</a>
+                Led by <a href="/about" style="color: var(--color-primary); text-decoration: none; font-weight: 600;">Mic Ian Aron</a> and the Miscift team · Built from human-designed templates with AI assistance · 
+                <a href="/manifesto" style="color: var(--color-text-muted); text-decoration: none;">Read the project principles</a>
             </p>
         </div>
     </main>

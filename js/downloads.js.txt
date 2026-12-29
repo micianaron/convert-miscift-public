@@ -24,7 +24,7 @@ const downloads = (() => {
           </g>
         </svg>
         <h2>Support Miscift</h2>
-        <p>Did this save you time? Your donation helps keep these tools free and ad-free.</p>
+        <p>You can save the result without paying. If this tool helped, you can support its upkeep.</p>
         <a class="btn donate-action" href="https://buy.stripe.com/7sYdR8cD30iU6yLdMCcMM00" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-heart" aria-hidden="true"></i> Donate to Miscift</a>
       </aside>
       <div class="result-files">
@@ -33,7 +33,7 @@ const downloads = (() => {
           <button class="back-to-files" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> <span></span></button>
           <a class="review-action" href="https://www.trustpilot.com/evaluate/convert.miscift.com" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-star" aria-hidden="true"></i> Review on Trustpilot</a>
         </div>
-        <p class="result-privacy"><i class="fa-solid fa-lock"></i> Files stay on this device. Save your downloads before refreshing or closing this tab.</p>
+        <p class="result-privacy"><i class="fa-solid fa-lock"></i> Save each result before refreshing or closing this tab. Check your browser’s downloads list to find the saved copy.</p>
       </div>
     </div>`
   document.body.prepend(page)

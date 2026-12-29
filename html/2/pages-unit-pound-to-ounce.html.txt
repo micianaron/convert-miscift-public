@@ -27,7 +27,7 @@
     <nav class="breadcrumb-nav" aria-label="Breadcrumb"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><a href="/UnitConverterHub">Unit converters</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span class="breadcrumb-current" aria-current="page">Pound to ounce</span></nav>
             <div class="hero" style="padding: 40px 20px; text-align: center;">
         <h1 style="font-size: 40px; font-weight: 800; margin-bottom: 8px;">Pound to ounce calculator</h1>
-        <p style="color: var(--color-text-muted); margin-bottom: 32px;">Convert POUND online & free</p>
+        <p style="color: var(--color-text-muted); margin-bottom: 32px;">Enter a value in pounds. The field for ounces updates as you type, and the formula shows how the two scales are related.</p>
 
         <div class="unit-converter-box" style="padding: 40px; border: 2px solid var(--color-border); background: var(--color-surface); border-radius: 12px; max-width: 800px; margin: 0 auto 40px auto; box-shadow: var(--shadow-sm);">
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 20px;">
@@ -55,17 +55,17 @@
 <h2 style="font-size: 26px; margin-bottom: 24px; font-weight: 800;">Miscift File Converter guide: POUND to OUNCE</h2>
 <p style="line-height: 1.8;"> Enter a value in the pound field. The ounce result updates as you type.</p>
 <p style="line-height: 1.8;">Multiply by 16. For example, 10 pound = 160 ounce. Results show up to 12 significant digits.</p></div>
-<section class="unit-reference"><table><caption>Conversion table</caption><thead><tr><th scope="col"><span>POUND</span> (lb)</th><th scope="col"><span>OUNCE</span> (oz)</th></tr></thead><tbody><tr><th scope="row">1</th><td>16</td></tr><tr><th scope="row">2</th><td>32</td></tr><tr><th scope="row">5</th><td>80</td></tr><tr><th scope="row">10</th><td>160</td></tr><tr><th scope="row">25</th><td>400</td></tr><tr><th scope="row">100</th><td>1600</td></tr></tbody></table><p>Values are rounded to ten significant digits.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert to Ounce</summary><ul><li><a href="/pages/unit/gram-to-ounce">GRAM to OUNCE</a></li><li><a href="/pages/unit/kilogram-to-ounce">KILOGRAM to OUNCE</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/unit/gram-to-pound">GRAM to POUND</a></li><li><a href="/pages/unit/kilogram-to-pound">KILOGRAM to POUND</a></li><li><a href="/pages/unit/gram-to-kilogram">GRAM to KILOGRAM</a></li></ul></details></section><!-- Donate Button -->
+<section class="unit-reference"><table><caption>Conversion table</caption><thead><tr><th scope="col"><span>POUND</span> (lb)</th><th scope="col"><span>OUNCE</span> (oz)</th></tr></thead><tbody><tr><th scope="row">1</th><td>16</td></tr><tr><th scope="row">2</th><td>32</td></tr><tr><th scope="row">5</th><td>80</td></tr><tr><th scope="row">10</th><td>160</td></tr><tr><th scope="row">25</th><td>400</td></tr><tr><th scope="row">100</th><td>1600</td></tr></tbody></table><p>The reference table rounds to ten significant digits. The calculator above displays up to twelve.</p></section><section class="related-links" aria-label="Related tools"><details open><summary>Convert to Ounce</summary><ul><li><a href="/pages/unit/gram-to-ounce">GRAM to OUNCE</a></li><li><a href="/pages/unit/kilogram-to-ounce">KILOGRAM to OUNCE</a></li></ul></details><details open><summary>Related Tools</summary><ul><li><a href="/pages/unit/gram-to-pound">GRAM to POUND</a></li><li><a href="/pages/unit/kilogram-to-pound">KILOGRAM to POUND</a></li><li><a href="/pages/unit/gram-to-kilogram">GRAM to KILOGRAM</a></li></ul></details></section><!-- Donate Button -->
         <div style="text-align: center; padding: 20px 0; margin-bottom: 40px;">
             <a href="https://buy.stripe.com/7sYdR8cD30iU6yLdMCcMM00" target="_blank" rel="noopener noreferrer" class="btn" style="display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; font-size: 18px; font-weight: 700; border-radius: 8px; background-color: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-decoration: none; transition: all 0.2s;">
-                <i class="fa-solid fa-heart" style="color: #f45f6d; margin-right: 10px; font-size: 20px;"></i> Support our Serverless Mission!
+                <i class="fa-solid fa-heart" style="color: #f45f6d; margin-right: 10px; font-size: 20px;"></i> Help maintain the conversion tools
             </a>
         </div>
     
         <div style="text-align: center; padding: 16px 0; margin-top: 20px; border-top: 1px solid var(--color-border);">
             <p style="font-size: 13px; color: var(--color-text-muted); margin: 0;">
-                Led by <a href="/about" style="color: var(--color-primary); text-decoration: none; font-weight: 600;">Mic Ian Aron</a> &amp; 40+ Technical Contributors &middot; 
-                <a href="/manifesto" style="color: var(--color-text-muted); text-decoration: none;">Read our Manifesto</a>
+                Led by <a href="/about" style="color: var(--color-primary); text-decoration: none; font-weight: 600;">Mic Ian Aron</a> and the Miscift team · Built from human-designed templates with AI assistance · 
+                <a href="/manifesto" style="color: var(--color-text-muted); text-decoration: none;">Read the project principles</a>
             </p>
         </div>
     </main>

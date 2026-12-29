@@ -11,61 +11,61 @@
     <link rel="stylesheet" href="css/style.css?v=10">
 
     <link rel="apple-touch-icon" href="assets/miscift-icon.png">
-<title>The Serverless Manifesto | Why We Built Miscift File Converter</title>
+<title>Why we process files in the browser | Miscift File Converter</title>
 <meta property="og:site_name" content="Miscift File Converter">
-<meta name="description" content="Why we built a 100% client-side file converter. The cloud is broken, privacy is dead, and WebAssembly is the future. Read the Miscift manifesto.">
+<meta name="description" content="Why Miscift processes local files in your browser, how link imports differ and what this choice means for memory and downloads.">
 <link rel="canonical" href="https://convert.miscift.com/manifesto">
-<meta property="og:title" content="The Serverless Manifesto | Why We Built Miscift File Converter">
-<meta property="og:description" content="Why we built a 100% client-side file converter. The cloud is broken, privacy is dead, and WebAssembly is the future. Read the Miscift manifesto.">
+<meta property="og:title" content="Why we process files in the browser | Miscift File Converter">
+<meta property="og:description" content="Why Miscift processes local files in your browser, how link imports differ and what this choice means for memory and downloads.">
 <meta property="og:url" content="https://convert.miscift.com/manifesto">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://convert.miscift.com/assets/miscift-icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"The Serverless Manifesto | Why We Built Miscift File Converter","url":"https://convert.miscift.com/manifesto","description":"Why we built a 100% client-side file converter. The cloud is broken, privacy is dead, and WebAssembly is the future. Read the Miscift manifesto.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://convert.miscift.com/#organization","name":"Miscift","url":"https://convert.miscift.com/","logo":"https://convert.miscift.com/assets/miscift-icon.png"}}}</script>
+<link rel="stylesheet" href="vendor/css/all.min.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Why we process files in the browser | Miscift File Converter","url":"https://convert.miscift.com/manifesto","description":"Why Miscift processes local files in your browser, how link imports differ and what this choice means for memory and downloads.","isPartOf":{"@type":"WebSite","@id":"https://convert.miscift.com/#website","name":"Miscift File Converter","url":"https://convert.miscift.com/","publisher":{"@type":"Organization","@id":"https://convert.miscift.com/#organization","name":"Miscift","url":"https://convert.miscift.com/","logo":"https://convert.miscift.com/assets/miscift-icon.png"}}}</script>
 </head>
 <body>
     <div class="hero" style="padding: 80px 20px; text-align: center; background: linear-gradient(135deg, var(--color-bg) 0%, rgba(114,124,245,0.1) 100%); border-bottom: 1px solid var(--color-border);">
         <h1 style="font-size: 48px; font-weight: 800; margin-bottom: 16px; letter-spacing: -1px;">The Serverless Manifesto</h1>
-        <p style="color: var(--color-text-muted); font-size: 20px; max-width: 600px; margin: 0 auto;">Why we built a file converter that refuses to upload your data.</p>
+        <p style="color: var(--color-text-muted); font-size: 20px; max-width: 600px; margin: 0 auto;">Why a file on your laptop can be converted on that same laptop.</p>
     </div>
 
     <main class="container" style="max-width: 800px; margin: 60px auto; padding: 0 20px;">
         <article style="font-size: 18px; line-height: 1.8; color: var(--color-text);">
-            <p>For the last decade, the internet has operated on a fundamentally broken assumption: <strong>If you want to process a file, you must upload it to a server.</strong></p>
+            <p>The starting point for Miscift was a small question about a very ordinary job. If the recording is already on your computer, <strong>why send a copy elsewhere just to change its format?</strong></p>
 
-            <p>Need to convert a sensitive corporate PDF? Upload it. Want to compress a private family video? Upload it. Need to resize an unreleased UI mockup? Upload it.</p>
+            <p>Imagine a musician preparing a rehearsal clip for an editor. The editor wants WAV. The musician has an MP3, a browser and a slow connection at the venue.</p>
 
-            <p>Every single day, millions of people blindly hand over their most confidential documents, proprietary designs, and intimate photos to random "Free Online Converter" websites. They wait in agonizing upload queues, cross their fingers that the server doesn't crash, and blindly trust that the company will actually delete their files "after 24 hours" as promised in a buried privacy policy.</p>
+            <p>Moving that clip to a conversion service and downloading it again adds two transfers. On a shared connection the transfers alone may take longer than the work. There is a second cost too. Someone has to decide whether the recording may be sent to another site. For an unreleased performance that decision matters.</p>
 
-            <h2 style="font-size: 28px; font-weight: 800; margin: 40px 0 20px 0; border-bottom: 2px solid var(--color-border); padding-bottom: 10px;">The Cloud is a Privacy Nightmare</h2>
+            <h2 style="font-size: 28px; font-weight: 800; margin: 40px 0 20px 0; border-bottom: 2px solid var(--color-border); padding-bottom: 10px;">When the source is a link</h2>
             
-            <p>We realized that the traditional cloud-conversion model is not just slow—it is an unacceptable security vulnerability. When you upload a file to a remote server, you lose cryptographic sovereignty over your data. It becomes susceptible to Man-in-the-Middle (MitM) interception, server-side data breaches, and silent data-harvesting policies.</p>
+            <p>A file you pick from disk and a file behind a web address enter the page differently. Choose From URL and the browser must contact the site in the address. That site may require a login, refuse the request or supply a page in place of the recording.</p>
 
-            <p>We asked ourselves a simple question: <em>Why are we sending 2 gigabytes of video to a server in Frankfurt just to convert it to an MP3, when the smartphone in your pocket has more processing power than a 2015 supercomputer?</em></p>
+            <p>We wanted the person choosing the file to be able to answer this before pressing Convert. <em>Which site will receive a request, where will the work happen and where will I find the result when it finishes?</em></p>
 
-            <h2 style="font-size: 28px; font-weight: 800; margin: 40px 0 20px 0; border-bottom: 2px solid var(--color-border); padding-bottom: 10px;">Enter WebAssembly (Wasm)</h2>
+            <h2 style="font-size: 28px; font-weight: 800; margin: 40px 0 20px 0; border-bottom: 2px solid var(--color-border); padding-bottom: 10px;">What WebAssembly contributes</h2>
 
-            <p>Miscift was built to kill the upload bar. We utilized advanced <strong>WebAssembly (Wasm)</strong> technology to compile enterprise-grade processing engines—like FFmpeg and PDF.js—directly into browser-executable code.</p>
+            <p>For media work the browser loads a version of FFmpeg built for <strong>WebAssembly (Wasm)</strong> . Once loaded, it can decode a recording and write the new audio samples on the device.</p>
 
-            <p>When you drag a file into Miscift, it doesn't go to a server. It is loaded directly into your local RAM. The conversion happens entirely on your own CPU, utilizing your own hardware, strictly inside the secure sandbox of your web browser.</p>
+            <p>There is a price for doing the work here. A long WAV recording needs more space than a short compressed clip. The browser has to hold working data as well as the result. A phone may run out of memory partway through a perfectly valid file.</p>
 
             <ul style="margin: 30px 0; padding-left: 20px; color: var(--color-text-muted);">
-                <li style="margin-bottom: 12px;"><strong>Zero Uploads:</strong> Because your data never traverses the internet, conversion speeds are limited only by your local hardware, not your Wi-Fi bandwidth.</li>
-                <li style="margin-bottom: 12px;"><strong>Zero Data Retention:</strong> There is no "24-hour deletion policy" because we literally possess nothing to delete.</li>
-                <li style="margin-bottom: 12px;"><strong>Absolute Sovereignty:</strong> Miscift natively complies with the strictest corporate firewalls, HIPAA, and GDPR environments because the payload never leaves the workstation.</li>
+                <li style="margin-bottom: 12px;"><strong>At the start.</strong> Choose a short sample first. Listen for the quietest part of the recording and note where it begins.</li>
+                <li style="margin-bottom: 12px;"><strong>During conversion.</strong> Keep this tab open. A large job can take longer when the device is busy or running on battery power.</li>
+                <li style="margin-bottom: 12px;"><strong>Before closing.</strong> Save the result, open the saved copy in the target editor and listen to the same passage. Keep the original recording for future edits.</li>
             </ul>
 
-            <h2 style="font-size: 28px; font-weight: 800; margin: 40px 0 20px 0; border-bottom: 2px solid var(--color-border); padding-bottom: 10px;">The Future is Local</h2>
+            <h2 style="font-size: 28px; font-weight: 800; margin: 40px 0 20px 0; border-bottom: 2px solid var(--color-border); padding-bottom: 10px;">What we owe the person using the tool</h2>
 
-            <p>We believe that privacy should be the default architectural state of the web, not a premium feature hidden behind a /month subscription. We believe that tools should empower the hardware you already own, rather than bottlenecking you through centralized cloud queues.</p>
+            <p>We should tell you when a file changes in a way you cannot reverse. A text conversion can lose the position of a table. A photo can lose transparency. A WAV made from an MP3 cannot bring back the sounds the encoder discarded.</p>
 
-            <p>Miscift is our proof of concept. Over 200 file conversion tools, functioning at native speeds, requiring zero server uploads, and completely free to the world.</p>
+            <p>We should also give you a way to check. Compare the sample files, read the format notes and try the same settings with material you know well.</p>
 
-            <p>Stop uploading your life to the cloud. Process it locally.</p>
+            <p>Keep the original until you are sure the new copy does the job.</p>
 
             <div style="margin-top: 60px; padding: 40px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 12px; text-align: center;">
-                <h3 style="font-size: 24px; font-weight: 800; margin-bottom: 16px;">Support the Serverless Revolution</h3>
-                <p style="color: var(--color-text-muted); margin-bottom: 24px;">Miscift is community-funded. If this project has saved you time or protected your data, please consider supporting our hosting costs.</p>
+                <h3 style="font-size: 24px; font-weight: 800; margin-bottom: 16px;">Supporting the work behind a conversion</h3>
+                <p style="color: var(--color-text-muted); margin-bottom: 24px;">If a tool has helped, you can contribute toward maintenance. A clear report of a file that fails is useful too.</p>
                 <a href="https://buy.stripe.com/7sYdR8cD30iU6yLdMCcMM00" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display: inline-block; padding: 14px 32px; font-size: 18px; border-radius: 8px; font-weight: 700; text-decoration: none;"><i class="fas fa-heart" style="margin-right: 8px;"></i> Support Us via Stripe</a>
             </div>
         </article>
